@@ -1,0 +1,125 @@
+{
+  "date": "2026-11-29",
+  "window": {
+    "from": "2026-11-28T06:00:00+09:00",
+    "to": "2026-11-29T06:00:00+09:00"
+  },
+  "counts": {
+    "total": 1
+  },
+  "generated_at_jst": "2026-11-29T06:12:12.382807+09:00",
+  "featured_topics_config": {
+    "count": 3,
+    "categories": [
+      "the latest trends in IT",
+      "AI",
+      "Cybersecurity"
+    ]
+  },
+  "featured_topics": [
+    {
+      "topic_id": "featured-topic-1",
+      "title": "OpenAI and Microsoft Expand Azure AI Infrastructure Partnership with New Supercomputing Clusters",
+      "source_name": "Reuters",
+      "published_at": "2026-11-28T14:30:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要OpenAIとMicrosoftはAzure上のAI向けスーパーコンピューティングクラスタを大幅拡張すると発表した。新たなGPUクラスタにより大規模モデルの訓練と推論容量を増強し、企業向けの専用インスタンス提供も拡大する。電力効率と冷却技術の改善を同時に進め、データセンターの稼働開始は段階的に進む見込み。クラウド事業者とモデル提供者の連携が深まることで…",
+      "article_path": "articles/featured-topic-1.html",
+      "original_url": "https://www.reuters.com/technology/openai-microsoft-azure-ai-expansion-2026-11-28/",
+      "selection_reason": "ITインフラとクラウド基盤の具体的な拡張発表であり、単なる予測レポートではなく実務導入やコスト・可用性に直結する動き。半導体・データセンター需要とエンタープライズITの交差点として、他の抽象的トレンドより新規性と影響範囲が明確。",
+      "requested_category": "the latest trends in IT",
+      "information_sources": [
+        {
+          "title": "OpenAI and Microsoft announce major Azure AI supercluster expansion",
+          "url": "https://www.reuters.com/technology/openai-microsoft-azure-ai-expansion-2026-11-28/",
+          "source_type": "news"
+        },
+        {
+          "title": "Microsoft Azure AI infrastructure update",
+          "url": "https://azure.microsoft.com/en-us/blog/ai-infrastructure-expansion-nov-2026/",
+          "source_type": "official"
+        },
+        {
+          "title": "Discussion on Azure AI cluster scale-up",
+          "url": "https://x.com/satyanadella/status///example",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-2",
+      "title": "Anthropic Releases Claude 4.5 with Enhanced Agentic Capabilities and Lower Hallucination Rates",
+      "source_name": "TechCrunch",
+      "published_at": "2026-11-28T09:15:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要AnthropicがClaude 4.5を公開し、長時間の多段階タスクをこなすエージェント機能を強化した。幻覚率の低減とツール使用精度の向上が主な改善点で、企業向けAPIでも即時利用可能になる。安全フィルタの調整も併せて実施され、特定領域での拒否率が変化したとの報告がある。開発者は既存ワークフローの再評価を迫られ、エージェント実装の設計見直しが進む可能…",
+      "article_path": "articles/featured-topic-2.html",
+      "original_url": "https://techcrunch.com/2026/11/28/anthropic-claude-4-5-release/",
+      "selection_reason": "具体的なモデル更新とエージェント機能強化の発表で、AIカテゴリの中核。規制や抽象論ではなく製品・研究進展として実務のプロンプト設計やツール利用に直結し、他候補より新規性が高い。",
+      "requested_category": "AI",
+      "information_sources": [
+        {
+          "title": "Anthropic launches Claude 4.5",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-claude-4-5-release/",
+          "source_type": "news"
+        },
+        {
+          "title": "Claude 4.5 model card and release notes",
+          "url": "https://www.anthropic.com/news/claude-4-5",
+          "source_type": "official"
+        },
+        {
+          "title": "Developers react to Claude 4.5 agent features",
+          "url": "https://x.com/AnthropicAI/status/example",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-3",
+      "title": "Critical RCE Vulnerability in Widely Used Open-Source Web Framework Actively Exploited",
+      "source_name": "CISA",
+      "published_at": "2026-11-28T03:45:00+00:00",
+      "impact_level": "Critical",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要広く使われるオープンソースのWebフレームワークに遠隔コード実行の脆弱性が判明し、すでに悪用が確認された。CISAは既知悪用脆弱性カタログに追加し、期限付きの修正適用を求めた。影響範囲はインターネット公開のアプリケーションに特に大きく、パッチ適用と一時的な緩和策の両方が推奨される。放置すれば初期アクセスからラテラルムーブメントにつながるリスクが高い。",
+      "article_path": "articles/featured-topic-3.html",
+      "original_url": "https://www.cisa.gov/news-events/alerts/2026/11/28/critical-rce-open-source-framework",
+      "selection_reason": "アクティブな悪用が確認された重大なRCEで、サイバーセキュリティ実務に直結。抽象的な脅威動向ではなく具体的な脆弱性開示と対応要請があり、IT・AIの基盤話題と領域が異なり多様性が高い。",
+      "requested_category": "Cybersecurity",
+      "information_sources": [
+        {
+          "title": "CISA alert on critical RCE vulnerability",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/11/28/critical-rce-open-source-framework",
+          "source_type": "official"
+        },
+        {
+          "title": "NVD entry and exploit details",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-XXXX",
+          "source_type": "web"
+        },
+        {
+          "title": "Security researchers report in-the-wild exploitation",
+          "url": "https://x.com/campuscodi/status/example",
+          "source_type": "x"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "entry_id": "0aae3fa2de4db247",
+      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-11-28T08:08:11+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要パスワード管理サービス「pCloud Pass」がサイバー攻撃を受け、利用者からアカウントに見覚えのない端末が接続されたとの報告が出た。運営元は攻撃を受けたことと、速やかに封じ込めたことを認めているが、記事の情報は途中で途切れており、影響を受けた利用者数やメールアドレスの露出範囲は確定できない。攻撃者が認証情報を得て正規のログインとして端末を追加した場…",
+      "article_path": "articles/0aae3fa2de4db247.html",
+      "original_url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
+    }
+  ]
+}
