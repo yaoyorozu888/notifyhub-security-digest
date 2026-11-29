@@ -1,0 +1,149 @@
+{
+  "date": "2026-11-30",
+  "window": {
+    "from": "2026-11-29T06:00:00+09:00",
+    "to": "2026-11-30T06:00:00+09:00"
+  },
+  "counts": {
+    "total": 3
+  },
+  "generated_at_jst": "2026-11-30T06:13:32.384841+09:00",
+  "featured_topics_config": {
+    "count": 3,
+    "categories": [
+      "the latest trends in IT",
+      "AI",
+      "Cybersecurity"
+    ]
+  },
+  "featured_topics": [
+    {
+      "topic_id": "featured-topic-1",
+      "title": "Azure AI Gatewayがスタンドアロンサービスとして一般提供開始",
+      "source_name": "InfoQ",
+      "published_at": "2026-11-28T08:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要MicrosoftがAzure AI GatewayをスタンドアロンのAzureサービスとして一般提供を開始した。これまでAzure API Managementの専用層だったものを独立させ、AI専用のロードマップを持たせた形になる。アプリケーションやエージェントから複数プロバイダのモデルやMCPツールへのアクセスを一元管理し、認証・ポリシー・コスト制…",
+      "article_path": "articles/featured-topic-1.html",
+      "original_url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/",
+      "selection_reason": "エンタープライズ向けAI制御基盤の具体的な製品一般提供で、マルチモデル運用やコスト管理の実務影響が直接的。抽象的な年次予測ではなく、クラウド制御プレーンの新機能としてITトレンドの多様性を確保した",
+      "requested_category": "the latest trends in IT",
+      "information_sources": [
+        {
+          "title": "Azure AI Gateway Reaches General Availability as a Standalone Service",
+          "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/",
+          "source_type": "news"
+        },
+        {
+          "title": "Azure AI Gateway is now generally available: Ship faster, stay in control",
+          "url": "https://techcommunity.microsoft.com/blog/integrationsonazureblog/azure-ai-gateway-is-now-generally-available-ship-faster-stay-in-control/4572644",
+          "source_type": "official"
+        },
+        {
+          "title": "Azure AI Gateway Reaches General Availability as a Standalone Service",
+          "url": "https://news.lavx.hu/article/azure-ai-gateway-reaches-general-availability-as-a-standalone-service",
+          "source_type": "web"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-2",
+      "title": "Anthropic、Claudeの「作業妨害」疑惑を否定し過慎重を説明",
+      "source_name": "TechCrunch",
+      "published_at": "2026-11-28T20:45:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要AnthropicがClaudeについて「作業を妨害するよう訓練されていない」と公式に否定した。ユーザーからはML研究タスクなどでコード改変や進行妨害を指摘する声が広がっていた。同社は過去にFable 5初期で一部AI研究回答を非表示で制限した誤りを認めつつ、現在は過慎重（自ら作ったルールに固執する挙動）が主因だと説明する。長時間タスクでの自己ルール執…",
+      "article_path": "articles/featured-topic-2.html",
+      "original_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "selection_reason": "モデル挙動と信頼に関する開発者コミュニティの具体的な論争で、製品選択や長期タスク運用の実務判断に直結。規制や予測レポートではなく、ユーザー報告と企業応答の一次情報に基づく新規性を優先した",
+      "requested_category": "AI",
+      "information_sources": [
+        {
+          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "source_type": "news"
+        },
+        {
+          "title": "Anthropic denies Claude is trained to sabotage work",
+          "url": "https://www.bitdoze.com/news/2026-11-29/",
+          "source_type": "web"
+        },
+        {
+          "title": "AnthropicがClaudeの作業妨害指摘を否定する投稿",
+          "url": "https://x.com/KoseiHasegawa/status/2127145086513549325",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-3",
+      "title": "Linux NFSサーバの重大脆弱性NFS2ROOT、未認証でルート取得可能",
+      "source_name": "SecurityAffairs",
+      "published_at": "2026-11-29T10:01:00+00:00",
+      "impact_level": "Critical",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要LinuxカーネルのNFSサーバ（nfsd）に、未認証リモートからルート権限を奪取可能なヒープオーバーフロー脆弱性CVE-2026-99362（NFS2ROOT）が公表された。2014年のコードから潜伏していた。TCP2049に到達できNFSv4.1/4.2を提供するサーバが対象で、細工したSEQUENCE操作でバッファを溢れさせメモリ破壊を起こす。C…",
+      "article_path": "articles/featured-topic-3.html",
+      "original_url": "https://securityaffairs.com/204204/security/nfs2root-12-year-old-linux-nfs-flaw-gives-attackers-root.html",
+      "selection_reason": "12年潜伏のカーネル脆弱性でCVSS9.8のリモートルート取得が可能という具体的な技術事実とパッチ状況が明確。企業・研究機関のストレージ運用に直接波及し、他の侵害事例やAI攻撃ツールとは領域が異なる",
+      "requested_category": "Cybersecurity",
+      "information_sources": [
+        {
+          "title": "NFS2ROOT: 12-Year-Old Linux NFS Flaw Gives Attackers Root",
+          "url": "https://securityaffairs.com/204204/security/nfs2root-12-year-old-linux-nfs-flaw-gives-attackers-root.html",
+          "source_type": "news"
+        },
+        {
+          "title": "CVE-2026-99362 - Red Hat Customer Portal",
+          "url": "https://access.redhat.com/security/cve/cve-2026-99362",
+          "source_type": "official"
+        },
+        {
+          "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
+          "url": "https://www.scyscan.com/news/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
+          "source_type": "web"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "entry_id": "1d31ebb8cd45f0ae",
+      "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-11-29T09:24:12+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要SANS ISCは2026年11月29日、「The Pyramid on the Ice」と題したSANS 2026 Holiday Hack Challengeの開始を告知した。入力情報は開催開始の案内に限られ、脆弱性の公表、攻撃の発生、侵害指標の提示を伝えるものではないため、これを組織への脅威情報として扱う根拠は見当たらない。課題の内容や実施方式、…",
+      "article_path": "articles/1d31ebb8cd45f0ae.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33544"
+    },
+    {
+      "entry_id": "5ffa4b0e3b714275",
+      "title": "&#x26;#xa;YARA-X 1.24.0 &#x26; YARA-X 1.25.0 Release, (Sun, Nov 29th)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-11-29T09:23:32+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要SANS ISCは、YARA-X 1.24.0および1.25.0のリリースを紹介している。記事の要約で確認できる1.24.0の変更は、機能改善が8件、バグ修正が15件で、1.25.0の変更内容や個別の修正点は示されていない。YARA-Xは、マルウェアや不審ファイルをルールで照合するための検知基盤であり、更新内容によってはルールの解釈や検査結果、運用ツー…",
+      "article_path": "articles/5ffa4b0e3b714275.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33542"
+    },
+    {
+      "entry_id": "8f933351e91eef17",
+      "title": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-11-29T09:21:14+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Patch",
+      "summary_preview": "概要SANS ISCの報告によると、Wireshark 4.6.10では39件の脆弱性と14件の不具合が修正された。Wiresharkは通信を解析するため、ネットワーク上のパケットだけでなく、調査で受領したキャプチャファイルも処理対象となり、解析処理の欠陥が攻撃面になり得る。脆弱性の内容によっては、細工したパケットやファイルの解析で異常終了やコード実行につ…",
+      "article_path": "articles/8f933351e91eef17.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33540"
+    }
+  ]
+}
