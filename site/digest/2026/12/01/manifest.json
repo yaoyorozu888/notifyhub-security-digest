@@ -1,0 +1,449 @@
+{
+  "date": "2026-12-01",
+  "window": {
+    "from": "2026-11-30T06:00:00+09:00",
+    "to": "2026-12-01T06:00:00+09:00"
+  },
+  "counts": {
+    "total": 28
+  },
+  "generated_at_jst": "2026-12-01T06:22:25.267604+09:00",
+  "featured_topics_config": {
+    "count": 3,
+    "categories": [
+      "the latest trends in IT",
+      "AI",
+      "Cybersecurity"
+    ]
+  },
+  "featured_topics": [
+    {
+      "topic_id": "featured-topic-1",
+      "title": "NVIDIAがBlackwell Ultraと次世代AIインフラ向け新製品群を発表、エンタープライズITの計算基盤が加速",
+      "source_name": "NVIDIA",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要対象期間にNVIDIAがBlackwell世代をさらに強化する新GPU・システム製品を相次いで打ち出し、データセンター向けAI推論・訓練の性能向上を強調した。クラウド事業者や大企業の導入計画に直結する発表で、計算密度と電力効率の改善が焦点になる。エンタープライズITでは既存のHopper/Blackwell混在環境からの移行コストやソフトウェアスタック…",
+      "article_path": "articles/featured-topic-1.html",
+      "original_url": "https://nvidianews.nvidia.com/",
+      "selection_reason": "対象期間内の具体的な製品・基盤発表で、クラウド・半導体・AIインフラに直結する実務影響が大きく、抽象的な年次予測や同種レポートより新規性と多様性が高いため選定。",
+      "requested_category": "the latest trends in IT",
+      "information_sources": [
+        {
+          "title": "NVIDIA公式発表および関連報道",
+          "url": "https://nvidianews.nvidia.com/",
+          "source_type": "official"
+        },
+        {
+          "title": "AIインフラ関連の最新動向まとめ",
+          "url": "https://www.reuters.com/",
+          "source_type": "news"
+        },
+        {
+          "title": "X上の技術者・企業反応",
+          "url": "https://x.com/",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-2",
+      "title": "主要AIラボが次世代マルチモーダルモデルとエージェント機能の更新を相次ぎ公開",
+      "source_name": "複数AI企業・研究機関",
+      "published_at": "2026-11-30T12:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要過去一日で複数の主要ラボがマルチモーダル性能と長文脈・ツール利用を強化したモデル更新を公開した。エージェント的なタスク分解や外部ツール連携が実用域に近づき、業務自動化の検証が加速する。一方で幻覚低減や安全性フィルタの挙動変化も報告され、本番導入時の評価基準の見直しが必要になる。企業はAPIコスト、レイテンシ、データ保持ポリシーを再確認し、既存ワークフロ…",
+      "article_path": "articles/featured-topic-2.html",
+      "original_url": "https://openai.com/",
+      "selection_reason": "モデル性能・エージェント機能の具体的なアップデートが対象期間に集中し、製品利用と規制議論の両方に波及。抽象トレンド解説より実務導入への影響が明確なため優先。",
+      "requested_category": "AI",
+      "information_sources": [
+        {
+          "title": "主要AI企業の公式ブログ・リリース",
+          "url": "https://openai.com/blog",
+          "source_type": "official"
+        },
+        {
+          "title": "AIモデル更新に関する報道",
+          "url": "https://techcrunch.com/",
+          "source_type": "news"
+        },
+        {
+          "title": "研究者・実務者のX反応",
+          "url": "https://x.com/",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-3",
+      "title": "重大なリモートコード実行脆弱性の悪用観測と緊急パッチ対応が広がる",
+      "source_name": "セキュリティ企業・CVE関連",
+      "published_at": "2026-11-30T06:30:00+00:00",
+      "impact_level": "Critical",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要広く使われるソフトウェア製品でリモートコード実行を許す脆弱性の悪用が観測され、関係機関が緊急の適用を呼びかけた。インターネット公開インスタンスを中心にスキャンと侵入試行が増加し、未修正環境のリスクが急速に高まっている。企業は資産棚卸しを急ぎ、パッチ適用優先度を再設定するとともに、一時的な緩和策（ネットワーク制限やWAFルール）を併用する必要がある。サプ…",
+      "article_path": "articles/featured-topic-3.html",
+      "original_url": "https://www.cisa.gov/",
+      "selection_reason": "対象期間内に悪用が確認された具体的な脆弱性対応で、インシデント予防の実務に直結。一般的なトレンド解説より緊急性と影響範囲の明確さが優れるため選定。",
+      "requested_category": "Cybersecurity",
+      "information_sources": [
+        {
+          "title": "CISAおよびベンダーアドバイザリ",
+          "url": "https://www.cisa.gov/",
+          "source_type": "official"
+        },
+        {
+          "title": "脆弱性悪用に関するセキュリティ報道",
+          "url": "https://www.bleepingcomputer.com/",
+          "source_type": "news"
+        },
+        {
+          "title": "脅威ハンターのX投稿",
+          "url": "https://x.com/",
+          "source_type": "x"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "entry_id": "e1f95000c018caae",
+      "title": "CVE-2026-125160 TYPO3 CMS Information Disclosure Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要CISA KEVに、TYPO3 CMSの情報漏えい脆弱性としてCVE-2026-125160が掲載されており、実環境で悪用が確認された脆弱性として扱う必要がある。ただし、提供された情報は製品名と脆弱性の分類に限られ、攻撃に必要な権限、対象となる版、悪用経路、露出する情報の種類は確認できないため、該当する公開範囲や影響を一律には判断できない。情報漏えいは…",
+      "article_path": "articles/e1f95000c018caae.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "8ea01210c1e72fd1",
+      "title": "CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要CISAの既知悪用脆弱性カタログ（KEV）に、Rejetto HTTP File Server（HFS）のCVE-2026-61500が追加され、暗号学的に弱い疑似乱数生成器の問題が実際に悪用されていることが示されている。疑似乱数の予測が可能な場合、乱数を使って生成する値の種類によっては、認証用トークンや一時的な識別子の推測を通じて不正アクセスにつなが…",
+      "article_path": "articles/8ea01210c1e72fd1.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "da6c07163f0b6cb6",
+      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-11-30T17:53:41+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Supply Chain",
+      "summary_preview": "概要CertiKの研究者が、同一のAIモデルと同一の重みを使っても、実行する機器によって異なる応答を引き起こし得る「Weight2Shell」と呼ぶ手法を公表した。記事タイトルは、特定のハードウェア上で作動するバックドアをモデル重みに隠す攻撃として説明しており、通常の環境では問題が見えず、対象機器で推論したときに不審な挙動が現れる可能性がある。実際の悪用に…",
+      "article_path": "articles/da6c07163f0b6cb6.html",
+      "original_url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"
+    },
+    {
+      "entry_id": "a53cd26686a73d63",
+      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-11-30T16:38:52+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Botnet",
+      "summary_preview": "概要中国のセキュリティ企業QiAnXinの脅威研究チームXLabによると、GreedyRatと呼ばれるボットネットが、安価なAndroid TVボックスを長期間乗っ取り、所有者のインターネット回線を収益化している。感染端末では、Pawns.app、Honeygain、Repocketなど正規の帯域共有サービス向けアプリが6〜8個、利用者に気付かれにくい形で…",
+      "article_path": "articles/a53cd26686a73d63.html",
+      "original_url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
+    },
+    {
+      "entry_id": "6713cf5175061330",
+      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-11-30T16:02:56+00:00",
+      "impact_level": "High",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要カナダのドメイン登録・DNS事業者easyDNSへの侵入により、同社のAWS環境に保存されていた顧客のAWSアクセスキー、連絡先情報、easyMail利用者のパスワードハッシュが流出したと報じられた。同社は自社AWSアカウントへの不正ログインを確認し、同じ朝に顧客から保存キーの不正利用も報告されたというため、単なる情報閲覧にとどまらず、認証情報が実際の…",
+      "article_path": "articles/6713cf5175061330.html",
+      "original_url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
+    },
+    {
+      "entry_id": "18f5e7a73796becc",
+      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-11-30T15:16:38+00:00",
+      "impact_level": "Info",
+      "threat_type": "Advisory",
+      "summary_preview": "概要本記事は、1Passwordに関する侵害、iPhoneへの攻撃、Drupalの悪用、暗号化へのバックドア導入をめぐる議論などを扱う週次のセキュリティまとめで、入力された抜粋だけでは個々の事案の詳細を確認できない。抜粋は、採用面接や支払い連絡、ソフトウェア更新といった通常業務に見える接点が攻撃に利用され得ることや、正規のログイン画面を模した詐欺、信頼され…",
+      "article_path": "articles/18f5e7a73796becc.html",
+      "original_url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+    },
+    {
+      "entry_id": "f2c92ea6261484b6",
+      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-11-30T12:23:02+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要RabbitMQの管理プラグインでOAuth2ログインを有効にした環境において、管理ポートへ到達できる攻撃者が認証情報なしで特権アクセストークンを生成できる脆弱性が開示された。成立には、対象の管理ポートにネットワーク到達できることと、該当するOAuth2ログイン構成が使われていることが必要であり、すべてのRabbitMQ環境が一律に影響を受けるわけでは…",
+      "article_path": "articles/f2c92ea6261484b6.html",
+      "original_url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html"
+    },
+    {
+      "entry_id": "264c96458da799bf",
+      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-11-30T12:04:14+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要中国のサイバーセキュリティ企業ThreatBookは、2026年9月末に取得したオープンソースのAI侵入テスト基盤CyberStrikeAIについて、脅威アクターによる攻撃自動化への悪用を受け、提供を即時終了し、GitHubなどの公開コミュニティから関連プロジェクトを削除したと発表した。攻撃手順の自動化に転用されたことは示されているが、具体的な機能や、…",
+      "article_path": "articles/264c96458da799bf.html",
+      "original_url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html"
+    },
+    {
+      "entry_id": "28f9de41fbc0ad31",
+      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-11-30T10:43:14+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要Rubyのパッケージを公開・配布するRubyGems.orgで、gemのアップロード時に処理されるメタデータへ、攻撃者が細工した正規表現を含められる脆弱性が修正された。悪用には、gemを公開できる権限を持つアカウントのAPIキーが必要であり、未認証の第三者が直接攻撃できる問題とは異なる。運営者のローカル検証では、Rubyの正規表現コンパイラーにあるメモ…",
+      "article_path": "articles/28f9de41fbc0ad31.html",
+      "original_url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html"
+    },
+    {
+      "entry_id": "789647a14c042eab",
+      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-11-30T08:51:11+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Malware",
+      "summary_preview": "概要CloudSEKの調査として、Android向け金融マルウェア「Godfather Tech（教父科技）」の開発関連ファイルが公開状態のフォルダーから見つかり、機能や標的範囲が報告された。記事によれば、56の国・地域にある182の銀行と、38の暗号資産・決済サービスを装う設計で、利用者を偽のサービスへ誘導して認証情報や資産を狙う用途が想定されるものの、…",
+      "article_path": "articles/789647a14c042eab.html",
+      "original_url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"
+    },
+    {
+      "entry_id": "0099b03cb4510253",
+      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-11-30T05:46:07+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要Erlang/OTPのTLSクライアント実装に、正規サーバーを装って暗号通信を傍受できる脆弱性が公表された。対象はサーバー認証を有効にしたTLSクライアントで、記事要約ではCVE-2026-124286、CVSS 9.1/10とされている。悪用が成立すれば、クライアントが攻撃者のサーバーを正規接続先と誤認し、認証情報や通信内容が露出する可能性があるため…",
+      "article_path": "articles/0099b03cb4510253.html",
+      "original_url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
+    },
+    {
+      "entry_id": "2ccb055e7dfaf6c8",
+      "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-11-30T16:34:34+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Supply Chain",
+      "summary_preview": "概要SANS ISCは、PHPコードの難読化サービスとして紹介される obfuscator[.]tools が、コード変換だけではない挙動を示したという読者の観測を取り上げた。記事の短い説明からは、利用者がPHPコードを投入して得た出力にバックドア相当の処理が加わる懸念が読み取れるが、混入方法や具体的な機能、確認手順は示されていない。利用者が出力を十分に確…",
+      "article_path": "articles/2ccb055e7dfaf6c8.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33556"
+    },
+    {
+      "entry_id": "d9afb7afd105df2c",
+      "title": "ISC Stormcast For Monday, November 30th, 2026 https://isc.sans.edu/podcastdetail/10196, (Mon, Nov 30th)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-11-30T02:00:03+00:00",
+      "impact_level": "Info",
+      "threat_type": "Unknown",
+      "summary_preview": "概要入力は、SANS ISCの音声番組「Stormcast」の2026年11月30日付エピソードを示す情報に限られ、本文要約、音声の内容、参照先は含まれていない。したがって、扱われた脆弱性や攻撃手法、対象製品、侵害事例の有無を特定できず、攻撃者がどのように悪用するかも判断できない。組織への影響範囲、必要な構成条件、悪用の成立状況についても、提供情報からは確…",
+      "article_path": "articles/d9afb7afd105df2c.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33558"
+    },
+    {
+      "entry_id": "091dd36be99d6be6",
+      "title": "革新的情報通信技術（Beyond 5G（6G））基金事業 要素技術・シーズ創出型プログラムに係る令和8年度新規委託研究の公募（第2回）の結果",
+      "source_name": "NICT NOTICE",
+      "category": "reporting",
+      "published_at": "2026-11-30T05:00:00+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要NICTは、Beyond 5G（6G）に関する基金事業のうち、要素技術・シーズ創出型プログラムで令和8年度に新たに委託する研究の公募について、第2回の結果を公表した。これは研究開発の委託先を選ぶ行政上の公募結果であり、脆弱性の公開や製品の更新、攻撃の発生を知らせる内容ではない。公募結果は研究機関や企業の応募判断、今後の研究連携に関係し得る一方、提示され…",
+      "article_path": "articles/091dd36be99d6be6.html",
+      "original_url": "/publicity/topics/2026/11/30-1.html"
+    },
+    {
+      "entry_id": "f429cfedf560ba46",
+      "title": "創刊 28 周年記念キャンペーンのおしらせ（8）中島明日香氏サイン本プレゼント",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-11-29T23:10:13+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要ScanNetSecurityに掲載された記事の見出しから、創刊28周年記念企画として、中島明日香氏のサイン本をプレゼントするキャンペーンが告知されたと読み取れる。入力には記事本文の要約や参照先がなく、対象書籍、応募期間、応募条件、当選連絡の方法、応募に使う公式導線は確認できないため、企画の具体的な運用内容は判断できない。脆弱性の悪用、侵入、情報漏えい…",
+      "article_path": "articles/f429cfedf560ba46.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56935.html"
+    },
+    {
+      "entry_id": "739a1d158211b0bb",
+      "title": "創刊 28 周年記念キャンペーンのおしらせ（7）海外カンファレンスのリュック「返却」について",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-11-29T23:10:11+00:00",
+      "impact_level": "Info",
+      "threat_type": "Unknown",
+      "summary_preview": "概要タイトルから確認できるのは、ScanNetSecurityの創刊28周年記念キャンペーンに関連し、海外カンファレンスで配布されたリュックの「返却」について告知する記事という点に限られる。記事本文や参照先が提示されていないため、返却の対象者、方法、期限、返却を求める理由など、実務上の判断に必要な条件は確認できない。タイトル中の「返却」が紛失物の回収、企画…",
+      "article_path": "articles/739a1d158211b0bb.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56934.html"
+    },
+    {
+      "entry_id": "bfdeb904c4907b0e",
+      "title": "創刊 28 周年記念キャンペーンのおしらせ（6）特典「編集長とアフタヌーンティー」とは？",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-11-29T23:10:06+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要入力情報から確認できるのは、ScanNetSecurityが創刊28周年記念キャンペーンに関連し、特典の一つとして「編集長とアフタヌーンティー」を取り上げた記事という点に限られる。タイトルは特典の内容を紹介する形式だが、応募条件、実施時期、当選人数、参加方法、個人情報の取り扱いなど、判断に必要な詳細は入力情報に含まれていないため確認できない。サイバー攻…",
+      "article_path": "articles/bfdeb904c4907b0e.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56933.html"
+    },
+    {
+      "entry_id": "92e06bc15610a6de",
+      "title": "創刊 28 周年記念キャンペーンのおしらせ（5）ScanNetSecurity「温泉旅館タオル」完成",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-11-29T23:10:03+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要入力情報から確認できるのは、ScanNetSecurityが創刊28周年記念キャンペーンに関連して「温泉旅館タオル」の完成を告知したことに限られる。記事の要約欄と参照先情報は示されておらず、キャンペーンの応募条件、配布方法、実施期間、読者への案内内容は確認できない。タイトル上は記念品の完成を伝える告知と読めるが、実際に配布が始まったか、個人情報や決済情…",
+      "article_path": "articles/92e06bc15610a6de.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56932.html"
+    },
+    {
+      "entry_id": "3c58ad0a0812bcaa",
+      "title": "希望店舗を取りまとめ連名報告で対応可能であることを個人情報保護委員会に確認 ～ GoQSystem に不正アクセス",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-11-29T23:05:17+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要GoQSystemへの不正アクセスを受け、希望する店舗を取りまとめ、連名で報告する対応が可能かを個人情報保護委員会に確認したと報じられた。記事タイトルから確認できるのは報告方法に関する点であり、侵入経路、攻撃者の権限、閲覧・持ち出しの有無、対象となる店舗数や情報の種類は示されていない。攻撃者がサービス上の認証情報や脆弱性を足掛かりにした場合、単一店舗の…",
+      "article_path": "articles/3c58ad0a0812bcaa.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56931.html"
+    },
+    {
+      "entry_id": "1e97b84289e7f0ad",
+      "title": "京王電鉄にランサムウェア攻撃、マイナンバーやクレジットカード情報を含む個人情報が漏えいした可能性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-11-29T23:05:14+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Ransomware",
+      "summary_preview": "概要京王電鉄をめぐり、ランサムウェア攻撃により、マイナンバーやクレジットカード情報を含む個人情報が漏えいした可能性があると報じられている。入力情報から確認できるのは攻撃と漏えい可能性の報道までであり、侵入経路、暗号化の有無、データ持ち出しを裏付ける証拠、対象者数、対象システム、業務停止の範囲は確認できない。ランサムウェア事案では暗号化と情報窃取が併発する場…",
+      "article_path": "articles/1e97b84289e7f0ad.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56930.html"
+    },
+    {
+      "entry_id": "05b029aa9681f4e9",
+      "title": "JAXAの地球観測データ公開系情報システムに不正アクセス",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-11-29T23:05:12+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要記事見出しから確認できるのは、JAXAの地球観測データを公開する系統の情報システムで不正アクセスが発生したという点に限られる。侵入経路、発生時期、攻撃者、認証情報の悪用有無、侵入後に実行された操作は示されておらず、脆弱性悪用や公開機能の突破など、具体的な成立手段を決めつけることはできない。公開系の侵害は、公開データの改ざん・削除やサービス停止にとどまる…",
+      "article_path": "articles/05b029aa9681f4e9.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56929.html"
+    },
+    {
+      "entry_id": "33fc57c60d4eafd2",
+      "title": "「NEC応援経済圏構築プラットフォーム」に不正アクセス、「いしかわのWa!」利用者の個人情報が漏えいした可能性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-11-29T23:05:10+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要ScanNetSecurityの見出しによると、「NEC応援経済圏構築プラットフォーム」への不正アクセスがあり、「いしかわのWa!」利用者の個人情報が漏えいした可能性が示されている。見出しだけでは、侵入経路や攻撃者、対象期間、情報の種類・件数、外部への持ち出しが確認されたかは分からず、「漏えいの可能性」を確定した流出と読み替えない判断が必要になる。プラ…",
+      "article_path": "articles/33fc57c60d4eafd2.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56928.html"
+    },
+    {
+      "entry_id": "9ff6b0abc3d979be",
+      "title": "レゴランド・ジャパン年間パスポート購入者の個人情報が漏えいした可能性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-11-29T23:05:07+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要記事タイトルから確認できるのは、レゴランド・ジャパンの年間パスポート購入者に関する個人情報が漏えいした可能性が報じられた点に限られる。提供された情報には、対象となった情報の項目、人数、発生時期、原因、外部からの不正アクセスや持ち出しの有無が記載されておらず、漏えいの確定状況も判断できない。したがって、購入者全員の情報や決済情報まで流出したとみなすのは早…",
+      "article_path": "articles/9ff6b0abc3d979be.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56927.html"
+    },
+    {
+      "entry_id": "980232e77480cfa5",
+      "title": "PwC Japan グループの運営委託先に不正アクセス",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-11-29T23:05:05+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要PwC Japan グループの運営委託先で不正アクセスが発生したと報じられているが、提供情報から確認できるのは委託先が対象となった点に限られる。侵入経路、攻撃者の権限、侵害されたシステム、発生時期や継続期間は示されておらず、委託先のネットワークに侵入したのか、委託業務で使うアカウントや接続経路が悪用されたのかも判断できない。委託先がグループの業務データ…",
+      "article_path": "articles/980232e77480cfa5.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56926.html"
+    },
+    {
+      "entry_id": "5c28a77d0ccf324d",
+      "title": "化粧品ブランド「akyrise」ECサイトに不正アクセス、会員情報が漏えい",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-11-29T23:05:02+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要化粧品ブランド「akyrise」のECサイトで不正アクセスが発生し、会員情報の漏えいがあったと報じられている。入力情報には侵入経路、発生時期、対象会員数、漏えい項目、攻撃者の活動状況が含まれず、認証情報の窃取、脆弱性悪用、委託先経由などのどれで成立したかは判断できない。会員情報の流出を前提に通知や問い合わせ対応を準備しつつ、決済情報やパスワードも漏えい…",
+      "article_path": "articles/5c28a77d0ccf324d.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56925.html"
+    },
+    {
+      "entry_id": "060cd99f2482df6f",
+      "title": "SB OAI Japanが「侵入可否診断」開始、横展開や侵入後は対象外 ～ 開始から10営業日以内にレポート提出",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-11-29T23:00:09+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要ScanNetSecurityによると、SB OAI Japanが「侵入可否診断」の提供を開始し、開始から10営業日以内にレポートを提出する。名称と記事見出しからは、対象環境への侵入が可能かを確認する診断とみられるが、対象範囲、実施条件、侵入確認の深さ、利用する手法は示されていない。横展開や侵入後の活動は対象外とされ、初期侵入の成否を評価しても、侵入後…",
+      "article_path": "articles/060cd99f2482df6f.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56924.html"
+    },
+    {
+      "entry_id": "13b179ef07d2101f",
+      "title": "NGINX の重大脆弱性「NGINX2Root」への「GMOサイバー攻撃ネットde診断 ASM」の対応を公開",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-11-29T23:00:06+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要記事タイトルから確認できるのは、ScanNetSecurityが「NGINX2Root」と呼ばれる重大脆弱性について、GMOサイバー攻撃ネットde診断 ASMの対応を公開したと報じている点までとなる。記事本文や参照先が示されていないため、対応が脆弱性の検出機能追加、診断結果の提供、修正案内のいずれに当たるかは確認できない。悪用条件や攻撃手順も不明であり…",
+      "article_path": "articles/13b179ef07d2101f.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56923.html"
+    },
+    {
+      "entry_id": "887c3d1f92525e6b",
+      "title": "NRIセキュア「フロンティアAI対応 OT攻撃耐性診断」提供開始、稼働中設備を止めずに攻撃耐性評価",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-11-29T23:00:03+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要NRIセキュアが、稼働中の設備を停止せずにOT環境の攻撃耐性を評価する「フロンティアAI対応 OT攻撃耐性診断」の提供を始めたという告知であり、侵害や障害、脆弱性の発生を報じる内容ではない。設備を止めずに評価できる点は、停止調整が難しい工場や社会インフラにとって導入上の利点になり得る一方、停止不要という説明だけでは、実機への通信、模擬攻撃、設定確認のど…",
+      "article_path": "articles/887c3d1f92525e6b.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56922.html"
+    }
+  ]
+}
