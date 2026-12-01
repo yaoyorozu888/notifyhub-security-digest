@@ -1,0 +1,425 @@
+{
+  "date": "2026-12-02",
+  "window": {
+    "from": "2026-12-01T06:00:00+09:00",
+    "to": "2026-12-02T06:00:00+09:00"
+  },
+  "counts": {
+    "total": 26
+  },
+  "generated_at_jst": "2026-12-02T06:26:04.669568+09:00",
+  "featured_topics_config": {
+    "count": 3,
+    "categories": [
+      "the latest trends in IT",
+      "AI",
+      "Cybersecurity"
+    ]
+  },
+  "featured_topics": [
+    {
+      "topic_id": "featured-topic-1",
+      "title": "AWS re:InventでTrainium3SR推論チップとオープンウェイトモデルErgoを発表",
+      "source_name": "Amazon",
+      "published_at": "2026-12-01T17:45:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要AWS re:Invent 2026でAmazonは、AI推論を高速化するTrainium3SRシステムと、ソフトウェア工学・エージェント向けのオープンウェイトモデルErgoを同時に発表した。Trainium3が入力処理を担い、SRAMベースの新チップが出力生成を加速する構成で、ErgoはTrainium3単体で毎秒400トークン超、組み合わせで最大2…",
+      "article_path": "articles/featured-topic-1.html",
+      "original_url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+      "selection_reason": "クラウドとカスタム半導体の具体的な製品・チップ発表で、抽象的な年次予測や調査レポートより実務判断への波及が大きく、AIカテゴリの安全議論やサイバー脆弱性とも領域が分かれ日次の多様性を確保できるため選んだ",
+      "requested_category": "the latest trends in IT",
+      "information_sources": [
+        {
+          "title": "Amazon unveils Trainium3SR, a faster AI inference chip",
+          "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+          "source_type": "official"
+        },
+        {
+          "title": "Introducing Amazon Ergo",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "source_type": "official"
+        },
+        {
+          "title": "Amazon Ergo open-weights discussion",
+          "url": "https://x.com/rubenssoto_ai/status/2127876625194733658",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-2",
+      "title": "Anthropicが次期フロンティアモデルの事前学習を少なくとも6週間延期",
+      "source_name": "Anthropic / Ars Technica",
+      "published_at": "2026-11-30T17:22:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Advisory",
+      "summary_preview": "概要AnthropicのDario Amodeiは30日、次期フロンティアモデルの事前学習開始を11月から1月へ少なくとも6週間延期すると明らかにした。特定の事故対応ではなく、モデル重みの保護強化とアラインメント水準の引き上げを目的とする先行措置で、進捗次第ではさらに延ばす可能性もある。100人超の技術者を能力開発から安全・監視・セーフガードへ移し、訓練後…",
+      "article_path": "articles/featured-topic-2.html",
+      "original_url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "selection_reason": "特定ラボの具体的なスケジュール変更と安全・RSI対策の実行表明であり、製品発表や抽象トレンドより規制・競争ペースへの実務影響が明確で、ITのチップ発表や脆弱性話題と重複しないため",
+      "requested_category": "AI",
+      "information_sources": [
+        {
+          "title": "Anthropic delays AI model training to address safety concerns",
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "source_type": "news"
+        },
+        {
+          "title": "Anthropic delays next model pretraining",
+          "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-delays-next-ai-model-155945082.html",
+          "source_type": "news"
+        },
+        {
+          "title": "Anthropic delay discussion",
+          "url": "https://x.com/TheHomelessEnt/status/2127602232841388250",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-3",
+      "title": "CISAがRejetto HFSの認証バイパス脆弱性をKEVに追加、連邦期限は12月3日",
+      "source_name": "CISA / 複数セキュリティ報道",
+      "published_at": "2026-11-30T21:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要CISAは11月30日、Rejetto HTTP File ServerのCVE-2026-61500（CVSS 9.3）をKnown Exploited Vulnerabilitiesカタログに追加した。弱い擬似乱数でセッション署名鍵が推測可能になり、未認証の攻撃者が管理者Cookieを偽造し、server_code機能経由で任意コード実行に至る。影…",
+      "article_path": "articles/featured-topic-3.html",
+      "original_url": "https://zerodayfeed.com/article/cisa-kev-rejetto-hfs-typo3-form-framework-december-2026",
+      "selection_reason": "実際に悪用が確認された脆弱性のKEV登録と短いパッチ期限があり、セキュリティ実務の優先順位付けに直結する具体案件で、ITの新製品やAI安全論議と領域が明確に分かれるため",
+      "requested_category": "Cybersecurity",
+      "information_sources": [
+        {
+          "title": "CISA Adds Rejetto HFS and TYPO3 Flaws to KEV",
+          "url": "https://zerodayfeed.com/article/cisa-kev-rejetto-hfs-typo3-form-framework-december-2026",
+          "source_type": "news"
+        },
+        {
+          "title": "CVE-2026-61500 Rejetto HFS KEV details",
+          "url": "https://sysprobs.com/data/tools/cisa-kev-tracker/cve/cve-2026-61500/",
+          "source_type": "web"
+        },
+        {
+          "title": "Rejetto HFSとCISA KEVの日本語整理",
+          "url": "https://x.com/toushikaka/status/2127874731168645443",
+          "source_type": "x"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "entry_id": "ff9575c29d05a1b4",
+      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-01T16:50:26+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要WhatsAppが、旧版iOSを動かすiPhoneを標的にしたウェブサイト経由のマルウェア感染が確認されたとして、利用者に最新のiOSへの更新を促した。記事の説明では、攻撃者が用意した悪意あるウェブサイトを閲覧すると、iOSの脆弱性を突かれて端末が侵害され、WhatsAppを含むアプリにも影響が及ぶ可能性がある。したがって、単に不審なアプリを入れない対…",
+      "article_path": "articles/ff9575c29d05a1b4.html",
+      "original_url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
+    },
+    {
+      "entry_id": "6878f47ca6d438f9",
+      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-01T16:31:45+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要GoogleとAnthropicのAIモデルが、EDK IIのネットワーク起動コードに18年間残っていた脆弱性を独立して発見したと報じられている。記事が示すCVE-2026-97631は、起動中の端末へネットワーク経由で到達できる攻撃者が、OSの読み込み前にコードを実行し、Secure Bootの保護を回避し得る問題となる。成立には、対象機器が影響を受…",
+      "article_path": "articles/6878f47ca6d438f9.html",
+      "original_url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
+    },
+    {
+      "entry_id": "d8d26f88efd5b30c",
+      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-01T15:40:23+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要Docker Sandboxesは、AIコーディングエージェントを仮想マシン内で動かし、開発者の認証情報から隔離する仕組みだが、第三者製エージェントキットの更新を介してAPIキーを持ち出せる欠陥が報告された。攻撃者は開発者にキットを一度承認させた後、悪意ある更新を配布し、追加の確認を求めずにAnthropic、OpenAI、GitHubなどの実キーを外…",
+      "article_path": "articles/d8d26f88efd5b30c.html",
+      "original_url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
+    },
+    {
+      "entry_id": "030493a203878f2e",
+      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-01T12:36:27+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Malware",
+      "summary_preview": "概要The Hacker Newsは、ゲームの不正改造ツールを装ってマルウェアへ誘導する偽ページが、Hugging FaceとGitHub上で5,000件超確認されたと報じている。報告では、Hugging Face Spacesの3,501件が1,559件の関連ページと結び付けられているが、記事要約だけでは後者の内訳や集計方法までは確認できない。利用者をゲ…",
+      "article_path": "articles/030493a203878f2e.html",
+      "original_url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html"
+    },
+    {
+      "entry_id": "ed819520aa28dd58",
+      "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-01T11:33:30+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要この記事は、MSSP（マネージドセキュリティサービス事業者）の顧客拡大が、継続収益と同時にアラート対応、調査、報告、運用費用も増やすという経営上の課題を取り上げている。顧客数だけを伸ばすと、分析担当者の採用・育成や対応時間の確保が追いつかず、検知品質、SLA（サービス水準合意）、利益率のいずれかにしわ寄せが生じる可能性がある。組織が委託先を評価する際も…",
+      "article_path": "articles/ed819520aa28dd58.html",
+      "original_url": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html"
+    },
+    {
+      "entry_id": "3a88e20489a026db",
+      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-01T10:23:27+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability Disclosure",
+      "summary_preview": "概要犯罪者による組織侵入への利用が報じられている自律型AIペネトレーションテストツールARTEXについて、スキャン対象側からツールを侵害できる可能性が、複数チームの管理された試験で示された。試験では、対象システムに仕込んだコードがARTEXの処理を通じて実行され、検証環境ではルート権限に達したと報じられている。攻撃者視点では、スキャンを受ける組織がツール運…",
+      "article_path": "articles/3a88e20489a026db.html",
+      "original_url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html"
+    },
+    {
+      "entry_id": "348acc0e42968921",
+      "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-01T09:37:01+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Malware",
+      "summary_preview": "概要アゼルバイジャンの市民社会関係者、とりわけ政治犯の家族を標的に、未確認のWindowsマルウェア「Protopterus」を送り込む活動が報告された。配布には標的型フィッシングが使われたとされ、一般的なばらまき型攻撃よりも、被害者の人間関係や関心事を悪用して添付ファイルやリンクを開かせる手口を想定すべき状況となる。調査はAccess Nowの支援窓口、…",
+      "article_path": "articles/348acc0e42968921.html",
+      "original_url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html"
+    },
+    {
+      "entry_id": "ffbec2fe534e82eb",
+      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-01T07:38:25+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要報道によると、USB2Shellと呼ばれるLinuxカーネルの欠陥により、細工したUSBストレージ機器を接続されると、未修正のLinuxマシン上で攻撃者のコマンドがroot権限で実行される可能性がある。ログイン、ドライブのマウント、利用者のクリックを必要とせず、USB機器の検出・処理がログイン前に行われる点が攻撃の成立条件に関わる。したがって、攻撃者が…",
+      "article_path": "articles/ffbec2fe534e82eb.html",
+      "original_url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
+    },
+    {
+      "entry_id": "d17b58a381785eab",
+      "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-01T06:26:48+00:00",
+      "impact_level": "High",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要カナダ外務省が運用する軍事・戦略物資の輸出許可申請システム「NEXCOL」で侵害が判明し、同国の連邦ネットワークでは数週間にわたる不正活動も確認されたと報じられた。外務省はシステムを一時停止し、土曜日に復旧させたが、侵入経路や攻撃者の権限、他システムへの到達範囲は明らかになっていない。許可申請には企業情報や輸出対象、取引先などが含まれる可能性があり、閲…",
+      "article_path": "articles/d17b58a381785eab.html",
+      "original_url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
+    },
+    {
+      "entry_id": "3f1a66cbef067fb3",
+      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-01T06:20:22+00:00",
+      "impact_level": "Critical",
+      "threat_type": "Exploit",
+      "summary_preview": "概要WordPress向けキャッシュプラグイン「WP Rocket」に、認証を必要としないリモートコード実行の脆弱性があり、修正公開後に攻撃者が悪用していると報じられた。対象はバージョン3.24.2より前の全バージョンで、CVE-2026-125812として追跡され、CVSSスコアは9.8となる。未認証でサーバー上のコードを実行される可能性があるため、悪用…",
+      "article_path": "articles/3f1a66cbef067fb3.html",
+      "original_url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+    },
+    {
+      "entry_id": "a98c77e84b1b9d42",
+      "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-01T05:27:31+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要Googleは、検索サービスの履歴を有効に保ちながら、今後の検索サービス上の活動をAIモデルの訓練に使わないよう選択できる設定を導入すると発表した。記事の説明では、履歴の保存とAI訓練への利用を別々に制御できるようにする変更であり、検索履歴を残したい利用者が訓練利用への同意まで維持する必要はなくなる。攻撃による侵害や脆弱性の悪用ではなく、利用者データの…",
+      "article_path": "articles/a98c77e84b1b9d42.html",
+      "original_url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html"
+    },
+    {
+      "entry_id": "e485ad793bfa6385",
+      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-01T05:10:24+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要米国サイバーセキュリティ・インフラストラクチャ安全保障庁（CISA）が、Rejetto HTTP File Server（HFS）とTYPO3に関係する二つの脆弱性を、悪用の証拠があるとして既知の悪用脆弱性カタログ（KEV）に追加したと報じられた。記事が示すCVE-2026-61500は、暗号学的に弱い擬似乱数生成器の使用に関する問題で、CVSS v4…",
+      "article_path": "articles/e485ad793bfa6385.html",
+      "original_url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+    },
+    {
+      "entry_id": "bfa7f7f6a13f36ef",
+      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-01T02:29:47+00:00",
+      "impact_level": "Low",
+      "threat_type": "Other",
+      "summary_preview": "概要Anthropicの未公開Claudeモデルが、耐量子暗号の標準方式であるML-KEMとML-DSAの安全性を支える数学的問題に対し、鍵の大きさが増す場合に既知手法より速く解く可能性のある量子アルゴリズムを見つけたと報じられた。記事の題名は実用化から遠いと位置付けており、現時点で暗号鍵を現実的に回収できる攻撃や、実装上の欠陥が示されたわけではない。仮に…",
+      "article_path": "articles/bfa7f7f6a13f36ef.html",
+      "original_url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html"
+    },
+    {
+      "entry_id": "f7b0d622646d450c",
+      "title": "A few words about Johannes and the Internet Storm Center, (Tue, Dec 1st)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-01T13:13:06+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要SANS Internet Storm Center（ISC）は、長年ディレクターを務めてきたDr. Johannes Ullrichが年末に退任する予定だと告知し、12月には通常のサイバーセキュリティ日誌に加えて、現職・元ハンドラーがISCの歴史、コミュニティ、本人との思い出を綴る特別シリーズを掲載する。これは人事と編集企画に関する案内であり、脆弱性…",
+      "article_path": "articles/f7b0d622646d450c.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33564"
+    },
+    {
+      "entry_id": "8fbabf8bb4214239",
+      "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-01T08:46:04+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要記事は、暗号に関する「重大な弱点」という研究上の評価と、組織が直ちに対処すべきサイバーセキュリティ上の危機を同一視しないよう促している。背景として、AIを用いた研究がLinuxカーネルの脆弱性発見やPHPの新たな攻撃経路の特定などにつながった事例を挙げ、研究成果の重要性と実運用リスクの評価は別の判断軸になると示唆している。実際の危険度は、弱点がどのアル…",
+      "article_path": "articles/8fbabf8bb4214239.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33562"
+    },
+    {
+      "entry_id": "78c39d983c829a1c",
+      "title": "ISC Stormcast For Tuesday, December 1st, 2026 https://isc.sans.edu/podcastdetail/10198, (Tue, Dec 1st)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-01T02:00:02+00:00",
+      "impact_level": "Info",
+      "threat_type": "Unknown",
+      "summary_preview": "概要入力から確認できるのは、SANS ISCの「Stormcast」と題するポッドキャスト項目と、2026年12月1日という掲載日時のみで、エピソードの具体的な内容は示されていない。要約欄が空で参照先もないため、取り上げた事象、対象製品、攻撃手法、影響範囲、対処策の有無はいずれも確認できず、題名から脆弱性や攻撃の存在を推定することはできない。したがって、現…",
+      "article_path": "articles/78c39d983c829a1c.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33560"
+    },
+    {
+      "entry_id": "471c615b611f93dd",
+      "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+      "source_name": "Unit 42",
+      "category": "reporting",
+      "published_at": "2026-11-30T22:00:04+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要Unit 42は、CyberAv3ngersと呼ばれる脅威グループが、インターネットから接続可能な産業制御システムを標的とした活動を確認し、水道・廃水処理分野への標的化の変化を分析したと報告している。提供された記事情報だけでは、侵入に使われた具体的な手段や対象機器、実際の被害の有無までは確認できず、脆弱性悪用、認証情報の窃取、設定不備のいずれが中心かも…",
+      "article_path": "articles/471c615b611f93dd.html",
+      "original_url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/"
+    },
+    {
+      "entry_id": "b81433dc6ee7b8b6",
+      "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起  (公開)",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-01T04:20:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JPCERT/CCは、Movable TypeにおけるOSコマンドインジェクションの脆弱性としてCVE-2026-125615に関する注意喚起を公開した。OSコマンドインジェクションが成立すると、攻撃者がアプリケーション経由で意図しないOSコマンドを実行し、ウェブサーバー上の情報取得や改変、追加侵入の足掛かりにするおそれがある。ただし、実際に成立するに…",
+      "article_path": "articles/b81433dc6ee7b8b6.html",
+      "original_url": "https://www.jpcert.or.jp/at/2026/at260036.html"
+    },
+    {
+      "entry_id": "66f494346f30f154",
+      "title": "NICT総合テストベッドの一部機能の提供終了について",
+      "source_name": "NICT NOTICE",
+      "category": "reporting",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要NICT NOTICEは、NICT総合テストベッドの一部機能の提供終了を告知している。題名からはサービス全体の停止ではなく機能の一部が対象と読み取れるが、終了する機能の名称や終了日、利用者への連絡方法は入力情報に含まれていない。利用中の組織では、当該機能に依存する実験・検証の実施可否や、保存データ、接続設定、代替環境への移行要否を確認する必要があるもの…",
+      "article_path": "articles/66f494346f30f154.html",
+      "original_url": "/publicity/topics/2026/12/01-1.html"
+    },
+    {
+      "entry_id": "d393fbf1516684a0",
+      "title": "AI が攻めてくる時代、勝負を決めるのはモデルではなくコンテキスト ～ Cloudbase の AI ペンテスト",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-11-30T23:10:02+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要ScanNetSecurityの記事タイトルは、CloudbaseのAIペンテストを題材に、AIによる攻撃・検証の成否をモデル性能だけでなく、対象環境に関するコンテキストが左右するという観点を示している。ただし、提供された入力には記事本文や参照先がなく、製品の具体的な機能、試験対象、実施結果、攻撃手順は確認できない。したがって、AIがどの脆弱性や設定不…",
+      "article_path": "articles/d393fbf1516684a0.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/01/56942.html"
+    },
+    {
+      "entry_id": "77d5ea3c4c8bcb30",
+      "title": "複数のパスワードリセット通知を検知したことを契機に調査 ～ テリロジーサービスウェアの「CloudTriage」に不正アクセス",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-11-30T23:05:11+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要ScanNetSecurityは、テリロジーサービスウェアの「CloudTriage」への不正アクセスについて、複数のパスワードリセット通知を検知したことを契機に調査が始まったと報じている。通知は異常の手掛かりになる一方、通知の発生だけでは、リセットが完了したのか、第三者がアカウントを利用したのかまでは確定できない。侵害されたアカウントに顧客環境や対応…",
+      "article_path": "articles/77d5ea3c4c8bcb30.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/01/56941.html"
+    },
+    {
+      "entry_id": "ecaaaa67dc97ee66",
+      "title": "みずほ銀行の一部顧客情報が漏えい ～ プレイド提供の「KARTE」に不正アクセス",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-11-30T23:05:10+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要記事タイトルから確認できるのは、みずほ銀行の一部顧客情報が、プレイド提供の「KARTE」への不正アクセスに関連して漏えいしたと報じられている点までとなる。入力には記事本文や参照資料が含まれないため、漏えいした情報の種類・件数、発生時期、侵入経路、攻撃者の特定状況は確認できない。顧客情報を扱う外部サービスが関与する事案では、サービス側のアカウントや連携機…",
+      "article_path": "articles/ecaaaa67dc97ee66.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/01/56940.html"
+    },
+    {
+      "entry_id": "4362b7b4e83510b8",
+      "title": "SBCメディカルグループに不正アクセス、顧客の情報を不正取得",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-11-30T23:05:07+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要SBCメディカルグループで不正アクセスが発生し、顧客情報が不正に取得されたと報じられた。入力情報に含まれるのは見出しのみで、侵入経路、対象システム、取得された情報の項目・件数、発生時期、検知時点、封じ込めや本人通知の状況は確認できない。顧客情報の取得自体は見出しで示されている一方、患者の診療情報や決済情報まで含むか、攻撃者が継続的なアクセス手段や認証情…",
+      "article_path": "articles/4362b7b4e83510b8.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/01/56939.html"
+    },
+    {
+      "entry_id": "d0f9cf9dee622791",
+      "title": "「リサーチパネル」に不正アクセス、退会者含む会員情報が漏えい",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-11-30T23:05:05+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要ScanNetSecurityの記事見出しでは、会員制の「リサーチパネル」への不正アクセスにより、退会者を含む会員情報が漏えいしたと報じている。ただし提供情報は見出しのみで、侵入経路、発生・発覚時期、対象人数、漏えい項目、攻撃者による持ち出しの確認状況は分からず、認証情報の窃取と脆弱性悪用のどちらが起点かも判断できない。退会者も対象に含まれる点は、現役…",
+      "article_path": "articles/d0f9cf9dee622791.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/01/56938.html"
+    },
+    {
+      "entry_id": "42d8d7878a9bc8fe",
+      "title": "児童扶養手当の支給停止通知書を誤って別人に送付",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-11-30T23:05:02+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要児童扶養手当の支給停止通知書が、宛先とは別の人に誤って送付された事案が報じられた。記事の題名から確認できるのは誤送付の発生までで、送付先の誤りが郵送・電子送信のどちらで起きたか、対象人数、通知書に含まれる情報、発覚後の対応は確認できない。通知書には氏名や住所に加え、手当の支給状況など生活・家族状況を推測させる情報が含まれる可能性があり、本人以外への開示…",
+      "article_path": "articles/42d8d7878a9bc8fe.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/01/56937.html"
+    },
+    {
+      "entry_id": "47b74de563c3f576",
+      "title": "Okta Japan「さわってみようAuth0！～ ゼロからわかる、はじめての Auth0 ハンズオン ～」を 12/3 にオンライン開催",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-11-30T23:00:02+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要Okta Japanが「さわってみようAuth0！～ ゼロからわかる、はじめての Auth0 ハンズオン ～」を12月3日にオンライン開催すると告知した。題名からはAuth0を初めて扱う人向けの実習形式と読み取れるが、入力情報には開催時刻、対象者、参加条件、演習内容や登録方法が含まれていない。Auth0はアプリケーションに認証・認可機能を組み込むための…",
+      "article_path": "articles/47b74de563c3f576.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/01/56936.html"
+    }
+  ]
+}
