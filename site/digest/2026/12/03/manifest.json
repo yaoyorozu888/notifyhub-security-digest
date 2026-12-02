@@ -1,0 +1,545 @@
+{
+  "date": "2026-12-03",
+  "window": {
+    "from": "2026-12-02T06:00:00+09:00",
+    "to": "2026-12-03T06:00:00+09:00"
+  },
+  "counts": {
+    "total": 36
+  },
+  "generated_at_jst": "2026-12-03T06:26:15.414310+09:00",
+  "featured_topics_config": {
+    "count": 3,
+    "categories": [
+      "the latest trends in IT",
+      "AI",
+      "Cybersecurity"
+    ]
+  },
+  "featured_topics": [
+    {
+      "topic_id": "featured-topic-1",
+      "title": "AWSがオープンウェイトモデル「Ergo」を発表、エージェント向け1.1Tパラメータ",
+      "source_name": "The Indian Express / AWS re:Invent",
+      "published_at": "2026-12-02T00:11:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要AWSはre:Invent 2026で自社初のオープンウェイト基盤モデルErgoを発表した。1.1兆パラメータのMixture-of-Experts構成で、トークンあたり約550億パラメータが活性化し、ソフトウェア工学とエージェントワークフロー向けに設計されている。Bedrock上で利用可能で、Hugging Faceにも重みが公開され、企業はプロンプ…",
+      "article_path": "articles/featured-topic-1.html",
+      "original_url": "https://indianexpress.com/article/technology/artificial-intelligence/aws-reinvent-2026-from-new-ai-models-to-custom-chips-a-look-at-key-announcements-10987447/",
+      "selection_reason": "re:Inventでの具体的な製品発表で、オープンウェイトのフロンティア級モデルという新規性が高く、単なる予測や抽象トレンドではなく企業のモデル選択・データ主権・エージェント実装に直結する。他候補の汎用予測より具体性と実務影響が優れる。",
+      "requested_category": "AI",
+      "information_sources": [
+        {
+          "title": "AWS re:Invent 2026: From new AI models to custom chips",
+          "url": "https://indianexpress.com/article/technology/artificial-intelligence/aws-reinvent-2026-from-new-ai-models-to-custom-chips-a-look-at-key-announcements-10987447/",
+          "source_type": "news"
+        },
+        {
+          "title": "Amazon launches Ergo open-weight enterprise AI model",
+          "url": "https://theartofcto.com/daily-sync/2026-12-02-daily-sync",
+          "source_type": "web"
+        },
+        {
+          "title": "AI and software news: Wednesday, Dec 2, 2026",
+          "url": "https://metarix.io/news/2026-12-02",
+          "source_type": "web"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-2",
+      "title": "GoogleがGemini 4 Liveを投入、リアルタイム音声の初応答0.39秒へ",
+      "source_name": "Metarix",
+      "published_at": "2026-12-02T08:05:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要GoogleはGemini 4 LiveとGemini 4 Live Translateを投入し、リアルタイム音声対話の初オーディオ応答を0.39秒まで短縮したと発表した。前世代Gemini 3.8 Live比で3倍超の高速化をうたう。Gemini Live APIとGoogle AI Studioでプレビュー提供され、2000超のプリセット音声やカス…",
+      "article_path": "articles/featured-topic-2.html",
+      "original_url": "https://metarix.io/news/2026-12-02",
+      "selection_reason": "リアルタイム音声モデルの具体的な性能発表で、開発者向けAPI・プロダクト体験に直結する。クラウド・AI基盤の実務トレンドとして、抽象的な年次予測より新規性と具体性が高い。",
+      "requested_category": "the latest trends in IT",
+      "information_sources": [
+        {
+          "title": "AI and software news: Wednesday, Dec 2, 2026",
+          "url": "https://metarix.io/news/2026-12-02",
+          "source_type": "news"
+        },
+        {
+          "title": "Gemini 4 Live and Gemini 4 Live Translate",
+          "url": "https://iadecider.com/ai-news/2026/12",
+          "source_type": "web"
+        },
+        {
+          "title": "Latest AI models as of 2 December",
+          "url": "https://digestai.news/models/latest",
+          "source_type": "web"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-3",
+      "title": "CISAが指摘、エージェント型AI攻撃ツールによる米政府・重要インフラへの侵入",
+      "source_name": "AboutDFIR / CyberExperts",
+      "published_at": "2026-12-02T11:35:00+00:00",
+      "impact_level": "Critical",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要CISAは、ARTEXやCairn、PentAGI、HexStrike、Cyber Strike AIといったエージェント型攻撃フレームワークが、連邦機関・州地方政府・重要インフラへの侵入段階を自動化する事例に多数対応したと明らかにした。既知の脆弱性を従来より速く再利用する傾向が強く、露出面の縮小と既知悪用リストの優先パッチが当面の防御の要になる。カナ…",
+      "article_path": "articles/featured-topic-3.html",
+      "original_url": "https://aboutdfir.com/infosec-news-nuggets-12-02-2026/",
+      "selection_reason": "政府機関が実際に対応したエージェント型攻撃の具体報告で、脆弱性悪用の自動化という実務直結の脅威。単発のCVEや噂より影響範囲と防御優先度が明確で、他カテゴリの製品発表とも領域が異なる。",
+      "requested_category": "Cybersecurity",
+      "information_sources": [
+        {
+          "title": "InfoSec News Nuggets – 12/02/2026",
+          "url": "https://aboutdfir.com/infosec-news-nuggets-12-02-2026/",
+          "source_type": "news"
+        },
+        {
+          "title": "CISA AI Attack Tools, WhatsApp iOS, CVE-2026-61500 HFS: Dec 2",
+          "url": "https://cyberexperts.com/2026-12-02/",
+          "source_type": "news"
+        },
+        {
+          "title": "IT Security News Roundup: 2026-12-02",
+          "url": "https://www.itsecuritynews.info/it-security-news-roundup-2026-12-02-ai-driven-attacks-hex-pm-rce-and-whatsapp-iphone-exploit/",
+          "source_type": "web"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "entry_id": "b32df80fdbb4a528",
+      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-02T15:30:43+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要GoogleはAndroid 17 QPR2のセキュリティ情報で、合計85件の脆弱性の修正を公表し、そのうち3件について、利用者の操作なしに端末上でコードを実行される可能性があると説明した。対象は動画デコーダーとIMSに関係する欠陥で、細工したデータの処理や通信機能が攻撃面となり得るものの、具体的な到達条件や攻撃経路は入力情報から確認できない。端末上で…",
+      "article_path": "articles/b32df80fdbb4a528.html",
+      "original_url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
+    },
+    {
+      "entry_id": "a29280b136cf3f7d",
+      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-02T14:57:04+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要Hewlett Packard Enterprise（HPE）は、Networking Central On-Premises（COP）に存在する重大な脆弱性2件へのセキュリティ更新を公開した。記事が確認できる一方のCVE-2026-137285は、CVSS 10.0のハードコードされた認証情報の脆弱性で、悪用されると機器の制御を奪われ、機微情報へアク…",
+      "article_path": "articles/a29280b136cf3f7d.html",
+      "original_url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
+    },
+    {
+      "entry_id": "c9848f02fb64af1d",
+      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-02T13:30:23+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要Djangoの保守チームは、7件のセキュリティ問題に対処する更新版として、6.1.4、6.0.11、5.2.20を公開した。報道されたCVE-2026-124827は、GeoDjangoのフォーム検証に関係し、細工された入力を処理する経路からリモートコード実行につながる可能性がある脆弱性として「Django4Shell」と呼ばれている。CVSSは9.0…",
+      "article_path": "articles/c9848f02fb64af1d.html",
+      "original_url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
+    },
+    {
+      "entry_id": "6e640f0a999ee258",
+      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-02T11:30:00+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要記事は、AI利用が現場の自発的な試行よりも経営層の方針で始まり、人事、財務、法務、事業開発などが新しいサービスの利用を求められる状況を取り上げ、技術の複雑さだけでなく導入の進め方が安全性を左右すると論じている。組織では、入力内容がサービス提供者に送られる範囲、保存や再利用の条件、利用者の権限、出力の確認責任が曖昧なまま利用が広がると、機密情報の露出や誤…",
+      "article_path": "articles/6e640f0a999ee258.html",
+      "original_url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html"
+    },
+    {
+      "entry_id": "4b4a0647b640d080",
+      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-02T09:26:17+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Malware",
+      "summary_preview": "概要Android端末を遠隔操作し、画面を外部サーバーへ送信する新たなマルウェア「TZRat」の詳細が報告された。2026年9月末から10月初めにかけ、ルーマニアとアラブ首長国連邦のAndroid利用者を狙う配布活動が確認されているが、侵入経路や感染規模は入力情報から確認できない。感染後は利用者に気付かれず端末を操作し、画面上の情報を攻撃者側へ送れるため、…",
+      "article_path": "articles/4b4a0647b640d080.html",
+      "original_url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html"
+    },
+    {
+      "entry_id": "b7df70d5c4d852e6",
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-02T06:22:12+00:00",
+      "impact_level": "High",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要Microsoftは、特定されていないインターネットサービス事業者への侵入で、攻撃者がAIを活用するセキュリティ試験用基盤CyberStrikeAIを使い、13分以内に同一事業者内のピアサーバー3台へPHPシェルを配置した事例を公表した。報道によれば、攻撃者は認証情報、使用ツール、侵入経路を繰り返し切り替えており、単一の侵入経路を遮断するだけでは追跡や…",
+      "article_path": "articles/b7df70d5c4d852e6.html",
+      "original_url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
+    },
+    {
+      "entry_id": "f79c90ea6a46974b",
+      "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-02T20:15:39+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Credential Theft",
+      "summary_preview": "概要SANS ISCの観測記事によると、SSHの22番ポートに対するパスワード推測で、claudeやopenclawというユーザー名が以前より多く試されている。LinuxサーバーへAIエージェントを導入する際、手順書を参考にこれらの名前でローカルアカウントを作る運用が、攻撃者に狙うユーザー名を与える可能性がある。攻撃が成立するには、対象サーバーのSSHが外…",
+      "article_path": "articles/f79c90ea6a46974b.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33570"
+    },
+    {
+      "entry_id": "8fbabf8bb4214239",
+      "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-02T19:03:55+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要記事は、暗号技術上の「重大な弱点」と、組織が直ちに重大なサイバーセキュリティ事案として扱うべき状況は同じではない、という評価上の区別を扱う。背景として、AIを使った研究によりLinuxカーネルの脆弱性やPHPの新たな攻撃経路が見つかった事例に加え、数学上の証明に関する報告も紹介している。暗号上の弱点が実害につながるかは、対象の方式や実装が実環境で使われ…",
+      "article_path": "articles/8fbabf8bb4214239.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33562"
+    },
+    {
+      "entry_id": "65007ac3e42bd426",
+      "title": "ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200, (Wed, Dec 2nd)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-02T02:00:02+00:00",
+      "impact_level": "Info",
+      "threat_type": "Unknown",
+      "summary_preview": "概要入力から確認できるのは、SANS ISCの「Stormcast」と題された音声番組の配信情報と、2026年12月2日付の日時に限られる。記事本文の要約、音声の内容、参照先は提供されていないため、取り上げられた脆弱性や攻撃手法、対象製品を特定できず、具体的な脅威評価には進めない。したがって、番組名や配信元だけを根拠に、攻撃の発生、悪用の有無、組織への影響…",
+      "article_path": "articles/65007ac3e42bd426.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33566"
+    },
+    {
+      "entry_id": "3beb1dc3fee4c30b",
+      "title": "Secure, Scalable, and Under Your Control: The Case for Sovereign Resilience",
+      "source_name": "Cisco Security Blog",
+      "category": "reporting",
+      "published_at": "2026-12-02T16:00:51+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要Cisco Security Blogは、サイバー攻撃、量子計算に伴うリスク、地政学的な混乱に直面する組織に向け、データを保護し、その管理権限を保つための「主権的レジリエンス」の考え方を提示している。主眼は、単一の防御製品や復旧手順ではなく、データへの統制を維持しながら、環境の変化や障害から事業を継続できる戦略を持つことにある。組織で検討する際は、デー…",
+      "article_path": "articles/3beb1dc3fee4c30b.html",
+      "original_url": "https://blogs.cisco.com/security/the-case-for-sovereign-resilience/"
+    },
+    {
+      "entry_id": "7e0044eeb7d8594f",
+      "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+      "source_name": "Unit 42",
+      "category": "reporting",
+      "published_at": "2026-12-02T15:00:42+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Malware",
+      "summary_preview": "概要Unit 42は、Pythonで作られたWindows向け遠隔操作型マルウェア「Neural Override」を分析し、Telegramを通信経路として、ランサムウェア実行、サービス妨害、認証情報窃取、SCADA関連のコマンド実行を狙う機能を報告した。記事の題名と概要によれば、AIを攻撃計画に使うとされるが、どの処理をAIが担うのか、人の操作なしに攻…",
+      "article_path": "articles/7e0044eeb7d8594f.html",
+      "original_url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/"
+    },
+    {
+      "entry_id": "fd5cab22f69cab85",
+      "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
+      "source_name": "Unit 42",
+      "category": "reporting",
+      "published_at": "2026-12-01T23:00:43+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Exploit",
+      "summary_preview": "概要Unit 42は、Windowsの保護プロセス機構PPLを回避し、EDRへの干渉を試みる概念実証コード「PPLhost」を公開した。記事では、BYOVSDLLとカスタムサービスルーチンを利用する手法が示されているが、攻撃の成立には対象端末での管理者権限取得が先行するため、初期侵入を単独で実現する攻撃ではない。PPL回避が成功すれば、保護されたセキュリテ…",
+      "article_path": "articles/fd5cab22f69cab85.html",
+      "original_url": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/"
+    },
+    {
+      "entry_id": "ffd5aaaba622c84c",
+      "title": "A Tipping Point: Incident Response and  This Moment in Cybersecurity",
+      "source_name": "Unit 42",
+      "category": "reporting",
+      "published_at": "2026-12-01T21:45:59+00:00",
+      "impact_level": "Info",
+      "threat_type": "Advisory",
+      "summary_preview": "概要Unit 42の記事は、AIの利用によってサイバー攻撃の速度と量が増しているとの見方を示し、防御側にもAIを活用した対策と自律的な封じ込めを取り入れるよう促す内容となる。攻撃者が偵察や攻撃準備をAIで効率化すれば、個々の手口が高度化するだけでなく、複数の標的への展開が速まり、従来の人手による確認や判断が間に合わない局面も想定される。ただし、この記事の要…",
+      "article_path": "articles/ffd5aaaba622c84c.html",
+      "original_url": "https://unit42.paloaltonetworks.com/black-october/"
+    },
+    {
+      "entry_id": "2d9bf4a75761ad24",
+      "title": "Weekly Report: GeoServerに複数の脆弱性",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-02T00:07:00+00:00",
+      "impact_level": "Low",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JPCERT/CCの週次報告は、地理空間情報を配信・管理するGeoServerに複数の脆弱性があるとして取り上げている。今回与えられた情報は見出し相当の記述に限られ、個別のCVE、対象版、攻撃条件、修正版、悪用確認の有無は確認できないため、認証不要の遠隔攻撃や特定機能・拡張機能への依存を前提に評価してはならない。脆弱性の種類次第では、サービス停止、サー…",
+      "article_path": "articles/2d9bf4a75761ad24.html",
+      "original_url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#1"
+    },
+    {
+      "entry_id": "a9b6800a46c4bd2b",
+      "title": "Weekly Report: Drupal coreに例外的状況に対する確認が不適切である脆弱性",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-02T00:07:00+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JPCERT/CCの週次報告に、Drupal coreで例外的な状況への確認が不適切となる脆弱性が掲載された。ただし、入力情報にはCVE番号、影響する版、脆弱性の具体的な処理箇所、修正版の情報がなく、攻撃の成立条件や悪用状況は確認できない。一般に例外処理の不備は、異常な入力や処理失敗時に本来の検証・認可が迂回されたり、意図しない状態に移ったりする可能性…",
+      "article_path": "articles/a9b6800a46c4bd2b.html",
+      "original_url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#2"
+    },
+    {
+      "entry_id": "d89cd011e7b969ba",
+      "title": "Weekly Report: 複数のJenkinsプラグインに脆弱性",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-02T00:07:00+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JPCERT/CCの週次報告は、Jenkinsの複数プラグインに脆弱性があることを取り上げているが、入力情報には対象プラグイン名、影響バージョン、CVE、修正版、攻撃条件が示されていない。Jenkinsはソースコードの取得からビルド、成果物の配布までを担うことがあり、プラグインの権限や配置によっては、脆弱性の悪用がジョブ設定、認証情報、ビルド成果物に及…",
+      "article_path": "articles/d89cd011e7b969ba.html",
+      "original_url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#3"
+    },
+    {
+      "entry_id": "94dce32a28c1cfaa",
+      "title": "Weekly Report: 複数のMozilla製品に脆弱性",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-02T00:07:00+00:00",
+      "impact_level": "Info",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JPCERT/CCの週次報告には、複数のMozilla製品に脆弱性があるとの項目が掲載されているが、入力情報から確認できるのは見出し相当の記述に限られる。対象製品名、影響を受ける版、修正版、脆弱性の成立条件や攻撃手法は示されておらず、製品の利用有無だけでは自組織への該当性を判断できない。悪用の有無や影響範囲は未確認であり、細工したページやファイルの閲覧…",
+      "article_path": "articles/94dce32a28c1cfaa.html",
+      "original_url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#4"
+    },
+    {
+      "entry_id": "48a5717d23781804",
+      "title": "Weekly Report: Apache Tomcatに複数の脆弱性",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-02T00:07:00+00:00",
+      "impact_level": "Low",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JPCERT/CCの週次報告で、Apache Tomcatに複数の脆弱性があるとの情報が取り上げられている。ただし、入力された情報には脆弱性の内容、CVE番号、影響を受けるバージョン、修正版の有無が示されておらず、個々の問題の深刻度や適用条件は特定できない。一般に、Tomcatの脆弱性は、外部から到達可能なサーバーか、特定の機能や設定が有効か、攻撃者に…",
+      "article_path": "articles/48a5717d23781804.html",
+      "original_url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#5"
+    },
+    {
+      "entry_id": "bd4b327a45852627",
+      "title": "Weekly Report: OpenSSLに複数の脆弱性",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-02T00:07:00+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JPCERT/CCの週次報告で、OpenSSLに複数の脆弱性があるとの情報が取り上げられた。提示された情報は見出しのみで、対象バージョン、脆弱性の成立条件、修正版の有無や回避策は確認できないため、個々の環境への影響はまだ判定できない。悪用には、利用中のOpenSSLが該当バージョンであることに加え、脆弱性が要求する通信や処理に到達できる構成が必要となる…",
+      "article_path": "articles/bd4b327a45852627.html",
+      "original_url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#6"
+    },
+    {
+      "entry_id": "54ef1eeaf82e7129",
+      "title": "Weekly Report: 複数のVMware製品に脆弱性",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-02T00:07:00+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JPCERT/CCの週次報告に、複数のVMware製品に脆弱性があるとの情報が掲載された。入力情報には対象製品名、脆弱性の内容、CVE番号、修正状況が含まれておらず、認証の要否や攻撃成立に必要な構成も確認できないため、現時点で悪用方法や必要権限を特定できない。脆弱性が悪用された場合の影響は欠陥の種類と製品の役割に左右され、管理基盤や仮想化基盤に及ぶなら…",
+      "article_path": "articles/54ef1eeaf82e7129.html",
+      "original_url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#7"
+    },
+    {
+      "entry_id": "0fefd445a996df4d",
+      "title": "Weekly Report: 複数のASUS製品に脆弱性",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-02T00:07:00+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JPCERT/CCの週次報告に、複数のASUS製品に関する脆弱性情報が掲載されたが、入力情報からは対象製品、影響する版、脆弱性の内容や識別番号を特定できない。脆弱性が悪用される可能性はあるものの、攻撃に必要な権限やネットワーク上の露出条件、遠隔から攻撃できるかは未確認であり、現時点で具体的な攻撃手順や悪用状況を断定できない。影響範囲は製品と版の組み合わ…",
+      "article_path": "articles/0fefd445a996df4d.html",
+      "original_url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#8"
+    },
+    {
+      "entry_id": "80f55d72a0be1197",
+      "title": "Weekly Report: 複数のAdobe製品に脆弱性",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-02T00:07:00+00:00",
+      "impact_level": "Info",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JPCERT/CCの週次報告に、複数のAdobe製品に脆弱性があるとの情報が掲載された。入力情報には製品名、対象バージョン、CVE番号、脆弱性の種類、修正状況が含まれておらず、任意コード実行や情報漏えいなど、成立した場合の具体的な影響は判断できない。組織内で該当製品が使われている場合、攻撃者が悪用できる条件は製品や設定によって異なるため、見出しだけから…",
+      "article_path": "articles/80f55d72a0be1197.html",
+      "original_url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#9"
+    },
+    {
+      "entry_id": "dd0d86716e67a364",
+      "title": "Weekly Report: Hex.pmに信頼できないデータのデシリアライゼーションの脆弱性",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-02T00:07:00+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JPCERT/CCの週刊報告は、Hex.pmにおける信頼できないデータのデシリアライゼーション脆弱性を取り上げている。Hex.pmはElixir/Erlang向けのパッケージ管理基盤として使われるが、今回の脆弱性が公開サービス、利用者側のツール、または特定の処理経路のどこに存在するかは、入力情報から確認できない。一般にこの種の欠陥は、攻撃者が細工したデ…",
+      "article_path": "articles/dd0d86716e67a364.html",
+      "original_url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#10"
+    },
+    {
+      "entry_id": "5020f639a9e09a45",
+      "title": "Weekly Report: Ghostscriptに解放済みメモリの使用の脆弱性",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-02T00:07:00+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JPCERT/CCの週次報告は、Ghostscriptに解放済みメモリの使用に関する脆弱性があると取り上げている。ただし、提供情報は項目名に限られ、CVE、影響を受ける版、修正版、悪用確認の有無は読み取れない。GhostscriptはPostScriptなどの文書を解釈・変換する用途で組み込まれるため、攻撃者が細工した文書を組織内の変換処理に投入できる…",
+      "article_path": "articles/5020f639a9e09a45.html",
+      "original_url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#11"
+    },
+    {
+      "entry_id": "776b55c01b2a43fa",
+      "title": "Weekly Report: 複数のElastic製品に脆弱性",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-02T00:07:00+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JPCERT/CCの週次報告は、複数のElastic製品に脆弱性があることを取り上げている。提示された情報には対象製品の内訳、影響する版、脆弱性の内容、修正版の有無がなく、攻撃者がどの条件で侵入や権限取得を行えるかは確認できない。したがって、Elastic製品を利用している組織では、製品名だけで一律に緊急対応へ移るのではなく、自己管理環境とクラウドサー…",
+      "article_path": "articles/776b55c01b2a43fa.html",
+      "original_url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#12"
+    },
+    {
+      "entry_id": "059d578d062e39f8",
+      "title": "Weekly Report: Google Chromeに不適切な入力検証の脆弱性",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-02T00:07:00+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JPCERT/CCの週次報告に、Google Chromeの不適切な入力検証に関する脆弱性が掲載された。ただし、提示された情報にはCVE番号、影響を受ける版、修正版、攻撃条件、想定される被害の記載がなく、脆弱性の具体的な成立条件は特定できない。入力検証の不備は、処理対象の値が想定外の形式や範囲でも後続処理へ渡る問題を指すが、それだけで任意コード実行や情…",
+      "article_path": "articles/059d578d062e39f8.html",
+      "original_url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#13"
+    },
+    {
+      "entry_id": "a0b957aee0ebd0e7",
+      "title": "Weekly Report: 複数のHPE製品に脆弱性",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-02T00:07:00+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JPCERT/CCの週次報告は、複数のHPE製品に脆弱性がある情報を取り上げているが、入力情報から確認できるのは対象が複数製品に及ぶ点までで、個別製品名、版、CVE、深刻度、修正版の有無は特定できない。脆弱性の存在だけでは攻撃成立条件は決まらず、認証前に到達できる欠陥なのか、管理画面へのアクセスや特定設定が必要なのかによって、外部からの侵入リスクは大き…",
+      "article_path": "articles/a0b957aee0ebd0e7.html",
+      "original_url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#14"
+    },
+    {
+      "entry_id": "659886045ccaa9c8",
+      "title": "Weekly Report: JPCERT/CCが「TSUBAMEレポート Overflow（2026年7-9月）」を公開",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-02T00:07:00+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要JPCERT/CCが、2026年7〜9月を対象とする「TSUBAMEレポート Overflow」を公開した。TSUBAMEはインターネット上の通信を観測する仕組みであり、この種の報告は、外部からの探索や攻撃試行の傾向を把握し、自組織の境界防御や監視対象を見直す材料になる。観測された通信は攻撃の試行を示す場合がある一方、通信量だけでは対象システムへの侵入…",
+      "article_path": "articles/659886045ccaa9c8.html",
+      "original_url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#15"
+    },
+    {
+      "entry_id": "a4b86b2c69194e4e",
+      "title": "Metabase のパスワードリセット機能における SQL Injection の脆弱性（Scan Tech Report）",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-01T23:15:02+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要記事タイトルから、Metabaseのパスワードリセット機能にSQLインジェクションの脆弱性が報告されたことは読み取れるが、本文や参照先がなく、対象バージョン、攻撃条件、修正版の有無は確認できない。攻撃が成立するには、リセット処理が受け取る値などを通じて、攻撃者の入力が安全に処理されずSQL文へ影響する必要があるが、認証の要否や外部公開の要否も不明なため…",
+      "article_path": "articles/a4b86b2c69194e4e.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56950.html"
+    },
+    {
+      "entry_id": "2cc1e1ff984e3df3",
+      "title": "Okta Blog 第22回 最先端AIモデル「GPT 5.5 Cyber」と「Mythos」を用いた脆弱性探索パイプライン構築と人との協調",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-01T23:10:02+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要ScanNetSecurityの記事タイトルは、Okta Blogの第22回として、GPT 5.5 CyberとMythosを使った脆弱性探索の工程と、人間との協調を取り上げている。タイトルから読み取れるのは探索パイプラインの構築と協調という主題までで、モデルの提供状況、評価方法、対象製品、発見した脆弱性の有無や修正状況は、提示された情報から確認できな…",
+      "article_path": "articles/2cc1e1ff984e3df3.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56949.html"
+    },
+    {
+      "entry_id": "b3aa8befbae1492d",
+      "title": "同環境のブログ用ソフトの脆弱性を悪用か ～「RAGTAG Online」不正アクセスで延べ約120万件流出の可能性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-01T23:05:11+00:00",
+      "impact_level": "High",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要提供された記事情報では、「RAGTAG Online」への不正アクセスにより、延べ約120万件の情報が流出した可能性が報じられている。見出しは、同じ環境にあるブログ用ソフトの脆弱性が侵入に悪用された可能性を示すが、ソフト名、脆弱性の内容、侵入経路、悪用に必要な条件は示されていない。仮に同一サーバーや共通の実行基盤に複数のサービスが置かれていた場合、脆弱…",
+      "article_path": "articles/b3aa8befbae1492d.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56948.html"
+    },
+    {
+      "entry_id": "5e3c2256d9a3e9c5",
+      "title": "異常な予約データの登録で不正アクセスが発覚、「モスのネット注文」で最大10万件漏えいの可能性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-01T23:05:08+00:00",
+      "impact_level": "High",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要報道によると、「モスのネット注文」で異常な予約データが登録されていたことをきっかけに不正アクセスが発覚し、最大10万件の情報が漏えいした可能性がある。記事の題名から確認できるのは、異常な予約データの登録と不正アクセスの発覚、漏えい可能性の上限までであり、攻撃者がどの機能を使い、どのような権限で処理を実行したかは示されていない。予約データの登録が攻撃の入…",
+      "article_path": "articles/5e3c2256d9a3e9c5.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56947.html"
+    },
+    {
+      "entry_id": "da8acf81960c5df2",
+      "title": "三菱UFJ eスマート証券がメンテナンス作業中に実際の取引と異なる「約定通知」「失効通知」を誤送信",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-01T23:05:05+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Other",
+      "summary_preview": "概要三菱UFJ eスマート証券で、メンテナンス作業中に、実際の取引状況とは異なる「約定通知」や「失効通知」が顧客へ誤送信されたと報じられた。通知が誤っていても、実際の注文・約定状態まで誤っていたとは限らず、まず通知内容と取引履歴、注文状態を分けて確認する必要がある。顧客が誤通知を根拠に再注文や取消を行えば、意図しないポジションや問い合わせ増加につながる可能…",
+      "article_path": "articles/da8acf81960c5df2.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56946.html"
+    },
+    {
+      "entry_id": "da501f3fc4d380ab",
+      "title": "エポスカード利用者の個人情報が漏えい ～ 丸井グループが利用するマーケティング支援ツール「KARTE」に不正アクセス",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-01T23:05:02+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要入力された見出しは、丸井グループが利用するマーケティング支援ツール「KARTE」への不正アクセスにより、エポスカード利用者の個人情報が漏えいしたと報じている。記事本文や参照先の情報が入力に含まれていないため、発生時期、対象者数、漏えいした項目、攻撃経路、現在の封じ込め状況は確認できない。不正アクセスの原因が、委託先環境の侵害、利用アカウントの窃取、設定…",
+      "article_path": "articles/da501f3fc4d380ab.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56945.html"
+    },
+    {
+      "entry_id": "57d22936c5403305",
+      "title": "GMOサイバーセキュリティ byイエラエ、「AIホワイトハッカー侵入テスト」を100社限定で無償提供",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-01T23:00:08+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要記事タイトルから確認できるのは、GMOサイバーセキュリティ byイエラエが「AIホワイトハッカー侵入テスト」を100社限定で無償提供すると告知したことまでで、提供開始日や申込条件、対象となるシステムの範囲は確認できない。侵入テストは、許可を得た環境に対して攻撃者の手法を用い、弱点が実際の侵入や権限拡大につながるかを確かめる取り組みだが、今回のサービスで…",
+      "article_path": "articles/57d22936c5403305.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56944.html"
+    },
+    {
+      "entry_id": "36b1d8c54f3001c0",
+      "title": "オンラインセミナー「5社の解説を一度に聴ける、SCS★3対策セミナー【無料の簡易診断付き】」12/15開催、HENNGE 川田氏登壇",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-01T23:00:03+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要ScanNetSecurityは、12月15日にオンラインセミナー「5社の解説を一度に聴ける、SCS★3対策セミナー【無料の簡易診断付き】」が開催され、HENNGEの川田氏が登壇すると告知している。題名からは、複数社の解説を通じてSCS★3への対応を扱い、参加者に無料の簡易診断を提供する企画と読み取れるが、診断の対象範囲や評価基準、参加条件は入力情報か…",
+      "article_path": "articles/36b1d8c54f3001c0.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56943.html"
+    }
+  ]
+}
