@@ -1,0 +1,327 @@
+<!-- article.html テンプレート（生成用） (例: /digest/YYYY/MM/DD/articles/<entry_id>.html)
+     サーバ側（Function）で {{...}} を置換して出力してください。
+-->
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/favicon-192.png" />
+  <title>Perspectives on the Cryptographic Threat Horizon | NotifyHub Cybersecurity Daily Report</title>
+  <style>
+    :root{
+      --bg:#0b1020; --panel:#0f1730; --panel2:#121c3a;
+      --text:#e7ecff; --muted:#a9b4df; --line:#22305b;
+      --accent:#7aa2ff; --good:#4ade80; --warn:#fbbf24; --bad:#fb7185;
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+      --radius:18px;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "Noto Sans JP", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+      background: radial-gradient(1000px 700px at 20% -10%, rgba(122,162,255,.25), transparent 60%),
+                  radial-gradient(900px 600px at 90% 10%, rgba(251,113,133,.12), transparent 55%),
+                  var(--bg);
+      color:var(--text);
+    }
+    a{color:inherit}
+    .wrap{max-width:960px; margin:0 auto; padding:22px 18px 44px}
+    .topbar{
+      display:flex; justify-content:space-between; align-items:center; gap:12px;
+      margin-bottom:12px;
+    }
+    .crumb a{
+      text-decoration:none;
+      display:inline-flex; align-items:center; gap:8px;
+      padding:8px 10px;
+      border-radius:12px;
+      border:1px solid rgba(34,48,91,.9);
+      background:rgba(11,16,32,.55);
+      font-size:12px;
+      color:var(--text);
+    }
+    .crumb a:hover{border-color:rgba(122,162,255,.65)}
+    .chip{
+      display:inline-flex; align-items:center; gap:8px;
+      background:rgba(27,38,80,.75);
+      border:1px solid rgba(34,48,91,.9);
+      padding:7px 10px; border-radius:999px;
+      font-size:12px; color:var(--muted);
+      backdrop-filter: blur(10px);
+      white-space:nowrap;
+    }
+    .chip strong{color:var(--text); font-weight:650}
+    .panel{
+      background: linear-gradient(180deg, rgba(15,23,48,.9), rgba(15,23,48,.75));
+      border:1px solid rgba(34,48,91,.9);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+    }
+    .head{
+      padding:16px 16px 12px;
+      border-bottom:1px solid rgba(34,48,91,.9);
+      background:rgba(18,28,58,.55);
+    }
+    h1{
+      margin:0;
+      font-size:20px;
+      line-height:1.35;
+      letter-spacing:.15px;
+    }
+    .meta{
+      margin-top:10px;
+      display:flex; gap:10px; flex-wrap:wrap;
+      color:var(--muted);
+      font-size:12px;
+      line-height:1.6;
+    }
+    .meta a{color:var(--muted)}
+    .meta a:hover{color:var(--accent)}
+    .tags{
+      margin-top:12px;
+      display:flex; gap:8px; flex-wrap:wrap;
+    }
+    .tag{
+      font-size:11px;
+      padding:6px 9px;
+      border-radius:999px;
+      background:rgba(27,38,80,.65);
+      border:1px solid rgba(34,48,91,.9);
+      color:var(--muted);
+      white-space:nowrap;
+    }
+    .tag.level-Critical{border-color:rgba(251,113,133,.65); color:#ffd0d7}
+    .tag.level-High{border-color:rgba(251,191,36,.65); color:#ffe9b0}
+    .tag.level-Medium{border-color:rgba(122,162,255,.65); color:#dbe6ff}
+    .tag.level-Low{border-color:rgba(74,222,128,.55); color:#d0ffe2}
+    .tag.level-Info{border-color:rgba(169,180,223,.55); color:rgba(169,180,223,.95)}
+    .body{
+      padding:16px;
+      display:flex;
+      flex-direction:column;
+      gap:14px;
+    }
+    .section{
+      background:rgba(18,28,58,.35);
+      border:1px solid rgba(34,48,91,.75);
+      border-radius:16px;
+      padding:14px;
+    }
+    .section h2{
+      margin:0 0 10px;
+      font-size:14px;
+      letter-spacing:.1px;
+    }
+    .ruleReason{
+      color:var(--muted);
+      font-size:12px;
+      line-height:1.65;
+      white-space:pre-wrap;
+    }
+    .infoSources{
+      color:var(--muted);
+      font-size:12px;
+      line-height:1.5;
+    }
+    .infoSourceRow{
+      margin:0;
+      padding:0;
+    }
+    .infoSourceRow + .infoSourceRow{
+      margin-top:2px;
+    }
+
+    /* --- summary_html styles (OpenAI output uses h4/p/ul/li/strong/code/br) --- */
+    .summary h4{
+      margin:14px 0 8px;
+      font-size:13px;
+      letter-spacing:.1px;
+      padding-left:10px;
+      border-left:3px solid rgba(122,162,255,.65);
+      color: rgba(231,236,255,.95);
+    }
+    .summary p{margin:8px 0; color:rgba(231,236,255,.92); line-height:1.75}
+    .summary ul, .summary ol{margin:8px 0 8px 1.2em; padding:0}
+    .summary li{margin:6px 0; color:rgba(231,236,255,.92); line-height:1.7}
+    .summary strong{
+      color:var(--text);
+      font-weight:750;
+      padding:0 .2em;
+      border-radius:8px;
+      background: linear-gradient(transparent 60%, rgba(122,162,255,.22) 60%);
+    }
+    .summary code{
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      font-size: 12px;
+      padding: 2px 6px;
+      border-radius: 8px;
+      background: rgba(11,16,32,.6);
+      border: 1px solid rgba(34,48,91,.85);
+      color: rgba(231,236,255,.95);
+      white-space: nowrap;
+    }
+
+    .terms{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:10px;
+    }
+    @media (max-width: 860px){
+      .terms{grid-template-columns: 1fr}
+    }
+    .termCard{
+      background:rgba(11,16,32,.45);
+      border:1px solid rgba(34,48,91,.85);
+      border-radius:14px;
+      padding:12px;
+      min-width:0;
+    }
+    .termCard .term{
+      font-weight:700;
+      font-size:13px;
+      margin:0 0 8px;
+      word-break:break-word;
+    }
+    .termCard .exp{
+      margin:0;
+      color:rgba(231,236,255,.9);
+      line-height:1.7;
+      font-size:12px;
+      white-space:pre-wrap;
+    }
+    .subSectionTitle{
+      margin:16px 0 8px;
+      font-size:12px;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+      color:var(--muted);
+    }
+    .deepDive{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:10px;
+      margin-top:8px;
+    }
+    .deepDiveCard{
+      background:rgba(12,20,38,.6);
+    }
+
+    .footer{
+      margin-top:14px;
+      color:rgba(169,180,223,.75);
+      font-size:12px;
+      line-height:1.7;
+      text-align:center;
+    }
+    .btnRow{display:flex; gap:10px; flex-wrap:wrap; margin-top:10px}
+    .linkbtn{
+      text-decoration:none;
+      display:inline-flex; align-items:center; justify-content:center;
+      padding:8px 10px;
+      border-radius:12px;
+      border:1px solid rgba(34,48,91,.9);
+      background:rgba(11,16,32,.55);
+      font-size:12px;
+      color:var(--text);
+    }
+    .linkbtn:hover{border-color:rgba(122,162,255,.65)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="crumb">
+        <!-- ../index.html は通常 "../index.html" でOK -->
+        <a href="../index.html">← 日次トップへ戻る</a>
+      </div>
+      <div class="chip">entry_id <strong class="mono">ee60041da0d7c9ee</strong></div>
+    </div>
+
+    <div class="panel">
+      <div class="head">
+        <h1>Perspectives on the Cryptographic Threat Horizon</h1>
+
+        <div class="meta">
+          <span>🗞️ Unit 42</span>
+          <span>🕒 2026-12-03T08:00:38+09:00</span>
+          <span>🔗 <a href="https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/" target="_blank" rel="noopener noreferrer">原文を開く</a></span>
+        </div>
+
+        <div class="tags">
+          <span class="tag level-Medium">Impact: Medium</span>
+          <span class="tag">Advisory</span>
+        </div>
+
+        <div class="btnRow">
+          <a class="linkbtn" href="https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/" target="_blank" rel="noopener noreferrer">原文リンク</a>
+          <a class="linkbtn" href="https://www.notifyhub.site/digest/2026/12/04/">日次トップ</a>
+        </div>
+      </div>
+
+      <div class="body">
+        
+        <div class="section">
+          <h2>Impact判定理由</h2>
+          <div class="ruleReason">将来の復号を見越したデータ取得は、長期機密情報の漏えい影響を拡大し得る一方、記事要約には実用的な量子復号や具体的な侵害、対象製品の情報がない。
+Unit 42のベンダー分析記事で、修正配布や確認済みの悪用情報を伴わないため、即時の緊急対応とはせず中程度と評価する。</div>
+        </div>
+        <div class="section summary">
+          <h2>🧾 要約（ChatGPT / gpt-6-luna）</h2>
+          <!-- 注意：summary_html は「許可タグのみ」にサーバ側でバリデーションしてから埋め込む想定 -->
+          <h4>概要</h4><p>Unit 42の記事は、量子計算の進展に備える暗号対応を、単一の暗号アルゴリズムを置き換える作業ではなく、利用状況を把握し、必要時に方式や鍵、証明書を切り替えられる運用能力として捉えるべきだと論じている。記事は攻撃者が将来の復号を見越して準備していると述べ、通信や保存データを現在取得して保管し、量子計算が十分実用化した段階で復号する<strong>「今収集し後日復号」</strong>のシナリオを懸念として挙げる。影響は特定の装置に限らず、TLS、VPN、PKI、ソフトウェア署名、バックアップ、委託先との連携など、脆弱な暗号方式や鍵交換に依存する経路へ波及し得るが、実際の範囲は採用方式、データ保持期間、外部接続、更新可能性に左右される。したがって、直ちに全暗号を交換するより、<strong>暗号利用の棚卸し</strong>、機密性の有効期間による優先順位付け、ベンダー依存や交換不能な機器の特定を先行し、移行計画と相互運用試験を進める判断が現実的になる。ただし、提示された要約には実用的な量子復号の成立、具体的な侵害事例、対象アルゴリズムや製品、移行期限、観測可能な侵害指標が示されておらず、脅威の時期や自組織への直接的な影響は<strong>未確認</strong>として扱う必要がある。</p>
+        </div>
+
+        <div class="section">
+          <h2>📌 キーワード解説</h2>
+          <div class="terms">
+            <div class="termCard">
+  <div class="term">暗号アジリティ（Crypto-agility）</div>
+  <p class="exp">暗号方式や鍵、証明書を、影響範囲を管理しながら切り替える設計・運用能力。固定方式の更新とは異なり、次の変更にも迅速に対応できる状態を指す。</p>
+</div>
+<div class="termCard">
+  <div class="term">今収集し後日復号（Harvest Now, Decrypt Later）</div>
+  <p class="exp">現在取得した暗号文を保存し、将来の計算能力や解読手段の進展後に復号する戦略。今すぐ通信を破る攻撃とは区別する。</p>
+</div>
+<div class="termCard">
+  <div class="term">耐量子計算機暗号（PQC）</div>
+  <p class="exp">量子計算機による既知の攻撃に耐えることを狙う暗号方式。既存暗号の鍵を単に長くする対策とは別に、標準化や実装互換性の検証が必要になる。</p>
+</div>
+          </div>
+          <h3 class="subSectionTitle">深掘り解説</h3>
+          <div class="deepDive">
+            <div class="termCard deepDiveCard">
+  <div class="term">暗号移行を「方式の交換」ではなく変更可能性の設計として進める</div>
+  <p class="exp">暗号アジリティの要点は、新しい暗号方式を一度導入することではなく、将来の変更を限定された範囲で安全に実施できる状態を作ることにある。暗号はアプリケーションだけでなく、通信設定、証明書の発行・更新、鍵管理装置、端末、バックアップ、委託先のサービスにも組み込まれている。方式名だけを一覧化しても、どのシステムがどの鍵や証明書に依存し、停止時に何へ影響するかが分からなければ移行順を決めにくい。
+
+棚卸しでは、暗号の用途を分けて記録する。通信の鍵交換、保存データの暗号化、電子署名では、守る対象も移行時の影響も異なる。さらに、データが何年間機密でなければならないか、外部から取得され得るか、暗号方式を変更できるかを合わせて確認する。例えば、長期間秘匿する医療記録を扱う組織では、通信経路だけでなく、暗号化バックアップや委託先での保管、復号鍵の管理も優先調査の対象になる。これは全データが直ちに危険という意味ではなく、将来の復号で損失が大きい情報から準備するための判断軸になる。
+
+移行試験では、新方式が動くことだけでなく、相手先との接続、証明書更新、障害時の復旧、旧方式への意図しない切り戻しも検証する。例えば、新旧方式を併用する期間に、接続失敗を避ける設定が旧方式への自動降格を許していないかを確認する。CSIRTは侵害の有無だけでなく、暗号設定の変更記録、期限切れ証明書、想定外の旧方式利用を監視し、資産管理や調達部門と移行計画を共有する。これにより、将来の脅威が具体化した際に、全社一斉の緊急変更ではなく、影響を把握した段階的な切り替えを選びやすくなる。</p>
+</div>
+          </div>
+        </div>
+
+        
+
+        <div class="section">
+          <h2>🕘 生成情報</h2>
+          <div class="ruleReason">
+対象期間：2026-12-03T06:00:00+09:00 〜 2026-12-04T06:00:00+09:00
+生成時刻：2026-12-04T06:27:13.037377+09:00
+免責：本ページは自動生成です。最終判断は原文の確認を推奨します。
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      notifyhub.site
+    </div>
+  </div>
+</body>
+</html>

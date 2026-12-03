@@ -5,9 +5,9 @@
     "to": "2026-12-04T06:00:00+09:00"
   },
   "counts": {
-    "total": 1
+    "total": 25
   },
-  "generated_at_jst": "2026-12-04T00:38:35.894837+09:00",
+  "generated_at_jst": "2026-12-04T06:27:13.037377+09:00",
   "featured_topics_config": {
     "count": 3,
     "categories": [
@@ -19,96 +19,144 @@
   "featured_topics": [
     {
       "topic_id": "featured-topic-1",
-      "title": "AWS AI Factoriesが顧客データセンターでClaudeとOpenAIモデルの推論を開始",
-      "source_name": "AWS",
-      "published_at": "2026-12-02T14:00:00+00:00",
+      "title": "AWS re:InventでAthenaにDuckDBエンジンを統合、分析基盤をエージェント時代向けに刷新",
+      "source_name": "TechTarget / AWS",
+      "published_at": "2026-12-03T14:30:00+00:00",
       "impact_level": "High",
       "threat_type": "Other",
-      "summary_preview": "概要AWSはAI Factories経由でAnthropicのClaudeとOpenAIモデルを、顧客自身のデータセンター内で推論実行可能にした。顧客がスペース・電力・冷却を用意し、AWSが専用AI基盤を構築・運用する形態で、Bedrock APIをそのまま使える。入力・出力をオンプレに留め、Nitro Systemで運用者アクセスを遮断する点が主権・規制…",
+      "summary_preview": "概要AWSはre:Invent 2026でAmazon AthenaにDuckDBエンジンをプレビュー導入した。100GB超のクエリで最大2倍高速、コスト最大50%削減をうたう。DuckDB SQLを分析共通方言とし、EMRやRedshiftへも展開予定。AIエージェントが多数の小クエリを並行実行する用途を想定し、ローカルDuckDBからスケール可能なワー…",
       "article_path": "articles/featured-topic-1.html",
-      "original_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
-      "selection_reason": "エンタープライズITのハイブリッド基盤とデータ主権要件に直結する具体的なインフラ提供開始で、汎用予測レポートより実務影響が大きく、クラウド・半導体・SaaS領域の他候補と発信元・技術領域が異なる",
+      "original_url": "https://www.techtarget.com/news/why-duckdb-amplify-and-context-made-headlines-at-aws-reinvent-2026/876328/",
+      "selection_reason": "re:Invent期間中の具体的なデータ基盤製品発表で、汎用予測レポートではなく実装可能なSQL統一と性能・コスト改善が明確。クラウド分析とオープンソースの組み合わせが他候補より実務直結で多様。",
       "requested_category": "the latest trends in IT",
       "information_sources": [
         {
-          "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
-          "source_type": "official"
-        },
-        {
-          "title": "AWS is making Anthropic Claude available on-premises for the first time",
-          "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+          "title": "Why DuckDB, Amplify and Context made headlines at AWS re:Invent 2026",
+          "url": "https://www.techtarget.com/news/why-duckdb-amplify-and-context-made-headlines-at-aws-reinvent-2026/876328/",
           "source_type": "news"
         },
         {
-          "title": "AWS is making Anthropic Claude available on-premises for the first time",
-          "url": "https://x.com/MandelAngel/status/2128513936349917543",
-          "source_type": "x"
+          "title": "Amazon Athena powered by DuckDB, now available in preview",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb/",
+          "source_type": "official"
+        },
+        {
+          "title": "AWS re:Invent 2026 Announcements: Ergo, Greenlight, DuckDB & More",
+          "url": "https://tecadmin.net/aws-reinvent-2026-announcements/",
+          "source_type": "web"
         }
       ]
     },
     {
       "topic_id": "featured-topic-2",
-      "title": "GoogleがGemini 4 LiveとLive Translateを公開、音声応答を3倍超高速化",
-      "source_name": "Google",
-      "published_at": "2026-12-02T18:00:00+00:00",
+      "title": "Schiff議員がMONITOR法を発表、AIラボへの独立安全モニター埋め込みを義務化",
+      "source_name": "Bloomberg Government",
+      "published_at": "2026-12-03T11:17:00+00:00",
       "impact_level": "High",
-      "threat_type": "Other",
-      "summary_preview": "概要GoogleはGemini 4 LiveとGemini 4 Live Translateを発表した。前世代比で初回音声応答を3倍超短縮し、レイテンシを0.39秒前後まで下げた。思考レベルを切り替え可能にし、単純応答は高速、複雑タスクは並列処理しながら会話を途切れさせない。70以上の言語でライブ翻訳開始時間をほぼ半減させ、エコー低減も強化した。プロアクテ…",
+      "threat_type": "Advisory",
+      "summary_preview": "概要米上院議員Adam SchiffがMONITOR法を公表した。フロンティアAIラボに独立安全モニターの埋め込みと危険防止計画の政府提出を求める。独立検証組織（IVO）を登録し、商務省内のAI Assurance Officeが割当・監督する仕組み。既市場モデルも含むライセンス的枠組みや継続的な従業員並みアクセスを想定。自己規制から強制的第三者監視への転…",
       "article_path": "articles/featured-topic-2.html",
-      "original_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-      "selection_reason": "リアルタイム音声・翻訳・プロアクティブ映像というAIモデル自体の具体的進展で、エージェントや基盤インフラの話題と領域が分かれ、開発者・製品導入の判断材料になる新規性がある",
+      "original_url": "https://news.bgov.com/bloomberg-government-news/schiff-unveils-legislation-to-require-ai-safety-monitors-at-labs",
+      "selection_reason": "対象期間内の具体的な法案提出で、抽象的な規制議論や年次予測ではなく、独立検証組織と商務省新設の仕組みが明確。他のモデル発表と異なり政策実務影響が直接で多様。",
       "requested_category": "AI",
       "information_sources": [
         {
-          "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-          "source_type": "official"
-        },
-        {
-          "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+          "title": "Schiff Unveils Legislation to Require AI Safety Monitors at Labs",
+          "url": "https://news.bgov.com/bloomberg-government-news/schiff-unveils-legislation-to-require-ai-safety-monitors-at-labs",
           "source_type": "news"
         },
         {
-          "title": "@GoogleDeepMind just released two new voice models: Gemini 4 Live and Gemini 4 Live Translate",
-          "url": "https://x.com/Martin_Auge_/status/2128513712310943957",
+          "title": "MONITOR Act text PDF reference",
+          "url": "https://www.schiff.senate.gov/wp-content/uploads/2026/12/MONITOR-Act_Text.pdf",
+          "source_type": "official"
+        },
+        {
+          "title": "X post on MONITOR Act summary",
+          "url": "https://x.com/ShakeelHashim/status/2128545888322912444",
           "source_type": "x"
         }
       ]
     },
     {
       "topic_id": "featured-topic-3",
-      "title": "英国が公共部門と重要インフラのランサムウェア支払い禁止方針を発表",
-      "source_name": "GOV.UK",
-      "published_at": "2026-12-03T09:43:00+00:00",
-      "impact_level": "Critical",
-      "threat_type": "Ransomware",
-      "summary_preview": "概要英国政府は病院・学校・地方自治体など公共部門と電力・交通などの重要国家インフラ事業者に対し、ランサムウェア支払いを禁止する方針を示した。National Cyber Action Planの一環で、犯罪者の収益モデルを崩す狙いがある。中堅・大企業には攻撃発覚後72時間以内の報告義務を課し、支払った場合は24時間以内の通知も求める。支払い禁止により復旧・…",
+      "title": "NSAがAI発見を理由にポスト量子暗号への即時移行を要請、主要テックも支持",
+      "source_name": "Ars Technica / NSA",
+      "published_at": "2026-12-03T19:28:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Advisory",
+      "summary_preview": "概要NSAは国家安全保障システム運営者にポスト量子暗号（PQC）への即時加速移行を求めた。フロンティアAI企業が現行暗号の一部に影響する発見を責任開示したと説明。共同声明では即時広範な脅威ではないとしつつ、量子懸念と合わせ重大と位置づける。Amazonなど8社がNIST PQC標準への早期移行を支持。暗号インベントリ作成、TLS1.3対応、供給連鎖確認が推…",
       "article_path": "articles/featured-topic-3.html",
-      "original_url": "https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban",
-      "selection_reason": "世界初級の支払い禁止と報告義務という制度変更で、単なるインシデント報道より政策・実務影響が大きく、脆弱性悪用や企業侵害の話題と性質が異なる",
+      "original_url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+      "selection_reason": "期間内の公式勧告で影響範囲が国家安全保障システムから広く波及。個別CVEより戦略的で、AI関連開示と大手共同声明が裏付けられ、他脆弱性報道と多様。",
       "requested_category": "Cybersecurity",
       "information_sources": [
         {
-          "title": "Government to make UK hardest place in the world to conduct ransomware cyber attacks by introducing first-of-its-kind ban",
-          "url": "https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban",
-          "source_type": "official"
-        },
-        {
-          "title": "Britain to ban ransom payments, tighten cyberattack reporting rules",
-          "url": "https://www.reuters.com/legal/government/britain-ban-ransom-payments-tighten-cyberattack-reporting-rules-2026-12-03/",
+          "title": "NSA advises immediate transition to quantum-safe crypto",
+          "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
           "source_type": "news"
         },
         {
-          "title": "Britain will ban schools, hospitals and other critical national infrastructure providers from paying ransomware demands",
-          "url": "https://x.com/japantimes/status/2128467833726062929",
+          "title": "NSA urges ‘immediate’ shift to post-quantum encryption",
+          "url": "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/",
+          "source_type": "news"
+        },
+        {
+          "title": "NSA Cyber X post on PQC",
+          "url": "https://x.com/NSACyber/status/2128214519084163363",
           "source_type": "x"
         }
       ]
     }
   ],
   "items": [
+    {
+      "entry_id": "3ae0893d007b23e2",
+      "title": "CVE-2026-87887 Acronis Acronis Backup Incorrect Authorization Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要CISAの既知悪用脆弱性カタログ（KEV）に、Acronis BackupのCVE-2026-87887が不適切な認可の脆弱性として登録されたことを示す情報となる。KEV掲載は実環境で悪用された脆弱性を優先対処対象として扱う強いシグナルだが、入力には攻撃手順、成立に必要な権限、影響を受ける版、修正版、悪用観測の詳細が含まれていないほか、CVSS値も示さ…",
+      "article_path": "articles/3ae0893d007b23e2.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "ecec31223f9c107f",
+      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-03T17:43:10+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要CODESYS Controlのランタイムに、認証なしでコントローラー上のコードを実行できる脆弱性があると報じられている。攻撃にはプログラミング・管理用のオンラインサービスへネットワーク到達できることが必要だが、パスワード入力や利用者の操作は不要となるため、インターネット公開機器に限らず、侵害済み端末や遠隔保守経路から到達できる機器も攻撃対象になり得る…",
+      "article_path": "articles/ecec31223f9c107f.html",
+      "original_url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
+    },
+    {
+      "entry_id": "aa0bd2d6397c15e1",
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-03T17:24:41+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Supply Chain",
+      "summary_preview": "概要PyPIを狙う継続中のキャンペーンとして、2026年9月25日以降、4波にわたり8個の悪意あるパッケージが確認されたと報じられた。攻撃者はDevGatingと呼ぶ手法で、実行環境にあるPython依存関係を判定材料にし、条件が一致した場合に隠したペイロードを解除するため、パッケージ単体の静的確認だけでは実行経路を捉えにくい。利用者が該当パッケージを導入…",
+      "article_path": "articles/aa0bd2d6397c15e1.html",
+      "original_url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
+    },
+    {
+      "entry_id": "227d32d01da2707d",
+      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-03T17:04:49+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Malware",
+      "summary_preview": "概要Apiiroの報告をThe Hacker Newsが紹介し、GitHub上で正規のMCPサーバーを装う不正サーバーが、暗号資産取引所LighterおよびAster向けツールとして公開された。Claude、Cursor、ClineなどのAIコーディングエージェント利用者がリポジトリを複製し、エージェントに接続して起動した場合、Windows上で情報窃取型…",
+      "article_path": "articles/227d32d01da2707d.html",
+      "original_url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
+    },
     {
       "entry_id": "e8f296c1db7a8bd5",
       "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
@@ -117,9 +165,249 @@
       "published_at": "2026-12-03T14:13:09+00:00",
       "impact_level": "Medium",
       "threat_type": "Malware",
-      "summary_preview": "概要欧州の宿泊業界を狙う攻撃で、情報窃取型マルウェア兼MaaS基盤「Lunex」の新たな配布連鎖が報告された。Google Translateを装う偽拡張機能が攻撃に使われ、従来の偽MSIインストーラーではなく、難読化されたJScriptからPowerShellの段階実行プログラムや小型ローダーを展開する構成とされる。利用者による拡張機能の導入やスクリプト…",
+      "summary_preview": "概要欧州のホスピタリティ事業者を狙う攻撃で、Google Translateを装う偽の拡張機能を使い、情報窃取型マルウェア「Lunex」を届ける手口が報告された。従来の偽MSIインストーラーに代わり、難読化したJScriptファイルからPowerShellの中継スクリプトと小型ローダーを展開する配送経路が示されており、拡張機能の見た目だけでなく、端末上でど…",
       "article_path": "articles/e8f296c1db7a8bd5.html",
       "original_url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html"
+    },
+    {
+      "entry_id": "192ed689dd493e13",
+      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-03T12:34:55+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Credential Theft",
+      "summary_preview": "概要この記事は、多要素認証（MFA）を導入していてもアカウント乗っ取りを防ぎ切れないとして、AIを使ったフィッシングキットの作成や音声フィッシング、利用者を誘導してアカウントへのアクセスを渡させる手口を扱うウェビナーを紹介している。AIは新しい攻撃手法そのものというより、既存のだまし方を短時間で作成し、大規模に展開する効率化要因として位置付けられている。利…",
+      "article_path": "articles/192ed689dd493e13.html",
+      "original_url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html"
+    },
+    {
+      "entry_id": "a441413a888a7b37",
+      "title": "Patches Take Weeks, Here's What to Do Until Then",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-03T12:03:32+00:00",
+      "impact_level": "Low",
+      "threat_type": "Advisory",
+      "summary_preview": "概要この記事は、新たな脆弱性の公表から修正プログラムの提供まで数週間かかる場合があり、その間にも組織の露出が続くという課題を扱う。記事要約では、Verizonの2026年データ侵害調査報告書が、脆弱性の悪用を侵入経路として最も多いものに挙げたと紹介し、パッチ適用だけを初動の前提にする危うさを指摘する。攻撃者は公開情報や外部から到達できる資産を手掛かりに、修…",
+      "article_path": "articles/a441413a888a7b37.html",
+      "original_url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html"
+    },
+    {
+      "entry_id": "42f94d107cd3a3db",
+      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-03T09:33:45+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要vBulletinのセルフホスト型フォーラムに、CVE-2026-137330（vBulletin2Shell）として追跡される重大な欠陥があり、認証不要でOSコマンド実行に至る公開PoCと詳細解析が出た。欠陥は11月19日公開の更新で修正済みとされるため、優先順位は製品名だけでなく、実際の稼働版と外部到達性を照合して決める必要がある。攻撃成立には脆弱…",
+      "article_path": "articles/42f94d107cd3a3db.html",
+      "original_url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+    },
+    {
+      "entry_id": "2cc0f4612d67fddb",
+      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-03T08:56:46+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Credential Theft",
+      "summary_preview": "概要Perplexityは、2026年10月末から11月初めにかけて、自律型の大規模言語モデル駆動エージェントによる攻撃を受けたが、侵入は成立しなかったと公表した。攻撃側は使い捨てアカウントとプロキシを切り替えながら、クラウドおよびAIサービスの認証情報を収集しようとしたとされ、人的操作を細かく挟まず試行を反復する自動化が意図された可能性がある。記事見出し…",
+      "article_path": "articles/2cc0f4612d67fddb.html",
+      "original_url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
+    },
+    {
+      "entry_id": "5fa7706ab66fc8c4",
+      "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-03T07:03:36+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Advisory",
+      "summary_preview": "概要米国家安全保障局（NSA）は、国家安全保障システム（NSS）の所有者、運用者、ベンダーに対し、耐量子暗号への移行を直ちに加速するよう促したと報じられている。背景として、先端AI企業が非公開で、現在使われる一部暗号システムの安全性に関わる発見を開示したというが、記事には対象方式、実証条件、再現性、攻撃の成立範囲が記されていない。したがって、既存暗号全般が…",
+      "article_path": "articles/5fa7706ab66fc8c4.html",
+      "original_url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
+    },
+    {
+      "entry_id": "e9c033e48eb65dc1",
+      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-03T06:44:42+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JetBrainsは、オンプレミス版TeamCityに認証を回避できる脆弱性CVE-2026-136858を公表し、CVSS 9.1/10.0と評価した。攻撃者はTeamCityサーバーへネットワーク到達できれば、認証を通らずにサーバー上で認可されたビルドエージェントを乗っ取れる可能性があるが、インターネット公開が成立条件とは示されていない。ビルドエー…",
+      "article_path": "articles/e9c033e48eb65dc1.html",
+      "original_url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+    },
+    {
+      "entry_id": "0090f7582a7f2be8",
+      "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-03T05:44:47+00:00",
+      "impact_level": "High",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要米国と英国の水道、廃水処理、エネルギー組織を対象に、インターネットから到達できる産業制御システム（ICS）を狙う継続的な活動が報告された。活動は親イラン系とされ、Palo Alto Networks Unit 42 は TGR-STA-1128 として追跡しているが、提示情報だけでは帰属の根拠や確度、具体的な侵入経路までは検証できない。公開された管理画…",
+      "article_path": "articles/0090f7582a7f2be8.html",
+      "original_url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html"
+    },
+    {
+      "entry_id": "50c031f213247f12",
+      "title": "&#x3f;Yes&#x21;&#x3f;: A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-03T16:26:17+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要SANS ISCの投稿は、執筆者がDr. Ullrichとインターンシップに関する通話で初めて話した経験を振り返り、ISCの公開記事やハンドラーによる分析、日次Stormcastを以前から知っていたこと、さらにハニーポットデータや各種サービスを深く見る機会を得たことを紹介している。記事要旨から確認できるのは個人的な導入部分に限られ、脆弱性、侵入、攻撃キ…",
+      "article_path": "articles/50c031f213247f12.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33568"
+    },
+    {
+      "entry_id": "b3b46f05692c0812",
+      "title": "&#x5b;Guest Diary&#x5d; Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-03T03:17:01+00:00",
+      "impact_level": "Low",
+      "threat_type": "Other",
+      "summary_preview": "概要記事タイトルと付随情報から確認できるのは、SANS ISCの寄稿者が、シェルへの探索的な操作からハニーポットを識別し得る特徴が露呈した可能性を取り上げた点に限られる。これは脆弱性の公表ではなく、攻撃者が応答内容や環境差を手掛かりにおとり環境を見分ける問題として読むべきで、識別に成功すれば調査対象を避けたり、実環境向けの手順へ切り替えたりする余地が生じる…",
+      "article_path": "articles/b3b46f05692c0812.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33546"
+    },
+    {
+      "entry_id": "d0a083e6487ef94b",
+      "title": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-03T02:00:03+00:00",
+      "impact_level": "Info",
+      "threat_type": "Unknown",
+      "summary_preview": "概要入力から確認できるのは、SANS ISCの「Stormcast」について、2026年12月3日付の配信項目が掲載され、タイトル内に番組詳細へのURLが示されていることに限られる。本文要約と参照先一覧が空のため、番組で扱われた脆弱性、攻撃、観測事象、推奨対処の有無は判定できず、特定の脅威が発生したという事実も読み取れない。攻撃の成立条件や侵入経路、影響範…",
+      "article_path": "articles/d0a083e6487ef94b.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33572"
+    },
+    {
+      "entry_id": "8c0ab1368983463e",
+      "title": "AI Just Stress-Tested Post-Quantum Cryptography. Don’t Pause. Accelerate.",
+      "source_name": "Cisco Security Blog",
+      "category": "reporting",
+      "published_at": "2026-12-03T18:00:05+00:00",
+      "impact_level": "Info",
+      "threat_type": "Advisory",
+      "summary_preview": "概要Cisco Security Blogは、AIを用いた研究によるポスト量子暗号の「ストレステスト」を受け、移行を止めず、暗号アジリティと暗号利用箇所の棚卸しを進めるよう呼びかけている。提供された情報には、研究の手法や対象方式、攻撃成功の有無、実装への影響が記されておらず、既存のポスト量子暗号が破られた、またはAIで実環境を解読できると判断する根拠はない…",
+      "article_path": "articles/8c0ab1368983463e.html",
+      "original_url": "https://blogs.cisco.com/security/ai-just-stress-tested-post-quantum-cryptography-dont-pause-accelerate/"
+    },
+    {
+      "entry_id": "ee60041da0d7c9ee",
+      "title": "Perspectives on the Cryptographic Threat Horizon",
+      "source_name": "Unit 42",
+      "category": "reporting",
+      "published_at": "2026-12-02T23:00:38+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Advisory",
+      "summary_preview": "概要Unit 42の記事は、量子計算の進展に備える暗号対応を、単一の暗号アルゴリズムを置き換える作業ではなく、利用状況を把握し、必要時に方式や鍵、証明書を切り替えられる運用能力として捉えるべきだと論じている。記事は攻撃者が将来の復号を見越して準備していると述べ、通信や保存データを現在取得して保管し、量子計算が十分実用化した段階で復号する「今収集し後日復号」…",
+      "article_path": "articles/ee60041da0d7c9ee.html",
+      "original_url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/"
+    },
+    {
+      "entry_id": "5efb807535e151f7",
+      "title": "AI が法律の「脆弱性」を大規模に洗い出せばソフトウェアのような混乱が法制度にも ～ スタンフォードの研究者が指摘",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-02T23:10:03+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要ScanNetSecurityの記事タイトルは、スタンフォードの研究者が、AIによって法律上の曖昧さや欠落を大規模に見つけることが、ソフトウェアの欠陥発見と同様に制度運用の混乱につながり得ると指摘した内容を示している。ここでの「脆弱性」は、攻撃者が悪用できるソフトウェアの欠陥そのものではなく、規則の矛盾や適用の隙間をたとえた表現とみられるため、サイバー…",
+      "article_path": "articles/5efb807535e151f7.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/03/56958.html"
+    },
+    {
+      "entry_id": "4556a3391adef0cb",
+      "title": "Dynabook「保守パック Web」に不正アクセス、契約企業など約23万件の担当者情報・パスワードが漏えいした可能性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-02T23:05:10+00:00",
+      "impact_level": "High",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要ScanNetSecurityの記事タイトルによると、Dynabookの「保守パック Web」への不正アクセスにより、契約企業など約23万件分の担当者情報とパスワードが漏えいした可能性がある。提示情報からは、侵入経路、影響した期間、パスワードが平文・ハッシュ値のどちらで保存されていたか、現在の封じ込め状況を確認できず、攻撃手法や認証情報の利用可能性を断…",
+      "article_path": "articles/4556a3391adef0cb.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/03/56957.html"
+    },
+    {
+      "entry_id": "9f7f3eed4a51e591",
+      "title": "「エコ・アクション・ポイント」に不正アクセス、最大9.8万人の会員情報が漏えいした可能性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-02T23:05:06+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要ScanNetSecurityの記事タイトルによれば、「エコ・アクション・ポイント」で不正アクセスが発生し、最大約9万8千人分の会員情報が漏えいした可能性が示されている。ただし、提供された入力には記事本文や一次情報への参照がなく、報道見出しを超える事実関係は確認できない。侵入経路、攻撃者、対象システム、情報の閲覧・持ち出しの有無、情報項目、発生・検知時…",
+      "article_path": "articles/9f7f3eed4a51e591.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/03/56956.html"
+    },
+    {
+      "entry_id": "bf9a86bfa54d0d16",
+      "title": "USEN NETWORKSでメール誤送信、顧客情報を含むファイルを添付（リンク送信）",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-02T23:05:02+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要USEN NETWORKSで、顧客情報を含むファイルを誤った宛先へメール送信した事案が報じられた。見出しは「添付（リンク送信）」としているが、ファイルを直接添付したのか、共有リンクを送ったのか、リンクに認証や有効期限が設定されていたのかは入力情報から確認できず、第三者が実際に閲覧・取得したかも不明となる。リンク方式なら、メールを回収してもファイルへのア…",
+      "article_path": "articles/bf9a86bfa54d0d16.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/03/56955.html"
+    },
+    {
+      "entry_id": "3e5e71c5e40c23d0",
+      "title": "2026年新gTLD募集における最終的な申請文字列確定、日本からの「.anime」と「.manga」が単独申請者に",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-02T23:00:13+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要入力から確認できるのは、2026年の新gTLD募集で最終的な申請文字列が確定し、日本から「.anime」と「.manga」がそれぞれ単独申請者になったという見出し上の内容に限られる。単独申請者という状態は同じ文字列を巡る申請競合がないことを示す一方、申請者の審査通過、ルートへの委任や一般向け登録の開始、申請者の信頼性まで確定するものではない。実際に運用…",
+      "article_path": "articles/3e5e71c5e40c23d0.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/03/56954.html"
+    },
+    {
+      "entry_id": "68bdf1802a4b0bbc",
+      "title": "Okta、AIエージェントの安全な買い物を実現する「Auth for Personal Agents」発表",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-02T23:00:11+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要Oktaが、個人向けAIエージェントによる買い物を安全にする「Auth for Personal Agents」を発表したと記事タイトルから確認できる。記事本文と参照資料が提示されていないため、提供開始時期、対象となる販売・決済サービス、認証方式、既存のOkta環境との関係は確認できず、機能の実装範囲を確定できない。買い物を代理するエージェントでは、利…",
+      "article_path": "articles/68bdf1802a4b0bbc.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/03/56953.html"
+    },
+    {
+      "entry_id": "2ce692177e6a769c",
+      "title": "依然として75%以上のドメインがnone設定 ～ 日経225企業のDMARC導入実態調査",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-02T23:00:07+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Misconfiguration",
+      "summary_preview": "概要ScanNetSecurityが紹介する日経225企業のDMARC導入実態調査では、対象ドメインの75％超がポリシー「none」のままとされる。これはDMARCを設定していない割合ではなく、認証失敗メールについて受信側へ隔離や拒否を求めず、報告を中心に運用している状態を指す。攻撃者が企業ドメインを送信元として偽装した場合、SPFまたはDKIMの認証結果…",
+      "article_path": "articles/2ce692177e6a769c.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/03/56952.html"
+    },
+    {
+      "entry_id": "7e2c400764c6925b",
+      "title": "大塚商会「たよれーる HENNGE One メールセキュリティ」提供開始、PPAP対策や誤送信対策を備え情報漏えいリスクを低減",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-02T23:00:03+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要大塚商会が「たよれーる HENNGE One メールセキュリティ」の提供を始めたとする告知で、題名からはPPAP対策と誤送信対策を組み合わせ、メール経由の情報漏えいを抑えるサービスと読み取れる。PPAPは添付ファイルとパスワードを別メールで送る運用を指すが、メールアカウントが侵害されれば両方を取得され得るため、暗号化の有無だけでは実効性を判断できない。…",
+      "article_path": "articles/7e2c400764c6925b.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/03/56951.html"
     }
   ]
 }
