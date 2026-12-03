@@ -17,6 +17,9 @@ logger = logging.getLogger(__name__)
 
 
 _TEMPERATURE_UNSUPPORTED_MODEL_RE = re.compile(r"^gpt-(?:5|6)(?:[.-]|$)", re.IGNORECASE)
+# Keep this permissive so newer model families can opt into any valid reasoning level
+# without the app rejecting it before the provider decides.
+_REASONING_EFFORTS = {"low", "medium", "high", "minimal", "xhigh"}
 
 
 @dataclass(frozen=True)
@@ -25,7 +28,8 @@ class OpenAIConfig:
     model: str
     base_url: str = "https://api.openai.com/v1"
     max_tokens: int = 900
-    temperature: float | None = 0.4
+    temperature: float | None = None
+    reasoning_effort: str | None = "high"
 
 
 SYSTEM_PROMPT = (
@@ -205,6 +209,10 @@ def _build_analysis_payload(cfg: OpenAIConfig, user: dict[str, Any]) -> dict[str
     }
     if cfg.temperature is not None and _supports_temperature(cfg.model):
         payload["temperature"] = cfg.temperature
+
+    reasoning_effort = (cfg.reasoning_effort or "").strip().lower()
+    if reasoning_effort in _REASONING_EFFORTS:
+        payload["reasoning"] = {"effort": reasoning_effort}
     return payload
 
 
@@ -224,23 +232,45 @@ def _parse_temperature_env(var_name: str, default: float | None) -> float | None
     return max(0.0, min(value, 1.0))
 
 
+def _parse_reasoning_effort_env(var_name: str, default: str | None) -> str | None:
+    raw = os.getenv(var_name)
+    if raw is None:
+        return default
+
+    normalized = raw.strip().lower()
+    if not normalized:
+        return None
+    if normalized in _REASONING_EFFORTS:
+        return normalized
+
+    # Some OpenAI-family models expose extended reasoning levels such as "minimal"
+    # and "xhigh" while the server ultimately decides whether the value is valid.
+    # Keep the app permissive and fall back to the default only when the value is
+    # clearly unsupported.
+    if normalized.startswith("x") and normalized[1:]:
+        return normalized
+    return default
+
+
 def load_openai_config(*, prefix: str = "OPENAI") -> OpenAIConfig | None:
     api_key = os.getenv(f"{prefix}_API_KEY")
     if not api_key:
         return None
-    model = (os.getenv(f"{prefix}_MODEL") or "").strip() or "gpt-5.5"
+    model = (os.getenv(f"{prefix}_MODEL") or "").strip() or "gpt-6-luna"
     base_url = (os.getenv(f"{prefix}_BASE_URL") or "").strip() or "https://api.openai.com/v1"
     try:
         max_tokens = int(os.getenv(f"{prefix}_MAX_TOKENS", "900"))
     except Exception:
         max_tokens = 900
-    temperature = _parse_temperature_env(f"{prefix}_TEMPERATURE", 0.4)
+    temperature = _parse_temperature_env(f"{prefix}_TEMPERATURE", None)
+    reasoning_effort = _parse_reasoning_effort_env(f"{prefix}_REASONING_EFFORT", "high")
     return OpenAIConfig(
         api_key=api_key,
         model=model,
         base_url=base_url,
         max_tokens=max(200, min(max_tokens, 5000)),
         temperature=temperature,
+        reasoning_effort=reasoning_effort,
     )
 
 
@@ -283,6 +313,65 @@ def _extract_response_model(data: dict[str, Any]) -> str:
     if isinstance(model, str):
         return model.strip()
     return ""
+
+
+def _extract_usage_stats(data: dict[str, Any]) -> dict[str, int | None]:
+    if not isinstance(data, dict):
+        return {}
+
+    usage = data.get("usage")
+    if not isinstance(usage, dict):
+        return {}
+
+    def _get_int(mapping: dict[str, Any], *keys: str) -> int | None:
+        for key in keys:
+            value = mapping.get(key)
+            if isinstance(value, int) and value >= 0:
+                return value
+            if isinstance(value, float) and value.is_integer() and value >= 0:
+                return int(value)
+        return None
+
+    input_tokens = _get_int(usage, "input_tokens", "prompt_tokens")
+    output_tokens = _get_int(usage, "output_tokens", "completion_tokens")
+    reasoning_tokens = _get_int(usage, "reasoning_tokens")
+    if reasoning_tokens is None:
+        extra = usage.get("output_tokens_details")
+        if isinstance(extra, dict):
+            reasoning_tokens = _get_int(extra, "reasoning_tokens")
+    if reasoning_tokens is None:
+        extra = usage.get("input_tokens_details")
+        if isinstance(extra, dict):
+            reasoning_tokens = _get_int(extra, "reasoning_tokens")
+
+    total_tokens = _get_int(usage, "total_tokens")
+    usage_stats: dict[str, int | None] = {
+        "input_tokens": input_tokens,
+        "output_tokens": output_tokens,
+        "reasoning_tokens": reasoning_tokens,
+        "total_tokens": total_tokens,
+    }
+    return {k: v for k, v in usage_stats.items() if v is not None}
+
+
+def _log_usage_stats(data: dict[str, Any]) -> None:
+    usage_stats = _extract_usage_stats(data)
+    if not usage_stats:
+        return
+    logger.info(
+        "OpenAI token usage: input_tokens=%s output_tokens=%s reasoning_tokens=%s total_tokens=%s",
+        usage_stats.get("input_tokens"),
+        usage_stats.get("output_tokens"),
+        usage_stats.get("reasoning_tokens"),
+        usage_stats.get("total_tokens"),
+    )
+    print(
+        "OpenAI token usage: "
+        f"input_tokens={usage_stats.get('input_tokens')} "
+        f"output_tokens={usage_stats.get('output_tokens')} "
+        f"reasoning_tokens={usage_stats.get('reasoning_tokens')} "
+        f"total_tokens={usage_stats.get('total_tokens')}"
+    )
 
 
 def _extract_json_object(text: str) -> dict[str, Any]:
@@ -549,6 +638,7 @@ def analyze_item(
         raise
 
     data = res.json()
+    _log_usage_stats(data)
     content = _extract_response_text(data)
     model_version = _extract_response_model(data) or cfg.model
 

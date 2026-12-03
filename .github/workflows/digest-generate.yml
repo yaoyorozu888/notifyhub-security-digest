@@ -101,6 +101,7 @@ jobs:
           OPENAI_MAX_TOKENS: ${{ vars.OPENAI_MAX_TOKENS }}
           OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
           OPENAI_TEMPERATURE: ${{ vars.OPENAI_TEMPERATURE }}
+          OPENAI_REASONING_EFFORT: ${{ vars.OPENAI_REASONING_EFFORT }}
 
           # Grok / featured topics (optional)
           GROK_API_KEY: ${{ secrets.GROK_API_KEY }}
@@ -134,6 +135,7 @@ jobs:
           echo "OPENAI_MAX_TOKENS=${OPENAI_MAX_TOKENS-}"
           echo "OPENAI_BASE_URL=${OPENAI_BASE_URL-}"
           echo "OPENAI_TEMPERATURE=${OPENAI_TEMPERATURE-}"
+          echo "OPENAI_REASONING_EFFORT=${OPENAI_REASONING_EFFORT-}"
           echo "GROK_MODEL=${GROK_MODEL-}"
           echo "GROK_MAX_TOKENS=${GROK_MAX_TOKENS-}"
           echo "GROK_TEMPERATURE=${GROK_TEMPERATURE-}"
@@ -171,6 +173,7 @@ jobs:
           OPENAI_MAX_TOKENS: ${{ vars.OPENAI_MAX_TOKENS }}
           OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
           OPENAI_TEMPERATURE: ${{ vars.OPENAI_TEMPERATURE }}
+          OPENAI_REASONING_EFFORT: ${{ vars.OPENAI_REASONING_EFFORT }}
 
           # Grok / featured topics (optional)
           GROK_API_KEY: ${{ secrets.GROK_API_KEY }}

@@ -68,6 +68,7 @@ def test_build_analysis_payload_omits_temperature_for_gpt6_models() -> None:
 
     assert payload["model"] == "gpt-6-luna"
     assert "temperature" not in payload
+    assert payload["reasoning"] == {"effort": "high"}
 
 
 def test_build_analysis_payload_keeps_temperature_for_non_gpt5_models() -> None:
@@ -96,6 +97,16 @@ def test_load_openai_config_treats_blank_temperature_as_unset(monkeypatch) -> No
 
     assert cfg is not None
     assert cfg.temperature is None
+
+
+def test_load_openai_config_accepts_xhigh_reasoning(monkeypatch) -> None:
+    monkeypatch.setenv("OPENAI_API_KEY", "test")
+    monkeypatch.setenv("OPENAI_REASONING_EFFORT", "xhigh")
+
+    cfg = load_openai_config()
+
+    assert cfg is not None
+    assert cfg.reasoning_effort == "xhigh"
 
 
 def test_analysis_prompts_require_plain_japanese_style() -> None:

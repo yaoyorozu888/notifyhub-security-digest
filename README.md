@@ -127,7 +127,9 @@ pip install ".[acs]"
 AI分析用（任意）
 
 - `OPENAI_API_KEY`（未設定時は AI 分析をスキップ）
-- `OPENAI_MODEL`（既定: `gpt-5.5`）
+- `OPENAI_MODEL`（既定: `gpt-6-luna`）
+- `OPENAI_REASONING_EFFORT`（既定: `high`。`low` / `medium` / `high` のいずれか）
+- `OPENAI_TEMPERATURE`（通常は未設定でよい。6系では `reasoning` を優先し、温度は非対応モデルでのみ使用）
 
 特集トピック生成用（任意・既存記事生成とは完全に分離）
 
