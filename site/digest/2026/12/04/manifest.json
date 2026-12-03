@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-04",
+  "window": {
+    "from": "2026-12-03T06:00:00+09:00",
+    "to": "2026-12-04T06:00:00+09:00"
+  },
+  "counts": {
+    "total": 1
+  },
+  "generated_at_jst": "2026-12-04T00:38:35.894837+09:00",
+  "featured_topics_config": {
+    "count": 3,
+    "categories": [
+      "the latest trends in IT",
+      "AI",
+      "Cybersecurity"
+    ]
+  },
+  "featured_topics": [
+    {
+      "topic_id": "featured-topic-1",
+      "title": "AWS AI Factoriesが顧客データセンターでClaudeとOpenAIモデルの推論を開始",
+      "source_name": "AWS",
+      "published_at": "2026-12-02T14:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要AWSはAI Factories経由でAnthropicのClaudeとOpenAIモデルを、顧客自身のデータセンター内で推論実行可能にした。顧客がスペース・電力・冷却を用意し、AWSが専用AI基盤を構築・運用する形態で、Bedrock APIをそのまま使える。入力・出力をオンプレに留め、Nitro Systemで運用者アクセスを遮断する点が主権・規制…",
+      "article_path": "articles/featured-topic-1.html",
+      "original_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+      "selection_reason": "エンタープライズITのハイブリッド基盤とデータ主権要件に直結する具体的なインフラ提供開始で、汎用予測レポートより実務影響が大きく、クラウド・半導体・SaaS領域の他候補と発信元・技術領域が異なる",
+      "requested_category": "the latest trends in IT",
+      "information_sources": [
+        {
+          "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+          "source_type": "official"
+        },
+        {
+          "title": "AWS is making Anthropic Claude available on-premises for the first time",
+          "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+          "source_type": "news"
+        },
+        {
+          "title": "AWS is making Anthropic Claude available on-premises for the first time",
+          "url": "https://x.com/MandelAngel/status/2128513936349917543",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-2",
+      "title": "GoogleがGemini 4 LiveとLive Translateを公開、音声応答を3倍超高速化",
+      "source_name": "Google",
+      "published_at": "2026-12-02T18:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要GoogleはGemini 4 LiveとGemini 4 Live Translateを発表した。前世代比で初回音声応答を3倍超短縮し、レイテンシを0.39秒前後まで下げた。思考レベルを切り替え可能にし、単純応答は高速、複雑タスクは並列処理しながら会話を途切れさせない。70以上の言語でライブ翻訳開始時間をほぼ半減させ、エコー低減も強化した。プロアクテ…",
+      "article_path": "articles/featured-topic-2.html",
+      "original_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "selection_reason": "リアルタイム音声・翻訳・プロアクティブ映像というAIモデル自体の具体的進展で、エージェントや基盤インフラの話題と領域が分かれ、開発者・製品導入の判断材料になる新規性がある",
+      "requested_category": "AI",
+      "information_sources": [
+        {
+          "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "source_type": "official"
+        },
+        {
+          "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+          "source_type": "news"
+        },
+        {
+          "title": "@GoogleDeepMind just released two new voice models: Gemini 4 Live and Gemini 4 Live Translate",
+          "url": "https://x.com/Martin_Auge_/status/2128513712310943957",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-3",
+      "title": "英国が公共部門と重要インフラのランサムウェア支払い禁止方針を発表",
+      "source_name": "GOV.UK",
+      "published_at": "2026-12-03T09:43:00+00:00",
+      "impact_level": "Critical",
+      "threat_type": "Ransomware",
+      "summary_preview": "概要英国政府は病院・学校・地方自治体など公共部門と電力・交通などの重要国家インフラ事業者に対し、ランサムウェア支払いを禁止する方針を示した。National Cyber Action Planの一環で、犯罪者の収益モデルを崩す狙いがある。中堅・大企業には攻撃発覚後72時間以内の報告義務を課し、支払った場合は24時間以内の通知も求める。支払い禁止により復旧・…",
+      "article_path": "articles/featured-topic-3.html",
+      "original_url": "https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban",
+      "selection_reason": "世界初級の支払い禁止と報告義務という制度変更で、単なるインシデント報道より政策・実務影響が大きく、脆弱性悪用や企業侵害の話題と性質が異なる",
+      "requested_category": "Cybersecurity",
+      "information_sources": [
+        {
+          "title": "Government to make UK hardest place in the world to conduct ransomware cyber attacks by introducing first-of-its-kind ban",
+          "url": "https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban",
+          "source_type": "official"
+        },
+        {
+          "title": "Britain to ban ransom payments, tighten cyberattack reporting rules",
+          "url": "https://www.reuters.com/legal/government/britain-ban-ransom-payments-tighten-cyberattack-reporting-rules-2026-12-03/",
+          "source_type": "news"
+        },
+        {
+          "title": "Britain will ban schools, hospitals and other critical national infrastructure providers from paying ransomware demands",
+          "url": "https://x.com/japantimes/status/2128467833726062929",
+          "source_type": "x"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "entry_id": "e8f296c1db7a8bd5",
+      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-03T14:13:09+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Malware",
+      "summary_preview": "概要欧州の宿泊業界を狙う攻撃で、情報窃取型マルウェア兼MaaS基盤「Lunex」の新たな配布連鎖が報告された。Google Translateを装う偽拡張機能が攻撃に使われ、従来の偽MSIインストーラーではなく、難読化されたJScriptからPowerShellの段階実行プログラムや小型ローダーを展開する構成とされる。利用者による拡張機能の導入やスクリプト…",
+      "article_path": "articles/e8f296c1db7a8bd5.html",
+      "original_url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html"
+    }
+  ]
+}
