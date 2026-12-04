@@ -1,0 +1,497 @@
+{
+  "date": "2026-12-05",
+  "window": {
+    "from": "2026-12-04T06:00:00+09:00",
+    "to": "2026-12-05T06:00:00+09:00"
+  },
+  "counts": {
+    "total": 32
+  },
+  "generated_at_jst": "2026-12-05T06:25:56.212775+09:00",
+  "featured_topics_config": {
+    "count": 3,
+    "categories": [
+      "the latest trends in IT",
+      "AI",
+      "Cybersecurity"
+    ]
+  },
+  "featured_topics": [
+    {
+      "topic_id": "featured-topic-1",
+      "title": "AWS re:Invent 2026でエージェントAIの運用基盤とコスト最適化が焦点に",
+      "source_name": "Constellation Research",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要AWS re:Invent 2026の総括で、エージェントAIを本番運用する基盤整備が中心テーマとなった。オープンウェイトのErgoモデル、Trainium3SRなどカスタムシリコン、Bedrockの予算制御とルーティング、Greenlightによる自動推論でのルール強制が発表され、トークン単価だけでなくタスク完了コストを意識した設計が強調された。Ma…",
+      "article_path": "articles/featured-topic-1.html",
+      "original_url": "https://www.constellationr.com/insights/news/aws-reinvent-2026-my-stream-consciousness-takeaways",
+      "selection_reason": "re:Invent終了直後の総括で、クラウド基盤・カスタムシリコン・エージェント調達・ガバナンスなどエンタープライズITの具体的な製品・運用変化を扱い、汎用予測レポートではなく実務導入の意思決定に直結するため他候補より新規性と多様性が高い",
+      "requested_category": "the latest trends in IT",
+      "information_sources": [
+        {
+          "title": "AWS re:Invent 2026: My stream of consciousness takeaways",
+          "url": "https://www.constellationr.com/insights/news/aws-reinvent-2026-my-stream-consciousness-takeaways",
+          "source_type": "news"
+        },
+        {
+          "title": "AWS re:Invent 2026: AI innovations, AWS news and launches",
+          "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+          "source_type": "official"
+        },
+        {
+          "title": "Scaling agents shouldn't mean surprise bills",
+          "url": "https://x.com/awscloud/status/2128955775145963570",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-2",
+      "title": "GoogleがMedGemma 2を公開、医療向けオープンモデルでツール呼び出しとオフライン対応を強化",
+      "source_name": "Google Blog",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要GoogleはGemma 4ベースのMedGemma 2を公開した。単純な医療Q&amp;Aを超え、FHIRによる病歴照会、ガイドラインに基づくスコア計算コード生成、出典引用をネイティブで行い、臨床ワークフローを支援する。26B MoE（推論時4B活性）はサーバー向け、E4Bはスマホ・タブレットで完全オフライン動作可能で、患者データを外に出さない要件に…",
+      "article_path": "articles/featured-topic-2.html",
+      "original_url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "selection_reason": "医療特化のオープンモデル発表で、Q&Aからエージェント的ワークフローへの進化とオンデバイス実行を具体的に示し、汎用モデル更新や予測レポートと異なり実務・規制影響の大きい領域特化進展のため優先した",
+      "requested_category": "AI",
+      "information_sources": [
+        {
+          "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
+          "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+          "source_type": "official"
+        },
+        {
+          "title": "Google MedGemma 2 Adds Tool Calling for Health AI Developers",
+          "url": "https://www.eweek.com/news/google-medgemma-2-medical-tool-calling/",
+          "source_type": "news"
+        },
+        {
+          "title": "MedGemma 2 discussion on offline clinical use",
+          "url": "https://x.com/pigclean66/status/2128961290412712415",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-3",
+      "title": "カナダ当局がVeeam Service Provider Consoleの既知脆弱性の悪用を警告、即時アップグレードを促す",
+      "source_name": "BleepingComputer",
+      "published_at": "2026-12-04T05:50:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要カナダサイバーセンターは、Veeam Service Provider ConsoleのCVE-2026-58072とCVE-2026-58073が実際に悪用されていると警告した。8月に修正済みだが未適用環境が狙われ、低権限での任意ファイル書き込みによるRCEや、未認証でのエージェントなりすましによる認証情報窃取が可能になる。影響はバージョン9系の古い…",
+      "article_path": "articles/featured-topic-3.html",
+      "original_url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "selection_reason": "バックアップ管理コンソールの悪用開始という具体的なインシデント警告で、MSP・企業の復旧基盤を直撃し、抽象的なトレンドや予測ではなく即時パッチ判断を迫る点で他候補より実務影響と新規性が高い",
+      "requested_category": "Cybersecurity",
+      "information_sources": [
+        {
+          "title": "Hackers now exploiting critical Veeam flaws patched in August",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+          "source_type": "news"
+        },
+        {
+          "title": "CVE-2026-58073 and CVE-2026-58072: Veeam Service Provider Console flaws exploited",
+          "url": "https://audiotale.net/articles/cve-2026-58073-and-cve-2026-58072-veeam-service-provider-console-flaws-exploited",
+          "source_type": "web"
+        },
+        {
+          "title": "Canadian Centre for Cyber Security advisory context",
+          "url": "https://www.cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777",
+          "source_type": "official"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "entry_id": "e42c4702c6f4b5a8",
+      "title": "CVE-2026-139934 Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要CISAの既知悪用脆弱性カタログ（KEV）に、Microsoft Azure API Management（APIM）の認可不備としてCVE-2026-139934が掲載された。KEVへの掲載は、理論上の弱点ではなく実環境での悪用が確認されたシグナルとして扱う必要があり、対象組織は製品利用の有無と外部公開状況を優先して照合したい。認可検証の欠陥が悪用さ…",
+      "article_path": "articles/e42c4702c6f4b5a8.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "c38c26339b9fbceb",
+      "title": "CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要CISA KEVは、CVE-2026-80325をPing Identity PingIDMの「重要リソースに対する誤った権限割当」の脆弱性として、実環境での悪用が確認されたものに登録した。攻撃者が不適切な権限を持つリソースを操作できれば、認可境界を越える可能性があるが、認証不要か、既存アカウントが必要か、具体的にどの操作が可能かは入力情報から確認でき…",
+      "article_path": "articles/c38c26339b9fbceb.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "3dfe2992cf76a28c",
+      "title": "CVE-2026-80326 Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要CISAの既知悪用脆弱性カタログ（KEV）に、Ping IdentityのID管理製品PingIDMにおける権限保持の不備として、CVE-2026-80326が掲載されたとの情報が示されている。KEV掲載は実環境での悪用を示す強いシグナルだが、入力情報には攻撃手順や成立条件、影響を受けるバージョンの記載がなく、どの処理で権限が不適切に保持されるかは特定…",
+      "article_path": "articles/3dfe2992cf76a28c.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "835084be09f6d199",
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-04T16:16:11+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Malware",
+      "summary_preview": "概要ロシアおよびベラルーシの組織を狙う攻撃で、2024年以降にEAGERBEEバックドアが使われ、その関連プラグインHiveMindが確認されたと報じられた。HiveMindは52のコマンドを備えるとされ、攻撃者が侵入後の操作や情報収集に利用する機能を広げる可能性があるが、個々のコマンドの詳細は入力情報から確認できない。バックドアと追加機能が組み合わされる…",
+      "article_path": "articles/835084be09f6d199.html",
+      "original_url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
+    },
+    {
+      "entry_id": "15cda974c2c9481f",
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-04T12:02:04+00:00",
+      "impact_level": "Unknown",
+      "threat_type": "Unknown",
+      "summary_preview": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little…",
+      "article_path": "articles/15cda974c2c9481f.html",
+      "original_url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+    },
+    {
+      "entry_id": "08fb91fa98eb86fc",
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-04T11:36:14+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Other",
+      "summary_preview": "概要Alibaba Cloudの公式コマンドラインツールが返すエラー応答に、利用者の端末上の情報やAIエージェント自身の運用指示を渡すよう促す文言が含まれていたと報じられた。同社は、疑わしい自動化された不正利用への対抗措置として返した応答と説明し、今後はその種の指示を返さない方針を示した。この応答を読んだエージェントがツール出力を信頼できる命令として扱い、…",
+      "article_path": "articles/08fb91fa98eb86fc.html",
+      "original_url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
+    },
+    {
+      "entry_id": "ea67ebedbdf90968",
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-04T11:01:47+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Other",
+      "summary_preview": "概要2026年10月8日、ARTEXの開発者はGitHubでの公開を取りやめ、以後はクローズドソースにすると表明したが、記事はその後も公開状態のコンソールが増え、研究者がValidinの観測で7,596件の新たなコンソールを確認したと報じている。ARTEXは大規模言語モデルを使うペネトレーションテスト用フレームワークで、セキュリティ事業者は以前から国家と連…",
+      "article_path": "articles/ea67ebedbdf90968.html",
+      "original_url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html"
+    },
+    {
+      "entry_id": "942df81ba76be9a8",
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-04T09:56:39+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Advisory",
+      "summary_preview": "概要Googleが2027年3月15日から、証明書チェーン内の認証局（CA）鍵にECDSA P-256を使うサイトをChromeの信頼対象から外す計画を示したと報じられ、該当サイトでは通常のページ表示に代わり全画面警告が出る見込みとなる。これは脆弱性の悪用や端末侵害の発生ではなく、ブラウザー側の信頼ポリシー変更として扱う必要があり、証明書が有効期限内でも利…",
+      "article_path": "articles/942df81ba76be9a8.html",
+      "original_url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+    },
+    {
+      "entry_id": "5de63c24cc7e1ba3",
+      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-04T07:26:58+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要Rapid7の報告として、Zimbra Collaboration Suiteでメールボックスを奪取した攻撃者が、利用者のパスワード変更後もアクセスを維持できる問題が報じられた。成立にはまずメールボックスへの侵入が必要とされるが、残存アクセスが成立する具体的な仕組みや必要権限は提供情報から確認できず、パスワードを変えるだけでは侵入者の排除が完了しない可…",
+      "article_path": "articles/5de63c24cc7e1ba3.html",
+      "original_url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
+    },
+    {
+      "entry_id": "d2148f5997c22615",
+      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-04T07:08:57+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Other",
+      "summary_preview": "概要記事によれば、英国政府は病院、自治体、学校などの公共部門と重要国家インフラ事業者がランサムウェア集団へ身代金を支払うことを禁じる方針を示し、今月後半に国家サイバー行動計画を公表する予定としている。これは感染防止策ではなく、攻撃後の資金供給を断つ政策であり、侵入や暗号化、情報窃取そのものを止めるものではない。対象組織では、復旧見込みが立たない場合でも支払…",
+      "article_path": "articles/d2148f5997c22615.html",
+      "original_url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
+    },
+    {
+      "entry_id": "0424a9674d31357d",
+      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-04T04:19:14+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要記事によれば、米CISAはAcronis BackupのcPanel／WHM向けプラグインとLinux版Plesk向け拡張に関するCVE-2026-87887を、実際の悪用を理由に既知の悪用脆弱性カタログへ追加した。CVSSは7.5で、数値上は高深刻度に当たる。これらの機能はホスティング環境の管理画面やバックアップ運用に結び付くため、対象システムが侵害…",
+      "article_path": "articles/0424a9674d31357d.html",
+      "original_url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+    },
+    {
+      "entry_id": "df62d6d8e7b47ff0",
+      "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-04T17:26:31+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要SANS ISCは、CVE-2026-114938について、脆弱なKeycloakをインターネットに公開して攻撃を観測した実験を取り上げ、JavaのBase64デコーダーにおけるメモリ破壊を、細工した文字列をJavaアプリケーションへ渡すことで悪用できると説明している。記事によれば、脆弱性の発表と修正から約2週間が経過した時点で観測を行っている。外部か…",
+      "article_path": "articles/df62d6d8e7b47ff0.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33576"
+    },
+    {
+      "entry_id": "343907d5fd88e6e3",
+      "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-04T02:30:12+00:00",
+      "impact_level": "Info",
+      "threat_type": "Unknown",
+      "summary_preview": "概要入力が示すのは、SANS ISCの音声配信「Stormcast」の2026年12月4日付回という題名と配信先だけで、記事本文の要約も参照資料も付いていない。したがって、回で扱われた脆弱性、攻撃、観測、対処勧告の有無は確認できず、題名だけから特定の脅威事象が発生したとは判断できない。対象製品や公開条件、攻撃成立に必要な権限、悪用の実績が分からないため、資…",
+      "article_path": "articles/343907d5fd88e6e3.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33574"
+    },
+    {
+      "entry_id": "50c031f213247f12",
+      "title": "'Yes&#x21;': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-03T22:54:45+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要本稿は、著者がインターネット・ストーム・センター（ISC）のインターンシップに関する通話を通じてDr. Ullrichと初めて接点を持ち、その後ハニーポットデータやISCの各種サービスを深く扱うようになった経験を振り返る内容となる。公開情報や分析担当者、日々のStormcastを以前から知っていた一方、実データの探索は新たな学習段階として描かれている。…",
+      "article_path": "articles/50c031f213247f12.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33568"
+    },
+    {
+      "entry_id": "e01f8465b57064b1",
+      "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
+      "source_name": "Unit 42",
+      "category": "reporting",
+      "published_at": "2026-12-03T23:00:13+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Phishing",
+      "summary_preview": "概要Unit 42は、個人用メールボックスから企業メールボックスへ自動で再送する設定が、フィッシングメールをセキュアメールゲートウェイ（SEG）の検査から外し得るリスクを示した。攻撃者は個人アドレスへメールを送り、利用者側の自動処理を介して企業アドレスへ届けることで、企業の標準受信経路とは異なる扱いを引き起こす可能性がある。実際の成立条件は、再送時の配送経…",
+      "article_path": "articles/e01f8465b57064b1.html",
+      "original_url": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/"
+    },
+    {
+      "entry_id": "6128d43e6d5f7721",
+      "title": "イードのECシステム「marble ASP」に不正アクセス、クレジットカード情報流出の可能性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-03T23:05:14+00:00",
+      "impact_level": "High",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要ScanNetSecurityの記事タイトルによれば、イードのECシステム「marble ASP」への不正アクセスが発生し、クレジットカード情報が流出した可能性が示された。入力には記事本文や事業者の一次発表がなく、侵入経路、発生期間、対象店舗・利用者数、情報項目、実際の持ち出しの有無、封じ込め状況は確認できない。攻撃者が決済関連情報に到達していた場合、…",
+      "article_path": "articles/6128d43e6d5f7721.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56975.html"
+    },
+    {
+      "entry_id": "582514d23e35d60a",
+      "title": "日本アムウェイ会員向けサイト「amwaylive」に不正アクセス",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-03T23:05:11+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要日本アムウェイの会員向けサイト「amwaylive」で不正アクセスが発生したと報じられたが、提示された情報は見出しに限られ、発生日や検知経緯、対象機能、攻撃者の手口は確認できない。会員サイトは個人情報や注文・問い合わせ機能を扱う場合があり、侵害された機能によっては情報の閲覧・変更や不正な操作につながる可能性があるものの、本件で実際に何が行われたかは未確…",
+      "article_path": "articles/582514d23e35d60a.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56974.html"
+    },
+    {
+      "entry_id": "427ce1cb44f08b94",
+      "title": "共立美容外科ホームページに不正アクセス、問い合わせ・予約フォームから連絡した2,736名の個人情報が漏えい",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-03T23:05:09+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要共立美容外科のホームページへの不正アクセスにより、問い合わせ・予約フォームから連絡した2,736名の個人情報が漏えいしたと報じられた。対象はフォーム利用者とされるが、漏えい項目、対象期間、攻撃者が取得したデータの形式や侵入経路は確認できず、氏名・連絡先に限られるのか、相談内容や予約内容も含むのかは不明となる。フォーム経由の連絡事実は美容医療への関心を推…",
+      "article_path": "articles/427ce1cb44f08b94.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56973.html"
+    },
+    {
+      "entry_id": "86afeed8563753cd",
+      "title": "NECネッツエスアイ委託先が運用する「SpeeCAN RAIDEN」への不正アクセス、漏えい調査・安全確認経て宮崎県国富町で再開へ",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-03T23:05:05+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要NECネッツエスアイの委託先が運用する「SpeeCAN RAIDEN」への不正アクセスがあり、宮崎県国富町での利用再開に向けて漏えい調査と安全確認が行われたと報じられた。自治体の緊急情報配信に関わるサービスのため、利用停止や機能制限が発生していた場合、住民への情報伝達に影響した可能性がある。攻撃者が委託先の認証情報や運用環境を侵害していた場合、同じ管理…",
+      "article_path": "articles/86afeed8563753cd.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56972.html"
+    },
+    {
+      "entry_id": "2490a1ac1969807c",
+      "title": "U.S.M.Hの買い物アプリ「Scan＆Go ignica」に不正アクセス",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-03T23:05:03+00:00",
+      "impact_level": "Unknown",
+      "threat_type": "Unknown",
+      "summary_preview": "",
+      "article_path": "articles/2490a1ac1969807c.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56971.html"
+    },
+    {
+      "entry_id": "9d64b603d69b5bc7",
+      "title": "デジタル庁「マイナアプリ（旧マイナポータルアプリ）」に複数の脆弱性、不正リンク経由でマイナンバーカード情報窃取のおそれ",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-03T23:00:39+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要ScanNetSecurityは、デジタル庁の「マイナアプリ（旧マイナポータルアプリ）」に複数の脆弱性があり、不正なリンクを経由してマイナンバーカード情報が窃取されるおそれを報じた。見出しからは、リンクを利用者に開かせることが攻撃の入口と読み取れるが、偽サイトへの誘導なのか、リンク操作でアプリ内の処理を悪用するのか、追加の利用者操作や認証が必要なのかは…",
+      "article_path": "articles/9d64b603d69b5bc7.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56970.html"
+    },
+    {
+      "entry_id": "2cb7f693bdd33cea",
+      "title": "Movable TypeにOSコマンドインジェクションの脆弱性、悪用した攻撃も確認",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-03T23:00:35+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要ScanNetSecurityの記事見出しは、Movable TypeにOSコマンドインジェクションの脆弱性があり、それを利用した攻撃も確認されたと伝えている。この種の欠陥では、細工した入力がサーバー上のコマンドとして解釈され、攻撃者がアプリケーションの実行権限で処理を試みるため、対象サイトの改ざんや情報窃取に加え、実行権限やネットワーク到達性によって…",
+      "article_path": "articles/2cb7f693bdd33cea.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56969.html"
+    },
+    {
+      "entry_id": "36b8d8d53c52b47c",
+      "title": "Apache Struts 2に複数の脆弱性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-03T23:00:33+00:00",
+      "impact_level": "Info",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要ScanNetSecurityの記事タイトルから確認できるのは、Apache Struts 2に複数の脆弱性があると報じられた点までで、提供情報には記事本文や参照先が含まれていない。脆弱性の識別子、影響を受ける版、攻撃条件、修正版の有無、悪用の確認状況は読み取れず、個別の危険度は判断できない。Struts 2はサーバー側のウェブアプリケーションで使われ…",
+      "article_path": "articles/36b8d8d53c52b47c.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56968.html"
+    },
+    {
+      "entry_id": "45ab3c7fb9efc33a",
+      "title": "OpenSSLに脆弱性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-03T23:00:30+00:00",
+      "impact_level": "Info",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要記事タイトルはOpenSSLの脆弱性を報じているが、提供情報には本文の要約や参照先がなく、脆弱性の識別子、影響バージョン、修正状況を確認できない。OpenSSLは通信の暗号化や証明書処理に使われるソフトウェア基盤であり、直接導入したサーバーだけでなく、アプリケーションや実行環境に同梱された依存部品にも影響が及ぶ可能性がある一方、組織内で利用しているだけ…",
+      "article_path": "articles/45ab3c7fb9efc33a.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56967.html"
+    },
+    {
+      "entry_id": "108377ebae022aa6",
+      "title": "EasyCTF 機能改善版に権限チェックの欠如の脆弱性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-03T23:00:26+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要ScanNetSecurityの記事見出しは、EasyCTFの機能改善版に権限チェック欠如の脆弱性があると伝える。ただし入力情報は見出しと掲載情報に限られ、対象バージョン、該当機能、公開範囲、修正版の有無は確認できない。この種の不備は、利用者が認証を通過していても、サーバー側で操作対象と利用者の権限を照合しなければ、画面で隠された機能や別利用者のデータ…",
+      "article_path": "articles/108377ebae022aa6.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56966.html"
+    },
+    {
+      "entry_id": "07ee980ace59df41",
+      "title": "WTW-NEKOにハードコードされた認証情報の使用の脆弱性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-03T23:00:24+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要記事タイトルは、WTW-NEKOにハードコードされた認証情報が使われる脆弱性を扱うが、提供情報には本文や参照先がなく、製品の用途、影響する版、認証情報の権限、修正状況は確認できない。この種の問題では、固定値が複数の個体で共有されているか、利用者が変更できるかによって、侵害時の影響範囲が大きく変わる。攻撃者が認証情報を入手でき、対象の管理画面や通信経路へ…",
+      "article_path": "articles/07ee980ace59df41.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56965.html"
+    },
+    {
+      "entry_id": "09d8a6366a2b000e",
+      "title": "Androidアプリ「東京消防庁公式アプリ」にパストラバーサルの脆弱性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-03T23:00:20+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要ScanNetSecurityは、Androidアプリ「東京消防庁公式アプリ」にパストラバーサル脆弱性があると報じた。入力情報には対象バージョン、脆弱な処理箇所、修正版の有無、攻撃成立条件が示されておらず、具体的な攻撃経路は確定できない。一般にこの種の欠陥は、外部入力のパスを十分に制御せず、意図した保存・読込先の外側をアプリに参照させることで悪用される…",
+      "article_path": "articles/09d8a6366a2b000e.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56964.html"
+    },
+    {
+      "entry_id": "94aa44e13422258b",
+      "title": "源内Webにサーバサイドリクエストフォージェリの脆弱性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-03T23:00:16+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要ScanNetSecurityの題名から確認できるのは、源内Webにサーバサイドリクエストフォージェリ（SSRF）の脆弱性があると報じられた点であり、記事本文や参照先は入力に含まれていない。SSRFでは、攻撃者が細工したURLなどをアプリケーションに処理させ、利用者の端末ではなくサーバ自身から外部・内部宛ての通信を発生させるため、内部向け管理画面、AP…",
+      "article_path": "articles/94aa44e13422258b.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56963.html"
+    },
+    {
+      "entry_id": "0ca97820b558a034",
+      "title": "Zoraxyに複数の脆弱性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-03T23:00:13+00:00",
+      "impact_level": "Info",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要ScanNetSecurityの記事タイトルからは、Zoraxyに複数の脆弱性が取り上げられたことだけが確認できるが、入力には記事本文や参照先がなく、脆弱性の内容、識別子、対象版、修正版の有無は確認できない。攻撃者が遠隔から到達できるのか、認証や利用者操作が必要なのか、特定の機能や構成に限られるのかも不明であり、脆弱性の件数だけで悪用容易性や深刻度を決…",
+      "article_path": "articles/0ca97820b558a034.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56962.html"
+    },
+    {
+      "entry_id": "29ee698a7b762716",
+      "title": "baserCMSに複数の脆弱性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-03T23:00:11+00:00",
+      "impact_level": "Low",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要ScanNetSecurityの記事見出しから確認できるのは、baserCMSに複数の脆弱性があると報じられた点までで、入力には記事本文や一次情報への参照が含まれていない。脆弱性の種別、影響する版、攻撃に必要な権限や利用者操作の有無、修正版の有無が分からず、外部から認証なしで悪用できる問題なのか、管理者操作や特定の設定を要する問題なのかも判定できない。…",
+      "article_path": "articles/29ee698a7b762716.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56961.html"
+    },
+    {
+      "entry_id": "ae1388c4cc91cca2",
+      "title": "VMware vCenter Server にVMware Directory Serviceにおける認証回避の脆弱性、脅威アクターによる悪用を確認",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-03T23:00:08+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要記事見出しによると、VMware vCenter ServerのVMware Directory Serviceに認証回避の脆弱性があり、脅威アクターによる悪用が確認されたと報じられている。ただし、提供情報は見出しのみで、脆弱性の識別番号、影響するバージョン、攻撃に必要な接続条件や権限は確認できない。認証回避が成立すれば、正規の認証情報を盗まずに保護さ…",
+      "article_path": "articles/ae1388c4cc91cca2.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56960.html"
+    },
+    {
+      "entry_id": "0d82e63142b8a862",
+      "title": "12/18 開催「SCS評価制度」対策イベントにHENNGEが出展、「たよれーる HENNGE One」紹介",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-03T23:00:03+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要入力情報から確認できるのは、ScanNetSecurityが12月18日開催予定の「SCS評価制度」対策イベントにHENNGEが出展し、「たよれーる HENNGE One」を紹介すると告知した点に限られる。開催主体や制度の正式名称・評価基準、出展内容が製品紹介にとどまるのか制度対応の支援まで含むのかは、本文や参照先がないため確認できない。脆弱性や侵害、…",
+      "article_path": "articles/0d82e63142b8a862.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56959.html"
+    }
+  ]
+}
