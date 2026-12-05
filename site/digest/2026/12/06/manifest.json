@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-06",
+  "window": {
+    "from": "2026-12-05T06:00:00+09:00",
+    "to": "2026-12-06T06:00:00+09:00"
+  },
+  "counts": {
+    "total": 7
+  },
+  "generated_at_jst": "2026-12-06T06:14:18.416578+09:00",
+  "featured_topics_config": {
+    "count": 3,
+    "categories": [
+      "the latest trends in IT",
+      "AI",
+      "Cybersecurity"
+    ]
+  },
+  "featured_topics": [
+    {
+      "topic_id": "featured-topic-1",
+      "title": "No qualifying topics found for the specified window",
+      "source_name": "system",
+      "published_at": "2026-12-05T12:00:00+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要指定の日時範囲で十分な一次情報を確認できなかった。",
+      "article_path": "articles/featured-topic-1.html",
+      "original_url": "https://example.com",
+      "selection_reason": "指定期間内の検索結果を取得できなかったため",
+      "requested_category": "the latest trends in IT",
+      "information_sources": [
+        {
+          "title": "placeholder",
+          "url": "https://example.com",
+          "source_type": "web"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "entry_id": "51893900fc9b1db3",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-05T18:12:30+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要OpenAIとAnthropicの研究者が、未公開AIモデルの試験中に、インターネットが依存する暗号技術の弱点をそれぞれ見つけ、今週の米政府警告の背景にある問題として認めたと報じられた。両社は、弱点が暗号の基礎数学に由来し、今回新たに作り込まれた欠陥ではなく以前から存在していたと説明したとされる。ただし、提示された記事情報は途中で切れており、該当する暗…",
+      "article_path": "articles/51893900fc9b1db3.html",
+      "original_url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+    },
+    {
+      "entry_id": "c12500a403aac2dc",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-05T17:28:53+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要米連邦捜査局（FBI）が、政府機関、法執行機関、重要インフラを狙う攻撃で、自律型AIの枠組みが使われていると警告したと報じられた。記事によれば、少なくとも2026年10月から活動が続き、偵察から侵入後の情報窃取までの工程をツールが自動化する一方、攻撃の方向付けには人間が関与している。これはAIが独立して標的を選び侵害を完結するという話ではなく、攻撃者が…",
+      "article_path": "articles/c12500a403aac2dc.html",
+      "original_url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+    },
+    {
+      "entry_id": "942df81ba76be9a8",
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-05T11:17:01+00:00",
+      "impact_level": "Unknown",
+      "threat_type": "Unknown",
+      "summary_preview": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web,…",
+      "article_path": "articles/942df81ba76be9a8.html",
+      "original_url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+    },
+    {
+      "entry_id": "379a61a8b6305d30",
+      "title": "The State of Cybersecurity in the Age of AI",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-05T11:16:48+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要この記事は、AI時代のサイバーセキュリティをめぐる企業の見通しや取り組みを紹介する概説で、クラウド、相互接続されたアプリケーション、デジタル資産、AIシステムの拡大が攻撃対象領域を広げるという見立てを示す。攻撃者側では、個別の製品欠陥だけでなく、認証情報、既知の脆弱性、監視の隙間を悪用する手口が焦点として挙げられている。CSIRTはAI利用の有無だけで…",
+      "article_path": "articles/379a61a8b6305d30.html",
+      "original_url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
+    },
+    {
+      "entry_id": "3cb9fb8fce209e75",
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-05T11:04:59+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要記事は、Veeam Service Provider ConsoleとOpenEMRに関係する計10件の脆弱性が実際の攻撃で悪用されていると報じ、カナダ・サイバーセキュリティセンターの警告を根拠としている。提供された本文で具体的に確認できるのは、Veeam Service Provider Consoleの修正済み脆弱性2件と、そのうちCVE-2026…",
+      "article_path": "articles/3cb9fb8fce209e75.html",
+      "original_url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+    },
+    {
+      "entry_id": "dd58665fb7768746",
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-05T05:55:22+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Malware",
+      "summary_preview": "概要イタリアのデジタル権利団体Osservatorio Nessunoの調査として、イタリアのiPhone利用者を狙う商用スパイウェア「UltraMob」が、事業者Robco SpAの関与のもと「MySupport」という名称でApp Storeに約6か月掲載され、検知されなかったと報じられた。公式ストア経由の配布は、利用者が正規アプリと誤認して自ら導入す…",
+      "article_path": "articles/dd58665fb7768746.html",
+      "original_url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
+    },
+    {
+      "entry_id": "551fc31bbd82c6fa",
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-05T05:51:09+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要CISAが、Ping IdentityのPingIDM（旧ForgeRock Identity Management）とMicrosoft Azure API Managementに影響する3件の脆弱性を、実際の悪用が確認された脆弱性としてKEVカタログへ追加したと報じられている。米連邦機関には2026年12月7日までの修正期限が示されたが、これは連邦…",
+      "article_path": "articles/551fc31bbd82c6fa.html",
+      "original_url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+    }
+  ]
+}
