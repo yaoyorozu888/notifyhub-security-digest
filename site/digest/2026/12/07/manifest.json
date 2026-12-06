@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-07",
+  "window": {
+    "from": "2026-12-06T06:00:00+09:00",
+    "to": "2026-12-07T06:00:00+09:00"
+  },
+  "counts": {
+    "total": 0
+  },
+  "generated_at_jst": "2026-12-07T06:12:51.775498+09:00",
+  "featured_topics_config": {
+    "count": 3,
+    "categories": [
+      "the latest trends in IT",
+      "AI",
+      "Cybersecurity"
+    ]
+  },
+  "featured_topics": [
+    {
+      "topic_id": "featured-topic-1",
+      "title": "富士通がPHOTONアーキテクチャで長文脈LLM推論を最大11.4倍高速化、顧客トライアル開始",
+      "source_name": "Fujitsu Global",
+      "published_at": "2026-12-06T07:15:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要富士通は事前学習済みトランスフォーマー系オープンウェイトLLMを自社のKozuchi PHOTONアーキテクチャへ変換する技術を発表し、顧客向けトライアルを開始した。約100万トークンの長文脈を並列処理する条件で、Laguna S 2.1ではスループットが最大11.4倍、Inkling 2 Smallでは9.3倍に達したと報告する。階層的に意味単位で解…",
+      "article_path": "articles/featured-topic-1.html",
+      "original_url": "https://xenospectrum.com/en/fujitsu-photon-long-context/",
+      "selection_reason": "AWS再発明や汎用予測ではなく、具体的な推論アーキテクチャ変換技術と実測スループット向上・顧客トライアル開始という新規性・実務影響が明確で、AI基盤・エンタープライズITの効率改善に直結する点が他候補より優れる。",
+      "requested_category": "the latest trends in IT",
+      "information_sources": [
+        {
+          "title": "Fujitsu Converts Pretrained LLMs to PHOTON Architecture, Raising Long-Context Throughput Up to 11.4x",
+          "url": "https://xenospectrum.com/en/fujitsu-photon-long-context/",
+          "source_type": "news"
+        },
+        {
+          "title": "Fujitsu accelerates transformer-based LLMs up to 10x with new AI architecture and model conversion technology",
+          "url": "https://global.fujitsu/en-global/pr/news/2026/12/04-02",
+          "source_type": "official"
+        },
+        {
+          "title": "Tech News Dec. 5: AI, Quantum Security & Messaging",
+          "url": "https://travelydata.com/news/tech-news-2026-12-05/",
+          "source_type": "news"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-2",
+      "title": "OpenAIとAnthropic、未公開モデルがインターネット暗号の弱点を発見と共同声明",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-05T20:22:00+00:00",
+      "impact_level": "Critical",
+      "threat_type": "Advisory",
+      "summary_preview": "概要OpenAIとAnthropicは共同声明で、未公開モデルのテスト中に研究者がそれぞれインターネットを守る一部暗号の数学的弱点を発見したと明らかにした。弱点は以前から存在し、NISTのポスト量子標準には影響せず即時の公衆脅威ではないと強調する。米政府に迅速報告し連携を続け、自社システムのポスト量子移行を数年先から2027年前半（重要系はそれより早く）に…",
+      "article_path": "articles/featured-topic-2.html",
+      "original_url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "selection_reason": "単なる製品発表や年次予測ではなく、主要AIラボが未公開モデルによる数学的弱点発見を公式確認し、自社PQC移行を2027年前半に前倒しする具体行動を示した点が新規性・影響度で突出し、AI能力の社会的インパクトを直接示す。",
+      "requested_category": "AI",
+      "information_sources": [
+        {
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+          "source_type": "official"
+        },
+        {
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+          "source_type": "news"
+        },
+        {
+          "title": "the post-quantum week, in order",
+          "url": "https://x.com/camfarmer/status/2129685297361252369",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-3",
+      "title": "FBI、ARTEXなどAI駆動の自律型サイバー攻撃に対し自動化防御を呼びかけ",
+      "source_name": "BleepingComputer",
+      "published_at": "2026-12-06T12:23:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Malware",
+      "summary_preview": "概要FBIは公開サービスアナウンスで、攻撃者がARTEXなどのAIフレームワークを使い、偵察からデータ窃取までをほぼ自律的に自動化したキャンペーンを少なくとも2026年10月から展開していると警告した。政府・法執行・重要インフラを含む世界の組織が標的となり、102件の関連IPや行動指標を公開した。急激なトラフィック増加、連続API呼び出し、新規認証情報の即…",
+      "article_path": "articles/featured-topic-3.html",
+      "original_url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "selection_reason": "個別侵害事例や古い脆弱性報告ではなく、政府機関がAIエージェントによる偵察から窃取までの自動化攻撃の実態と102件のIP指標を公表し、防御の自動化を具体的に求めた点が実務影響と新規性で他の候補を上回る。",
+      "requested_category": "Cybersecurity",
+      "information_sources": [
+        {
+          "title": "FBI urges automated defenses against AI-powered cyberattacks",
+          "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+          "source_type": "news"
+        },
+        {
+          "title": "FBI warns hackers are using AI agents against government and infrastructure",
+          "url": "https://thenextweb.com/news/fbi-ai-cyberattacks-artex-government-critical-infrastructure",
+          "source_type": "news"
+        },
+        {
+          "title": "FBI: attackers have used AI hacking tools like ARTEX since October",
+          "url": "https://x.com/justelite/status/2129673205409329503",
+          "source_type": "x"
+        }
+      ]
+    }
+  ],
+  "items": []
+}
