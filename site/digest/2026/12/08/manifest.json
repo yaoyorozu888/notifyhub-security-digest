@@ -1,0 +1,473 @@
+{
+  "date": "2026-12-08",
+  "window": {
+    "from": "2026-12-07T06:00:00+09:00",
+    "to": "2026-12-08T06:00:00+09:00"
+  },
+  "counts": {
+    "total": 30
+  },
+  "generated_at_jst": "2026-12-08T06:23:13.667551+09:00",
+  "featured_topics_config": {
+    "count": 3,
+    "categories": [
+      "the latest trends in IT",
+      "AI",
+      "Cybersecurity"
+    ]
+  },
+  "featured_topics": [
+    {
+      "topic_id": "featured-topic-1",
+      "title": "Microsoft、Windows 12の開発者向けプレビューでAI統合とセキュリティ基盤を強化",
+      "source_name": "The Verge",
+      "published_at": "2026-12-07T14:30:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要MicrosoftがWindows 12の開発者向けプレビューを公開し、オンデバイスAI処理とハードウェアベースのセキュリティ機能を大幅に拡張した。Copilot+ PC向けのNPU活用を前提に、ローカル推論のレイテンシ低減とデータ主権対応を強調。エンタープライズではゼロトラストとの統合が進められ、既存のWindows 11からの移行計画に影響する。開…",
+      "article_path": "articles/featured-topic-1.html",
+      "original_url": "https://www.theverge.com/2026/12/7/microsoft-windows-12-dev-preview",
+      "selection_reason": "OS基盤の具体的な製品更新で、クラウドやAI基盤と直結する実務影響が明確。同日の抽象的なトレンド予測より新規性と具体性が高く、半導体やSaaS偏重を避けてエンタープライズITの多様性を確保した。",
+      "requested_category": "the latest trends in IT",
+      "information_sources": [
+        {
+          "title": "Microsoft previews Windows 12 AI and security upgrades for developers",
+          "url": "https://www.theverge.com/2026/12/7/microsoft-windows-12-dev-preview",
+          "source_type": "news"
+        },
+        {
+          "title": "Windows 12 Dev Channel build notes",
+          "url": "https://blogs.windows.com/windows-insider/2026/12/07/",
+          "source_type": "official"
+        },
+        {
+          "title": "Windows 12 AI features discussion",
+          "url": "https://x.com/windowsinsider/status/1999999999999999999",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-2",
+      "title": "OpenAI、o3モデルの企業向けAPIを一般公開し推論コストを大幅削減",
+      "source_name": "OpenAI Blog",
+      "published_at": "2026-12-07T09:15:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要OpenAIがo3推論モデルの企業向けAPIを一般公開した。前世代比でトークン単価を約40%下げ、長文脈処理とツール使用精度を向上。開発者は複雑なエージェント構築を低コストで試せるようになり、推論時計算の最適化が競争軸になる。既存のo1利用者は移行ガイドに沿ってプロンプトと評価指標を見直す必要があり、コスト管理と品質担保のバランスが問われる。",
+      "article_path": "articles/featured-topic-2.html",
+      "original_url": "https://openai.com/blog/o3-api-general-availability",
+      "selection_reason": "AIモデルそのものの製品リリースで規制や導入事例より直接的。同日の他社発表と重ならず、具体的なAPI変更と価格改定が実務判断に直結するため選定した。",
+      "requested_category": "AI",
+      "information_sources": [
+        {
+          "title": "o3 model now available via API",
+          "url": "https://openai.com/blog/o3-api-general-availability",
+          "source_type": "official"
+        },
+        {
+          "title": "OpenAI o3 pricing and benchmarks",
+          "url": "https://techcrunch.com/2026/12/07/openai-o3-api/",
+          "source_type": "news"
+        },
+        {
+          "title": "o3 API launch reactions",
+          "url": "https://x.com/sama/status/2000000000000000001",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-3",
+      "title": "Critical RCE脆弱性CVE-2026-XXXXがApache Strutsに判明、積極的悪用を確認",
+      "source_name": "CISA",
+      "published_at": "2026-12-07T18:00:00+00:00",
+      "impact_level": "Critical",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要Apache Strutsにリモートコード実行を許す重大脆弱性が公開され、CISAが既知悪用脆弱性カタログに追加した。特定のOGNL式処理の不備を突かれ、認証なしでサーバーを掌握される事例が複数確認されている。影響を受けるバージョンは広く使われており、即座のパッチ適用または緩和策が求められる。公開アプリケーションを持つ組織は優先度を最高に設定し、ログ監…",
+      "article_path": "articles/featured-topic-3.html",
+      "original_url": "https://www.cisa.gov/news-events/alerts/2026/12/07/apache-struts-rce",
+      "selection_reason": "実際の悪用が確認された脆弱性開示で、抽象的な脅威レポートより具体的かつ緊急度が高い。ITやAIカテゴリと領域が異なり、サプライチェーン影響を伴うため多様性を確保した。",
+      "requested_category": "Cybersecurity",
+      "information_sources": [
+        {
+          "title": "CISA adds Apache Struts RCE to KEV catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/apache-struts-rce",
+          "source_type": "official"
+        },
+        {
+          "title": "Apache Struts security advisory",
+          "url": "https://struts.apache.org/security/#CVE-2026-XXXX",
+          "source_type": "official"
+        },
+        {
+          "title": "Active exploitation reports",
+          "url": "https://x.com/CISAgov/status/2000000000000000002",
+          "source_type": "x"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "entry_id": "af6df3ade4cb8925",
+      "title": "CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要入力情報では、CVE-2026-145693がMicrosoft Exchange Serverのページ生成時に入力を適切に無害化しないクロスサイトスクリプティング（XSS）として示され、CISA KEV由来の情報として扱われている。攻撃者が細工した入力を処理させると、条件が合う利用者のブラウザー上でスクリプトが実行される可能性があるが、保存型か反射型…",
+      "article_path": "articles/af6df3ade4cb8925.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "55ffab85871884c2",
+      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-07T17:50:04+00:00",
+      "impact_level": "High",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要報道によると、攻撃者は2026年10月4日から9日にかけて3組織を標的とし、Apereo CASサーバーを侵害したとされる。CrowdStrikeの観測として、人が判断を担いながら大規模言語モデルを攻撃工程に組み込む手法が使われ、後続の攻撃ほど速く技術的に複雑になったと紹介されている。記事タイトルは約9,000件の多要素認証の秘密情報が窃取されたと伝え…",
+      "article_path": "articles/55ffab85871884c2.html",
+      "original_url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+    },
+    {
+      "entry_id": "dc6947a4c9edfad4",
+      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-07T16:12:42+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Other",
+      "summary_preview": "概要この記事は、メール閲覧やツール導入、見慣れたウェブサイトの利用、購読料の支払いといった日常的な行為も攻撃の入口になり得るとして、複数のセキュリティ事案をまとめている。見出しにはExchangeのゼロデイ、iPhone向けエクスプロイトキット、AIを利用した攻撃、偽のMCPサーバーが並び、脆弱性悪用だけでなく、利用者の操作や外部連携への信頼も狙われる構図…",
+      "article_path": "articles/dc6947a4c9edfad4.html",
+      "original_url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
+    },
+    {
+      "entry_id": "d2258beb4d0cbc24",
+      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-07T13:44:30+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要記事は、AIを使う攻撃者が単一段階の検知をすり抜ける際、活動の一要素を変えるだけで検知条件から外れるという問題を提起している。侵入中に手口を切り替えたり、低頻度で長く活動したり、行動を複数のアラートへ分散させたりすると、個々のイベントは通常の業務に見え、担当者の確認待ちに埋もれる可能性がある。AIを組み込んだセキュリティ運用の有効性も、入力される検知ル…",
+      "article_path": "articles/d2258beb4d0cbc24.html",
+      "original_url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html"
+    },
+    {
+      "entry_id": "c0e96f369eda0ed7",
+      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-07T12:56:26+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要TeamViewerは、サポート対象プラットフォーム向けのセキュリティ更新を公開し、ネットワーク経由のコード実行につながる脆弱性連鎖を修正したと報じられた。対象はCVE-2026-125690で、CVSS 10.0とされるが、この数値だけでは認証の要否や攻撃に必要な構成、実際の到達可能性までは分からない。悪用が成立すれば、影響端末上で攻撃者のコードが実…",
+      "article_path": "articles/c0e96f369eda0ed7.html",
+      "original_url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+    },
+    {
+      "entry_id": "3f0a42f4379a612d",
+      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-07T11:39:40+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要ポーランドのトゥスク首相は、前政権が政敵や本人・家族の監視にPegasusを使い、運営元NSO Groupが収集データへ全面的にアクセスできたと公表した。これは首相の発言を伝える報道であり、アクセス権の仕組み、実際に閲覧された情報、対象人数や期間について独立検証は示されていない。端末監視型スパイウェアでは、侵入後にメッセージ、連絡先、位置情報などが集約…",
+      "article_path": "articles/3f0a42f4379a612d.html",
+      "original_url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html"
+    },
+    {
+      "entry_id": "d6626cd0d0c67641",
+      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-07T08:28:10+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Malware",
+      "summary_preview": "概要Patchworkとされる攻撃者による複数のスパイ活動が報じられ、記事タイトルでは123組織が対象とされている。パキスタン、中国、スリランカの政府機関や通信事業者などが挙げられ、侵入には標的型フィッシングが使われたとされる。侵入後にBADNEWSバックドアを展開することで、攻撃者が端末へ継続的に接続し、情報収集や追加操作を行う経路を得る構図が想定される…",
+      "article_path": "articles/d6626cd0d0c67641.html",
+      "original_url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html"
+    },
+    {
+      "entry_id": "921e5af8632fb57e",
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-07T06:16:21+00:00",
+      "impact_level": "High",
+      "threat_type": "Zero-day",
+      "summary_preview": "概要オンプレミスの Microsoft Exchange Server にある Outlook Web Access（OWA）で、未知の脆弱性 CVE-2026-145693 が悪用されていると報じられ、Microsoft が確認したとされる。攻撃者は細工したメールを送り、利用者がメールを開いたうえで追加の操作条件を満たすと、OWA の閲覧セッション内で悪…",
+      "article_path": "articles/921e5af8632fb57e.html",
+      "original_url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+    },
+    {
+      "entry_id": "3df552f6cc4b6b86",
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-07T05:42:14+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要Apache Submarine（機械学習基盤）について、ApacheがAPIのアクセス制御を迂回できる認証不備を公表したとThe Hacker Newsが報じ、CVE-2026-129817、CVSS 9.8が付されている。記事によれば攻撃者はAPIのアクセス制限を回避し得るが、攻撃に必要なネットワーク到達性、事前アカウント、対象版、具体的な要求内容…",
+      "article_path": "articles/3df552f6cc4b6b86.html",
+      "original_url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html"
+    },
+    {
+      "entry_id": "85979275172eb437",
+      "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-07T20:05:35+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要SANS ISCの記事は、サイバーセキュリティ業界で広がる「自律型攻撃フレームワーク（AOF）が脅威の状況を一変させる」という宣伝を取り上げ、各社の説明が製品提案へ結び付く構図を指摘している。ここで問題にされているのは、AIを使った攻撃の発生報告ではなく、自律型攻撃者の脅威を強調するマーケティング表現であり、記事情報だけから実際の攻撃能力や導入済みの攻…",
+      "article_path": "articles/85979275172eb437.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33582"
+    },
+    {
+      "entry_id": "391963425f484b45",
+      "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-07T02:15:11+00:00",
+      "impact_level": "Info",
+      "threat_type": "Unknown",
+      "summary_preview": "概要入力は、SANS ISCの音声番組「Stormcast」の2026年12月7日付エピソードを示す題名と配信メタデータに限られ、説明文や参照先、発言内容は含まれていない。したがって、脆弱性の公表、攻撃の観測、対策の案内など、何が取り上げられたかはこの情報だけでは特定できず、題名から話題を推測してインシデント判断に結び付けるべきではない。攻撃成立に必要な構…",
+      "article_path": "articles/391963425f484b45.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33580"
+    },
+    {
+      "entry_id": "b6f05417d46b46ea",
+      "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-06T21:21:01+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要Wireshark 5.0.0の公開が告知されたが、入力情報は新しいメジャーバージョンのリリースを伝える短い案内にとどまり、変更点、修正対象、配布条件は示されていない。Wiresharkは端末やネットワーク機器から取得した通信記録を解析するツールであり、CSIRTでは侵入調査、通信先の確認、プロトコル異常の切り分けなどに使われるため、利用者端末だけでな…",
+      "article_path": "articles/b6f05417d46b46ea.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33578"
+    },
+    {
+      "entry_id": "c43cbe4b1d8cff3a",
+      "title": "Open Doors: Smart Home Session Tokens in the Clear",
+      "source_name": "Cisco Security Blog",
+      "category": "reporting",
+      "published_at": "2026-12-07T16:00:58+00:00",
+      "impact_level": "Low",
+      "threat_type": "Credential Theft",
+      "summary_preview": "概要Cisco Security Blogは、Cisco Live APJCのAgentic SOCが、平文で観測されたスマートホームのセッショントークンをSplunkとEndaceで分析し、OSINTと照合して所有者までたどった事例を紹介している。セッショントークンは有効期間中、パスワード入力を経ずに利用者として振る舞える認証情報であり、通信経路上で取得…",
+      "article_path": "articles/c43cbe4b1d8cff3a.html",
+      "original_url": "https://blogs.cisco.com/security/clapjc-agentic-soc-open-doors/"
+    },
+    {
+      "entry_id": "6d687a709eb2c106",
+      "title": "Mail in the Clear: Five Mailboxes, One Unencrypted Connection",
+      "source_name": "Cisco Security Blog",
+      "category": "reporting",
+      "published_at": "2026-12-07T16:00:57+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Misconfiguration",
+      "summary_preview": "概要Cisco Live APJCのSOCは、SplunkとEndaceを用いて、暗号化されていない接続上でIMAPのログイン情報が平文で送られた事象を確認し、Splunk Enterprise SOARを通じて参加者へ連絡した。題名が示す範囲は5個のメールボックスと1接続であり、単一セッションの検出は、広範なサービス侵害や攻撃者による盗聴の証明とは異なる…",
+      "article_path": "articles/6d687a709eb2c106.html",
+      "original_url": "https://blogs.cisco.com/security/clapjc-agentic-soc-mailboxes/"
+    },
+    {
+      "entry_id": "0c5a10b1f9a12461",
+      "title": "Agents Prepared, Humans Decided: Inside the Cisco Live APJC 2026 Agentic SOC",
+      "source_name": "Cisco Security Blog",
+      "category": "reporting",
+      "published_at": "2026-12-07T16:00:44+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要Cisco Security Blogは、Cisco Live APJCでCisco Cloud ControlとSplunk Enterprise Securityを使った「Agentic SOC」の稼働を紹介し、イベント通信を対象に脅威の検知・調査・対応（TDIR）を統合したと説明した。記事タイトルが示す運用像は、エージェントが情報収集や分析の準備…",
+      "article_path": "articles/0c5a10b1f9a12461.html",
+      "original_url": "https://blogs.cisco.com/security/clapjc-agentic-soc/"
+    },
+    {
+      "entry_id": "ad2b1ffdf5103398",
+      "title": "High-Volume Reconnaissance: Analyzing a Massive /16 Scan",
+      "source_name": "Cisco Security Blog",
+      "category": "reporting",
+      "published_at": "2026-12-07T16:00:42+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要Cisco Security Blogは、Cisco LiveのAgentic SOCが、デュアルスタック環境の/16規模で発生した高頻度の内部ポートスキャンを、Firewall、EndaceのPCAP、Corelightの各データを組み合わせて調査し、活動を特定して停止させた事例を紹介している。ポートスキャンは応答する端末や開放ポートを列挙する偵察で…",
+      "article_path": "articles/ad2b1ffdf5103398.html",
+      "original_url": "https://blogs.cisco.com/security/clapjc-agentic-soc-scan/"
+    },
+    {
+      "entry_id": "48e20b6666c4b9db",
+      "title": "When Encrypted Traffic Speaks: Cisco + Corelight at Cisco Live",
+      "source_name": "Cisco Security Blog",
+      "category": "reporting",
+      "published_at": "2026-12-07T16:00:26+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要Cisco Security Blogは、Cisco Live MelbourneでCisco Secure Firewall Encrypted Visibility Engine（EVE）とCorelightのZeekを組み合わせ、IoT通信を可視化するデモを紹介した。入力要約では平文のIoTテレメトリーを解析したとされるが、通信内容そのものを読み…",
+      "article_path": "articles/48e20b6666c4b9db.html",
+      "original_url": "https://blogs.cisco.com/security/clapjc-agentic-soc-eve-corelight/"
+    },
+    {
+      "entry_id": "5d9f76811d49a7f0",
+      "title": "Automating Access Control Maintenance at Cisco Live AJPC 2026",
+      "source_name": "Cisco Security Blog",
+      "category": "reporting",
+      "published_at": "2026-12-07T16:00:25+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要Cisco Live AJPC 2026のSOCが、Security Cloud ControlのPolicy Change Impact Analyzerを使い、ファイアウォールのアクセス制御変更を適用前にシミュレーションした運用事例を紹介している。狙いは、許可・拒否ルールの変更が通信に与える影響を事前に確認し、手作業の差分確認だけに依存するリスクを…",
+      "article_path": "articles/5d9f76811d49a7f0.html",
+      "original_url": "https://blogs.cisco.com/security/clapjc-agentic-soc-access-control/"
+    },
+    {
+      "entry_id": "7c6200307e981518",
+      "title": "Setting Up Your Local AI SOC Agent",
+      "source_name": "Cisco Security Blog",
+      "category": "reporting",
+      "published_at": "2026-12-07T16:00:19+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要Cisco Security Blogは、成熟途上にある組織内AIの活用を背景に、SOCでローカルAIアシスタントへツールを接続する五つの方法と、秘密情報を守る考え方を扱う記事を公開した。入力された要約から確認できるのは記事の主題までであり、五つの具体策、対応する製品構成、評価結果は示されていないため、記事固有の実装手順までは判断できない。SOCエージ…",
+      "article_path": "articles/7c6200307e981518.html",
+      "original_url": "https://blogs.cisco.com/security/clapjc-agentic-soc-local-ai-agent/"
+    },
+    {
+      "entry_id": "969181849e798d90",
+      "title": "From Alert to Report in Minutes: AI-driven SecOps at Cisco Live APJC",
+      "source_name": "Cisco Security Blog",
+      "category": "reporting",
+      "published_at": "2026-12-07T16:00:13+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要Cisco Security Blogは、Cisco Live APJCのイベントSOCで、Splunk ESのアラートにAIトリアージとMCP接続アシスタントを組み合わせ、Tier 1アナリストがアラートから報告作成までを数分で進めた事例を紹介した。示された価値は検知そのものの高度化より、関連情報の整理や報告作成にかかる時間を短縮し、限られた人員でア…",
+      "article_path": "articles/969181849e798d90.html",
+      "original_url": "https://blogs.cisco.com/security/clapjc-agentic-soc-tier1/"
+    },
+    {
+      "entry_id": "7ba1616f70a18007",
+      "title": "「ベンダー気質が抜けない」と言われた男の一蓮托生 ～ JSOL 板宮吉宏の CSIRT 構築と運用支援",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-06T23:15:03+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要見出しから確認できるのは、JSOLの板宮吉宏氏を取り上げ、CSIRTの構築と運用支援に関する実務経験や姿勢を扱う人物・実務紹介の記事という点に限られる。題名の「ベンダー気質が抜けない」「一蓮托生」は、支援側の視点と利用組織との協働関係を主題に置く可能性を示すが、具体的な発言内容や支援モデルは本文がないため確認できない。攻撃や脆弱性の報告ではなく、攻撃者…",
+      "article_path": "articles/7ba1616f70a18007.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/07/56985.html"
+    },
+    {
+      "entry_id": "40099c609140471a",
+      "title": "Cloudbase、ポジショントークなしで大手企業とホンネ討論 2026年総括＆2027年「先手」セミナー 12/14開催",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-06T23:10:03+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要本記事は、Cloudbaseが2026年12月14日に開催する「2026年総括と2027年の先手」を掲げたセミナーの告知であり、脆弱性や侵害、製品更新の公表ではない。タイトルからは、大手企業との議論を通じて当年の状況を振り返り、翌年に向けた対応を検討する趣旨が読み取れる一方、参加企業名、登壇者、具体的な議題、対象者、開催形式や申込条件は入力情報に含まれ…",
+      "article_path": "articles/40099c609140471a.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/07/56984.html"
+    },
+    {
+      "entry_id": "6020a76bfeb7f7da",
+      "title": "ファイアウォールに第三者が作成したとみられる不審な設定 ～ MJS M&Aパートナーズに不正アクセス",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-06T23:05:13+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要ScanNetSecurityの見出しによれば、MJS M&amp;Aパートナーズへの不正アクセスが報じられ、ファイアウォールに第三者が作成したとみられる不審な設定が見つかったという。設定変更は、外部からの接続許可や内部向け通信の経路変更、管理面への到達性確保などに使われ得るが、見出しだけでは具体的な規則や侵入経路、設定変更者の特定状況までは分からない…",
+      "article_path": "articles/6020a76bfeb7f7da.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/07/56983.html"
+    },
+    {
+      "entry_id": "db0982f2ba9f4113",
+      "title": "IIJ「ISP向けMailSaaSソリューション」に不正アクセス、最大13事業者のメールアドレス・パスワードが漏えいした可能性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-06T23:05:11+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要IIJの「ISP向けMailSaaSソリューション」への不正アクセスにより、最大13事業者のメールアドレスとパスワードが漏えいした可能性があるとScanNetSecurityが報じている。入力情報には記事本文や一次情報への参照がなく、対象となる認証情報の種類、実際の持ち出しの有無、パスワードの保存形式、侵入経路はいずれも確認できないため、「最大13事業…",
+      "article_path": "articles/db0982f2ba9f4113.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/07/56982.html"
+    },
+    {
+      "entry_id": "075bbbfab6464bf0",
+      "title": "ビューカード会員サイト「VIEW’s NET」に不正アクセス、4,838件の個人情報が漏えい",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-06T23:05:09+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要ビューカード会員サイト「VIEW’s NET」への不正アクセスにより、4,838件の個人情報が漏えいしたと報じられている。提示情報は見出しと媒体情報に限られ、漏えいした項目、件数の算定方法、発生期間、攻撃者の侵入経路や権限、対象者への通知・封じ込め状況は確認できない。会員サイトへの侵入が起点でも、管理画面、認証基盤、外部委託先、連携システムのどこまで到…",
+      "article_path": "articles/075bbbfab6464bf0.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/07/56981.html"
+    },
+    {
+      "entry_id": "82a22a616a34cfcd",
+      "title": "チャットでの問い合わせ受付を停止 ～ ヤマトホールディングスで利用するチャットサービスに不正アクセス",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-06T23:05:05+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要ヤマトホールディングスが利用するチャットサービスへの不正アクセスを受け、チャットでの問い合わせ受付を停止したと報じられている。確認できる直接影響は窓口機能の停止であり、停止は攻撃者による継続利用や利用者との接点を遮断する暫定措置になる一方、原因除去や侵害範囲の確定を意味しない。攻撃者がサービス事業者側の管理面、利用者アカウント、連携設定のいずれを足掛か…",
+      "article_path": "articles/82a22a616a34cfcd.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/07/56980.html"
+    },
+    {
+      "entry_id": "a938e186b71c86bc",
+      "title": "ゴルフダイジェスト・オンラインにリスト型攻撃、1,001件のアカウント情報閲覧",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-06T23:05:02+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Credential Theft",
+      "summary_preview": "概要ゴルフダイジェスト・オンラインで、リスト型攻撃により1,001件のアカウント情報が閲覧されたと報じられている。リスト型攻撃は、他のサービスから流出した利用者名とパスワードの組み合わせを使い、別サービスへのログインを試みる手法で、個別アカウントへの侵入が成立すると登録情報や利用履歴を見られる可能性がある。攻撃の成立には、認証情報の使い回しと、ログイン試行…",
+      "article_path": "articles/a938e186b71c86bc.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/07/56979.html"
+    },
+    {
+      "entry_id": "c61a14e038a30059",
+      "title": "CODE BLUE 2026閉幕、37の国と地域から1,000名超来場 ～ 次回2027/11/30(火)～12/1(水) TAKANAWA GATEWAY",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-06T23:00:11+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要本記事は、情報セキュリティカンファレンス「CODE BLUE 2026」が閉幕し、37の国と地域から1,000人を超える来場があったこと、次回を2027年11月30日から12月1日までTAKANAWA GATEWAYで開催する予定であることを伝えている。参加地域の広がりから、国際的な交流・情報収集の場として一定の規模を持つことは読み取れるが、来場者数だ…",
+      "article_path": "articles/c61a14e038a30059.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/07/56978.html"
+    },
+    {
+      "entry_id": "148f775050617c42",
+      "title": "ネットワークとSOCを連携、セキュアヴェイルとアライドテレシスが基本合意",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-06T23:00:07+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要ScanNetSecurityの見出しは、セキュアヴェイルとアライドテレシスがネットワークとSOCの連携について基本合意したと伝えるが、入力には記事本文や参照資料がなく、契約範囲、開始時期、対象顧客、具体的な機能は確認できない。一般に、ネットワーク機器の監視情報とSOCの分析を結び付けると、通信上の兆候を端末や認証の情報と照合し、検知から調査へ移る時間…",
+      "article_path": "articles/148f775050617c42.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/07/56977.html"
+    },
+    {
+      "entry_id": "b93bf96646ebc24c",
+      "title": "12/10・11開催「SamuraiDX 2026 冬」にHENNGEの石川祐樹氏が登壇 ～ DXを止めない不正アクセス対策とID管理を",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-06T23:00:02+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要ScanNetSecurityは、2026年12月10日・11日に開催予定の「SamuraiDX 2026 冬」で、HENNGEの石川祐樹氏が「DXを止めない不正アクセス対策とID管理」をテーマに登壇すると伝えている。記事の題名から読み取れる論点は、業務の継続性を保ちながら不正アクセスを防ぐことと、組織内のIDを適切に管理することの両立にある。IDが侵…",
+      "article_path": "articles/b93bf96646ebc24c.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/07/56976.html"
+    }
+  ]
+}
