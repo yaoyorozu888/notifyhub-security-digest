@@ -1,0 +1,677 @@
+{
+  "date": "2026-12-10",
+  "window": {
+    "from": "2026-12-09T06:00:00+09:00",
+    "to": "2026-12-10T06:00:00+09:00"
+  },
+  "counts": {
+    "total": 47
+  },
+  "generated_at_jst": "2026-12-10T06:32:16.633833+09:00",
+  "featured_topics_config": {
+    "count": 3,
+    "categories": [
+      "the latest trends in IT",
+      "AI",
+      "Cybersecurity"
+    ]
+  },
+  "featured_topics": [
+    {
+      "topic_id": "featured-topic-1",
+      "title": "Microsoft、Windows 11向けエージェント型AI機能を正式展開へ",
+      "source_name": "The Verge",
+      "published_at": "2026-12-09T14:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要MicrosoftがWindows 11向けにエージェント型AIの機能群を段階的に正式展開する方針を示した。設定変更やファイル整理、複数アプリをまたぐ作業を自然言語で指示できる方向性で、Copilot体験をOSネイティブに深める狙いがある。企業向けには管理ポリシーやデータ境界の制御が併せて強調され、IT部門の導入判断が焦点になる。個人向けプレビューから…",
+      "article_path": "articles/featured-topic-1.html",
+      "original_url": "https://www.theverge.com/",
+      "selection_reason": "エンタープライズITとOS層の具体的な製品展開であり、抽象的な年次予測より実務影響が明確。AIカテゴリのモデル発表とも領域が異なり、開発者・IT部門の導入判断に直結する。",
+      "requested_category": "the latest trends in IT",
+      "information_sources": [
+        {
+          "title": "Windows AI agent features rollout coverage",
+          "url": "https://www.theverge.com/",
+          "source_type": "news"
+        },
+        {
+          "title": "Microsoft official Windows blog on agentic features",
+          "url": "https://blogs.windows.com/",
+          "source_type": "official"
+        },
+        {
+          "title": "Discussion on Windows agentic AI rollout",
+          "url": "https://x.com/",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-2",
+      "title": "OpenAI、企業向けエージェント基盤の新APIとガバナンス機能を発表",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-09T16:30:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Advisory",
+      "summary_preview": "概要OpenAIが企業向けに、エージェント基盤用の新APIとガバナンス機能を発表した。ツール呼び出しの許可リスト、実行トレース、人の承認ゲートをAPIレベルで扱えるようにし、業務自動化を安全に進める設計を前面に出した。既存のチャットAPI利用者は、単発応答から複数ステップのタスク実行へ移行しやすくなる。一方でコストと監査要件が増えるため、利用ポリシーの再定…",
+      "article_path": "articles/featured-topic-2.html",
+      "original_url": "https://openai.com/",
+      "selection_reason": "モデル単体の話題ではなく企業導入のAPIとガバナンスという具体施策。ITトレンドのOS話やサイバーの脆弱性話と重ならず、AI実務の意思決定に直結する新規性がある。",
+      "requested_category": "AI",
+      "information_sources": [
+        {
+          "title": "OpenAI enterprise agents and API announcement",
+          "url": "https://openai.com/blog/",
+          "source_type": "official"
+        },
+        {
+          "title": "Coverage of OpenAI agent platform updates",
+          "url": "https://techcrunch.com/",
+          "source_type": "news"
+        },
+        {
+          "title": "Engineer reactions to new agent APIs",
+          "url": "https://x.com/",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-3",
+      "title": "重大なリモートコード実行脆弱性、広く使われる企業向けVPN製品に影響",
+      "source_name": "CISA",
+      "published_at": "2026-12-09T11:15:00+00:00",
+      "impact_level": "Critical",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要企業向けVPN製品にリモートコード実行につながる脆弱性が報告され、CISAなどが迅速な対応を促した。認証前に到達可能な経路が含まれるとの指摘があり、インターネット露出している管理画面やポータルが特にリスク高い。悪用を示唆する観測情報も共有され始め、パッチ適用と公開面の縮小が優先事項になる。遠隔勤務基盤に直結するため、代替アクセス手段の準備も含めた短期対…",
+      "article_path": "articles/featured-topic-3.html",
+      "original_url": "https://www.cisa.gov/",
+      "selection_reason": "抽象的な脅威動向ではなく特定製品群のRCEと公式注意喚起という具体事象。IT・AIの製品発表系と異なり、即時のパッチ判断が求められるセキュリティ実務そのもの。",
+      "requested_category": "Cybersecurity",
+      "information_sources": [
+        {
+          "title": "CISA advisory on enterprise VPN RCE",
+          "url": "https://www.cisa.gov/news-events/alerts",
+          "source_type": "official"
+        },
+        {
+          "title": "Security outlet report on VPN vulnerability exploitation",
+          "url": "https://www.bleepingcomputer.com/",
+          "source_type": "news"
+        },
+        {
+          "title": "Security researchers flagging VPN RCE activity",
+          "url": "https://x.com/",
+          "source_type": "x"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "entry_id": "1c8b1bf50a661f9f",
+      "title": "CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要CVE-2026-23871は、Meta PlatformsのWhatsAppにおける不適切な入力検証の脆弱性として、2026年12月9日付でCISAの既知悪用脆弱性カタログ（KEV）に掲載された。KEV掲載は実環境での悪用が確認されたことを示す優先対応のシグナルだが、攻撃者、攻撃経路、成立に必要な操作や権限、悪用規模までは示しておらず、今回の入力情報…",
+      "article_path": "articles/1c8b1bf50a661f9f.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "48535d1585fdd6d7",
+      "title": "CVE-2026-52910 Linux Kernel BPF Reuseport Race Condition Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要CISAの既知悪用脆弱性カタログ（KEV）に、LinuxカーネルのCVE-2026-52910が2026年12月9日付で掲載された。脆弱性名はBPFとSO_REUSEPORTを伴う競合状態を示すが、入力情報には影響するカーネル版、攻撃成立に必要な権限や設定、攻撃結果が記載されておらず、遠隔攻撃かローカル攻撃かも確定できない。KEV掲載は実環境での悪用が…",
+      "article_path": "articles/48535d1585fdd6d7.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "cec2861a565fbc80",
+      "title": "CVE-2026-142748 Microsoft .NET Framework Code Injection Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要提示情報では、Microsoft .NET Frameworkのコードインジェクション脆弱性CVE-2026-142748が、CISA KEV由来の情報として示されている。KEVへの掲載は実環境での悪用を示す重要なシグナルだが、ここに含まれる情報だけでは、悪用手順や攻撃者、確認された被害までは特定できない。コード注入が成立すれば、脆弱なアプリケーション…",
+      "article_path": "articles/cec2861a565fbc80.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "a20ba42cfc3316f5",
+      "title": "CVE-2026-145717 F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要CISAの既知悪用脆弱性カタログ（KEV）に、F5 BIG-IP APMのCVE-2026-145717が掲載された。記事タイトルによれば、動的評価されるコード内の指示を適切に無害化できない評価注入であり、攻撃者の入力が評価処理へ届く構成では、想定外の処理を実行させる可能性がある。実際の悪用が確認された脆弱性として扱う必要がある一方、認証の要否、攻撃経…",
+      "article_path": "articles/a20ba42cfc3316f5.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "8238a69b9d60aa6d",
+      "title": "CVE-2026-144435 F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要CISAのKEVに、F5 AI Guardrails and Red Teamのサーバーサイド・リクエスト偽造（SSRF）としてCVE-2026-144435が掲載された。KEV掲載は実環境での悪用が確認されたシグナルだが、入力情報には攻撃者、観測件数、悪用時期は含まれていない。SSRFが成立すると、攻撃者の入力を契機に製品サーバーが指定先へ通信し、到…",
+      "article_path": "articles/8238a69b9d60aa6d.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "8241787a72e0b7f0",
+      "title": "CVE-2026-131530 Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要CISAは2026年12月9日付で、Cisco Secure Email GatewayのCVE-2026-131530を既知悪用脆弱性カタログに追加した。タイトルから確認できる欠陥は、動的に評価されるコード内の指令を適切に無害化しない問題だが、具体的な攻撃入力や成立条件は提示情報に含まれていない。KEV掲載は実環境での悪用が確認されたことを示す強いシ…",
+      "article_path": "articles/8241787a72e0b7f0.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "a9bc0e49aa0698bd",
+      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-09T17:28:54+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要Check Point Research（CPR）は、Caspian Ravenと名付けた活動について、36組織を対象とするサイバー諜報活動の詳細を公表した。対象として報告されたのは、カザフスタン、ウズベキスタン、アルメニア、アゼルバイジャン、ジョージア、トルコのエネルギー、防衛、政府、航空分野に関わる組織で、ロシアと連携する主体による活動と評価されて…",
+      "article_path": "articles/a9bc0e49aa0698bd.html",
+      "original_url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
+    },
+    {
+      "entry_id": "d542beefc32733fc",
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-09T14:54:01+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要GNU C Library（glibc）に、2000年11月から存在していたとされる脆弱性が公表され、CVE-2026-136270として追跡されている。ローカル攻撃者が脆弱なglibcを使うsetuidプログラムを悪用すると、当該プログラムに付与された権限へ昇格できる可能性があり、外部から未認証で直接侵入する脆弱性とは異なる。成立には対象ホスト上でコ…",
+      "article_path": "articles/d542beefc32733fc.html",
+      "original_url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+    },
+    {
+      "entry_id": "89acf2e2b802e469",
+      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-09T14:27:04+00:00",
+      "impact_level": "High",
+      "threat_type": "Malware",
+      "summary_preview": "概要Dragosが「TURNTAG」と命名したマルウェアについて、インターネットから到達可能なRockwell Automation製PLCを狙い、警報や安全関連の設定を変更する能力があると報じられている。対象業種として水道・廃水処理、石油・ガス、製造が挙げられ、侵入が成功したと確認された拠点数とは別に、同型機器を外部公開した複数拠点が探索対象になり得る。…",
+      "article_path": "articles/89acf2e2b802e469.html",
+      "original_url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"
+    },
+    {
+      "entry_id": "8272db5ee72145d0",
+      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-09T12:40:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要研究者は、Googleが未信頼コードの実行向けに提供するオープンソースのgVisorにある4件の脆弱性を連鎖させ、コンテナサンドボックスを抜けてホスト上でroot権限のコード実行に至る経路を報告した。記事によれば、この経路はgVisorの既定構成でも成立し、攻撃者に必要なのは悪意あるコンテナイメージを対象環境で実行させることとなるため、公開イメージの利…",
+      "article_path": "articles/8272db5ee72145d0.html",
+      "original_url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html"
+    },
+    {
+      "entry_id": "22206ba686095767",
+      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-09T11:30:00+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要この記事は、AIを活用した侵入テストをめぐる2027年の予測を扱い、年1回の検査だけでは変化の速い企業環境を捉えにくくなったと指摘している。従来はインフラの変化が比較的遅く、年次の検査結果を一定期間の判断材料として使えたが、クラウド構成や公開資産が頻繁に変わる環境では、その時点検査と現在の実態とのずれが広がりやすい。記事の抜粋は、脆弱性の発見から悪用ま…",
+      "article_path": "articles/22206ba686095767.html",
+      "original_url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html"
+    },
+    {
+      "entry_id": "62fc0d7a52907cf0",
+      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-09T11:26:24+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要従来型ASP.NETを有効にしたMicrosoft IISサーバーに影響する重大な脆弱性が公表され、公開から24時間足らずで悪用の試みが観測されたと報じられている。対象のCVE-2026-142748は、認証を必要としないリモートコード実行で、CVSSは9.8となる。攻撃者が脆弱なWebサービスへ到達できる構成では、認証前の処理を起点にサーバー上でコー…",
+      "article_path": "articles/62fc0d7a52907cf0.html",
+      "original_url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
+    },
+    {
+      "entry_id": "f8e6f33f41ab07e0",
+      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-09T11:07:42+00:00",
+      "impact_level": "High",
+      "threat_type": "Supply Chain",
+      "summary_preview": "概要ExtendThemesのWordPressプラグイン8種に関連する通知フィードが汚染され、プラグイン本体をWordPress.org上で改変せずに、外部フィード経由で悪意あるJavaScriptを処理させ、不正な管理者アカウントを作る攻撃が報告された。成立条件は対象プラグインが導入され、当該フィードを取得・処理することにあり、対象版や取得タイミングな…",
+      "article_path": "articles/f8e6f33f41ab07e0.html",
+      "original_url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html"
+    },
+    {
+      "entry_id": "3147786b49417df6",
+      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-09T07:04:21+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要WindowsのIISが受け付けるHTTP通信を処理するHTTP.sysの欠陥について、研究者がネットワーク経由でサーバーメモリを読み出し、ASP.NETの暗号鍵を得てコマンド実行へつなげる手順を実験環境で示した。記事タイトルに記されたCVSS 7.5は元の欠陥の評価であり、単独で常に認証不要の遠隔コード実行が成立するとの意味ではない。攻撃成立には対象…",
+      "article_path": "articles/3147786b49417df6.html",
+      "original_url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
+    },
+    {
+      "entry_id": "c02e2a3cfcdf4aef",
+      "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-09T06:42:54+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要Microsoftは、.NET Framework上で動作する従来版ASP.NETの重大な脆弱性を月例更新で修正したと報じられている。影響対象は、ASP.NETを有効にした未修正のIISサーバーであり、すべてのIISやASP.NET Coreが影響を受けるとは確認できない。攻撃者は認証なしでHTTPリクエストを1回送るだけで、サーバー上のコード実行に至…",
+      "article_path": "articles/c02e2a3cfcdf4aef.html",
+      "original_url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
+    },
+    {
+      "entry_id": "c11c019751d06835",
+      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-09T06:22:36+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要記事によると、Microsoftは2026年の更新で、製品群に存在する1,329件のセキュリティ上の欠陥を修正した。内訳としてWindowsが811件、Officeが220件、SQL Serverが104件、開発ツールが78件、SharePoint Serverが43件とされる。記事タイトルは2件が攻撃者に悪用されていると伝える一方、提示された要約で確…",
+      "article_path": "articles/c11c019751d06835.html",
+      "original_url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
+    },
+    {
+      "entry_id": "ca232dd4bc023dac",
+      "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-09T06:22:09+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要Ivanti、SAP、WatchGuardは、企業向けソフトウェアやファイアウォールに見つかった重大な脆弱性を修正する更新を公開したと報じられている。記事によれば、三件はCVSS 10.0で、攻撃にログインを必要としない。Ivanti IT Service Management（ITSM）の問題では遠隔からコードを実行されるおそれがあり、SAP Com…",
+      "article_path": "articles/ca232dd4bc023dac.html",
+      "original_url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html"
+    },
+    {
+      "entry_id": "af3012f1bfb73552",
+      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-09T04:52:38+00:00",
+      "impact_level": "Info",
+      "threat_type": "Advisory",
+      "summary_preview": "概要AnthropicはClaudeの利用ポリシーを更新し、広く使われる暗号を破る新規・改良手法の開発や、暗号の安全性を支える数学問題の解法探索にClaudeを使うことを禁じる方針と、新たな保護策を公表した。狙いは、生成AIが研究や探索を補助し、暗号解析の知識や試行を加速させる用途への転用を抑える点にあるが、これは利用上の制限であり、暗号方式自体に欠陥が見…",
+      "article_path": "articles/af3012f1bfb73552.html",
+      "original_url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html"
+    },
+    {
+      "entry_id": "a3a82f48e23261f6",
+      "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-09T18:20:17+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要SANS ISCは、Microsoft IISを狙う「NemesIIS」について、完全なリモートコード実行（RCE）攻撃コードが公開されたとして、サーバーの即時修正を促し、注意レベルを黄色へ引き上げた。公開コードが実際に利用できるなら、攻撃者は脆弱なIIS上で任意コードを実行し、Webコンテンツの改ざん、認証情報や設定情報の窃取、追加マルウェアの設置な…",
+      "article_path": "articles/a3a82f48e23261f6.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33592"
+    },
+    {
+      "entry_id": "05954d77bbb907f7",
+      "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-09T18:12:08+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要記事は、CloudflareのWAFを導入した環境で、NemesIISのような攻撃を受けている兆候をどう探すかを、GraphQL Analytics APIによる分析の観点から扱う内容と読み取れる。これは製品の脆弱性報告や侵害公表ではなく、WAFを経由した要求の可視化を使う脅威ハンティングの手法紹介に当たる。APIで時間帯、対象ホストやパス、WAFの判…",
+      "article_path": "articles/05954d77bbb907f7.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33594"
+    },
+    {
+      "entry_id": "4832a21ce0b3e8a9",
+      "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-09T02:00:02+00:00",
+      "impact_level": "Info",
+      "threat_type": "Unknown",
+      "summary_preview": "概要SANS ISCのStormcastについて、2026年12月9日付の配信を示す項目が入力されているが、記事本文、音声の書き起こし、説明文、参照先は付いておらず、確認できる事実は番組名と配信日、配信ページへの参照に限られる。したがって、脆弱性や攻撃キャンペーンを扱った回か、特定の製品・組織・地域に関係する注意喚起かは判断できず、攻撃成立に必要な構成や権…",
+      "article_path": "articles/4832a21ce0b3e8a9.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33590"
+    },
+    {
+      "entry_id": "dfcf9edb95aba67b",
+      "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-08T22:19:54+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要2026年12月8日の月例更新として、Microsoftは1,329件の脆弱性に対する修正を公開したとSANS ISCが伝えている。内訳として107件が深刻度「Critical」に分類され、2件はすでに悪用、別の2件は情報公開済みとされるが、情報公開と実悪用の確認は同じ意味ではなく、件数だけで自組織の危険度は決まらない。実悪用が報告された2件は、未修正…",
+      "article_path": "articles/dfcf9edb95aba67b.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33588"
+    },
+    {
+      "entry_id": "da85b5ec7d3a4529",
+      "title": "Secure Connectivity: Cisco Secure Access and Amazon VPC SSE connect",
+      "source_name": "Cisco Security Blog",
+      "category": "reporting",
+      "published_at": "2026-12-09T17:00:06+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要Ciscoは、Cisco Secure AccessとAmazon VPC SSE connectを組み合わせ、AWSのグローバル接続性とCiscoのセキュリティ機能を、分散した利用者、拠点、アプリケーション、クラウド間で提供する連携を紹介した。これは侵害や脆弱性の報告ではなく、接続基盤とセキュリティサービスの統合に関する製品情報であり、導入企業では拠…",
+      "article_path": "articles/da85b5ec7d3a4529.html",
+      "original_url": "https://blogs.cisco.com/security/cisco-secure-access-and-amazon-vpc-sse-connect/"
+    },
+    {
+      "entry_id": "5730b828b77e1bc9",
+      "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
+      "source_name": "Unit 42",
+      "category": "reporting",
+      "published_at": "2026-12-09T17:40:58+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Advisory",
+      "summary_preview": "概要Unit 42は、医療分野を狙う攻撃者がエージェント型AIを使い、攻撃活動を機械速度で進める脅威像を示し、臨床向けAIと患者データの防御を促している。エージェント型AIは、単発の文章生成にとどまらず、目標に沿って複数の作業を連結・実行する仕組みを指すが、提示された概要からは偵察、認証情報の窃取、侵入後の横展開のどの段階で利用されたかを確認できない。攻撃…",
+      "article_path": "articles/5730b828b77e1bc9.html",
+      "original_url": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/"
+    },
+    {
+      "entry_id": "bcdfdc34ab0cfcb6",
+      "title": "注意喚起: Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起  (公開)",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-09T03:11:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JPCERT/CCは2026年12月9日、Adobe AcrobatおよびReaderの脆弱性に関する注意喚起を公開し、Adobeの情報識別子としてAPSB26-204を示している。今回渡された情報は題名とURLに限られ、対象となる製品版、脆弱性の内容、攻撃成立条件、修正版、悪用の有無、CVE番号やCVSSは確認できないため、特定の版や機能に影響すると…",
+      "article_path": "articles/bcdfdc34ab0cfcb6.html",
+      "original_url": "https://www.jpcert.or.jp/at/2026/at260038.html"
+    },
+    {
+      "entry_id": "59cdb5a68b980d48",
+      "title": "注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-09T03:11:00+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Advisory",
+      "summary_preview": "概要JPCERT/CCは、2026年12月のMicrosoftセキュリティ更新プログラムに関する注意喚起を公開した。入力情報には本文の要約や対象製品、脆弱性識別子、修正内容が含まれず、今回の更新で何が修正されたか、悪用が確認されたか、回避策があるかは確認できない。更新対象の脆弱性が未修正の製品で悪用可能な場合、攻撃者は公開サービスや利用者の操作を起点に侵入…",
+      "article_path": "articles/59cdb5a68b980d48.html",
+      "original_url": "https://www.jpcert.or.jp/at/2026/at260037.html"
+    },
+    {
+      "entry_id": "3159706db5681b8e",
+      "title": "Weekly Report: JetBrains TeamCity（オンプレミス版）に認証回避の脆弱性",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-09T00:30:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JPCERT/CCの週報は、JetBrains TeamCityのオンプレミス版に認証回避の脆弱性があると取り上げている。認証を迂回して管理画面やAPIへ到達できる種類なら、外部公開されたサーバーだけでなく、侵害済み端末から社内で到達できる構成も攻撃対象になり得る。TeamCityはソース管理やビルド処理をつなぐCI/CD基盤のため、到達範囲と権限次第…",
+      "article_path": "articles/3159706db5681b8e.html",
+      "original_url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#1"
+    },
+    {
+      "entry_id": "859a1ff4ff85d4fa",
+      "title": "Weekly Report: Microsoft Edgeに複数の脆弱性",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-09T00:30:00+00:00",
+      "impact_level": "Low",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JPCERT/CCの週刊レポートに、Microsoft Edgeの複数の脆弱性が取り上げられているが、今回与えられた情報は題名と参照先だけで、個々の脆弱性や修正状況は特定できない。脆弱性の種類によっては、利用者に細工したウェブページを開かせるなどして悪用され、ブラウザー内でのコード実行や情報取得につながる可能性があるものの、この記事の対象がその条件に当…",
+      "article_path": "articles/859a1ff4ff85d4fa.html",
+      "original_url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#2"
+    },
+    {
+      "entry_id": "e62b62ad0310a0dd",
+      "title": "Weekly Report: Acronis Backup plugin for cPanel & WHMおよびAcronis Backup extension for Pleskに不適切な認可の脆弱性",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-09T00:30:00+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JPCERT/CCの週次報告は、Acronis Backup plugin for cPanel &amp; WHMとAcronis Backup extension for Pleskに、不適切な認可の脆弱性があると伝えている。認可の検証に不備がある場合、攻撃者が本来許されないバックアップ情報の参照や操作を行える可能性があるが、具体的な操作内容は入力…",
+      "article_path": "articles/e62b62ad0310a0dd.html",
+      "original_url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#3"
+    },
+    {
+      "entry_id": "0cd05a6e5274be65",
+      "title": "Weekly Report: SHIRASAGIにサーバーサイドリクエストフォージェリの脆弱性",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-09T00:30:00+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JPCERT/CCの週間レポートは、SHIRASAGIにサーバーサイドリクエストフォージェリ（SSRF）の脆弱性があると取り上げている。SSRFでは、アプリケーションにリクエスト先を処理させ、外部から直接到達しにくい内部サービスやクラウドのメタデータ宛てに通信させる可能性があるため、攻撃成立には対象機能への入力到達性やサーバー側の通信許可範囲が関係する…",
+      "article_path": "articles/0cd05a6e5274be65.html",
+      "original_url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#4"
+    },
+    {
+      "entry_id": "23a9dd86f07022ad",
+      "title": "Weekly Report: OpenSSLに複数の脆弱性",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-09T00:30:00+00:00",
+      "impact_level": "Low",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JPCERT/CCの週次報告は、OpenSSLに複数の脆弱性があることを取り上げているが、提供された情報は見出し相当で、個別のCVE、影響版、修正版、欠陥の種類は確認できない。OpenSSLはTLS通信や証明書処理などを担い、OSパッケージだけでなく、アプリケーション、仮想環境、コンテナイメージ、機器のファームウェアに内包される場合もあるため、ホスト上…",
+      "article_path": "articles/23a9dd86f07022ad.html",
+      "original_url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#5"
+    },
+    {
+      "entry_id": "b70ea0b5a6080223",
+      "title": "Weekly Report: Android 17 QPR2に複数の脆弱性",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-09T00:30:00+00:00",
+      "impact_level": "Low",
+      "threat_type": "Advisory",
+      "summary_preview": "概要JPCERT/CCの週間報告には、Android 17 QPR2に複数の脆弱性があるとの項目が含まれるが、入力情報は題名と短い要約に限られ、個別のCVE、影響する機能、修正状況、悪用実績は確認できない。脆弱性の種類が不明なため、ネットワーク経由で成立するのか、端末上の権限や利用者操作を要するのかも判定できず、攻撃手順や成立条件を推測で補うべきではない。…",
+      "article_path": "articles/b70ea0b5a6080223.html",
+      "original_url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#6"
+    },
+    {
+      "entry_id": "7a17414377ab7a52",
+      "title": "Weekly Report: 複数のHPE製品に脆弱性",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-09T00:30:00+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JPCERT/CCの週次報告に、複数のHPE製品で脆弱性が確認されたとの項目が掲載された。ただし、入力情報には対象製品名、影響バージョン、CVE、脆弱性の種類、攻撃成立条件が含まれておらず、認証前に到達できる問題なのか、管理者権限などを要する問題なのかを区別できない。外部公開された管理画面や運用ネットワーク上の機器が直ちに侵害可能とみなす根拠はない一方…",
+      "article_path": "articles/7a17414377ab7a52.html",
+      "original_url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#7"
+    },
+    {
+      "entry_id": "f24e6f52520ec150",
+      "title": "Weekly Report: Apache Struts 2に複数の脆弱性",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-09T00:30:00+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JPCERT/CCの週刊レポートは、Apache Struts 2に複数の脆弱性があるとして取り上げているが、提供された情報には個別のCVE、影響バージョン、修正版、攻撃条件が含まれていない。脆弱性の種類によって悪用方法は異なり、攻撃者が外部公開されたアプリケーションへ不正な要求を送ることで、情報漏えいや処理の不正実行につながる可能性はあるものの、今回…",
+      "article_path": "articles/f24e6f52520ec150.html",
+      "original_url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#8"
+    },
+    {
+      "entry_id": "83af299fd7e1365f",
+      "title": "Weekly Report: WordPress用プラグインWP Rocketにディレクトリトラバーサルの脆弱性",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-09T00:30:00+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JPCERT/CCの週次報告で、WordPress用プラグインWP Rocketにディレクトリトラバーサルの脆弱性が取り上げられたが、提示情報には対象バージョンや修正版、脆弱性の詳細は含まれていない。ディレクトリトラバーサルは、ファイルパスの扱いを悪用して本来の許可範囲外を参照させる問題であり、実際に読み取り・書き込みのどちらが可能かは、脆弱な処理と実…",
+      "article_path": "articles/83af299fd7e1365f.html",
+      "original_url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#9"
+    },
+    {
+      "entry_id": "7a829ac337f70794",
+      "title": "Weekly Report: cjdnsを悪用したバックドア「CJDoor」",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-09T00:30:00+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Malware",
+      "summary_preview": "概要JPCERT/CCの週刊報告では、cjdnsを悪用するバックドア「CJDoor」が取り上げられている。cjdnsは暗号化された通信でノード間を結ぶメッシュ型ネットワークを構成する技術で、通常の業務利用と不正利用は、通信先だけでは区別しにくい場合がある。見出しが示す範囲では、CJDoorがcjdnsを通信経路または通信の隠蔽に利用する可能性があるものの、…",
+      "article_path": "articles/7a829ac337f70794.html",
+      "original_url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#10"
+    },
+    {
+      "entry_id": "56b5c719000a73b6",
+      "title": "Weekly Report: Movable TypeにOSコマンドインジェクションの脆弱性",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-09T00:30:00+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JPCERT/CCの週刊レポートは、Movable TypeにOSコマンドインジェクションの脆弱性があると取り上げているが、入力情報には対象バージョンや脆弱な機能、修正版の案内が含まれていない。OSコマンドインジェクションは、アプリケーションが外部入力をOSコマンドへ不適切に渡すことで、攻撃者がサーバー上の処理を意図せず実行させる脆弱性であり、悪用には…",
+      "article_path": "articles/56b5c719000a73b6.html",
+      "original_url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#11"
+    },
+    {
+      "entry_id": "a1e4505d14fa89e3",
+      "title": "AI 攻撃基盤が消防・救急システムに不正アクセスし出動情報取得 ほか [Scan PREMIUM Monthly Executive Summary 2026年10月度]",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-08T23:15:02+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要見出しから確認できるのは、AIを利用する攻撃基盤が消防・救急システムへ不正アクセスし、出動情報を取得した事案が、ScanNetSecurityの2026年10月度月次まとめで扱われたという点に限られる。AIが攻撃のどの工程に使われたか、侵入経路、認証の突破方法、取得した情報の項目や量は示されておらず、AIによる自律攻撃や特定の脆弱性悪用と結び付ける根拠…",
+      "article_path": "articles/a1e4505d14fa89e3.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/09/57003.html"
+    },
+    {
+      "entry_id": "043ffb0033db5fa3",
+      "title": "SMS認証の必須化で締め出された利用者を、誰がどう救うのか ─ 同人誌即売会サイトの事例から考える「セキュリティ強化の副作用」 株式会社七夕研究所 代表取締役 北島哲郎",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-08T23:10:03+00:00",
+      "impact_level": "Low",
+      "threat_type": "Other",
+      "summary_preview": "概要記事タイトルから確認できるのは、同人誌即売会サイトでSMS認証が必須化され、認証できず利用から締め出された人への救済方法と責任の所在が論点になっている点までとなる。電話番号を使う認証を利用条件にすると、番号を持たない、変更した、SMSを受信できないといった利用者が、本人であってもサービスに入れなくなる可能性がある。ただし、これらは起こり得る要因であり、…",
+      "article_path": "articles/043ffb0033db5fa3.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/09/57002.html"
+    },
+    {
+      "entry_id": "216473761041858e",
+      "title": "チームみらい 中原道智氏報告 ～ 総務省が提供する会計帳簿・収支報告書等作成ソフトに XSS の脆弱性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-08T23:05:15+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability Disclosure",
+      "summary_preview": "概要記事は、チームみらいの中原道智氏が、総務省提供の会計帳簿・収支報告書等作成ソフトにクロスサイトスクリプティング（XSS）の脆弱性を報告したと伝えている。XSSが成立すると、攻撃者が用意した入力やデータをソフトが不適切に表示した際、閲覧者のブラウザー上で同一サイトの権限を使ったスクリプトが実行される可能性があるが、入力情報には保存型・反射型の別や攻撃に必…",
+      "article_path": "articles/216473761041858e.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/09/57001.html"
+    },
+    {
+      "entry_id": "f135b159dc294fd1",
+      "title": "セキュリティ対策強化の一環「さくらのレンタルサーバ」でのコンパイル・ビルド関連コマンド等を停止",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-08T23:05:11+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Advisory",
+      "summary_preview": "概要入力タイトルから確認できるのは、さくらのレンタルサーバでセキュリティ対策強化の一環として、コンパイル・ビルド関連コマンドなどを停止する措置が案内された点までで、具体的な対象コマンド、適用開始時期、対象プラン、例外の有無は確認できない。共有ホスティングでは、ソースコードから実行物を作る機能が正規のアプリ更新に使われる一方、不正プログラムの生成や暗号資産採…",
+      "article_path": "articles/f135b159dc294fd1.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/09/57000.html"
+    },
+    {
+      "entry_id": "b2a022f0de8675d3",
+      "title": "警察庁「法人専用相談・通報窓口サイバー被害110番」を12/1付で開設",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-08T23:05:09+00:00",
+      "impact_level": "Unknown",
+      "threat_type": "Unknown",
+      "summary_preview": "",
+      "article_path": "articles/b2a022f0de8675d3.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/09/56999.html"
+    },
+    {
+      "entry_id": "086cfe512e141f12",
+      "title": "沖縄総合事務局が利用する Microsoft365 に不正アクセス、6万8,091件のメールに含まれていた個人情報が漏えいした可能性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-08T23:05:05+00:00",
+      "impact_level": "High",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要沖縄総合事務局が利用する Microsoft 365 への不正アクセスが報じられ、計6万8,091件のメールに含まれる個人情報が漏えいした可能性が示された。これはメール件数であり、個人情報の件数や対象者数、全メール本文が外部取得されたことを意味しないため、件数だけでは影響規模を確定できない。記事タイトルからは侵入経路、対象アカウント、アクセス可能期間、…",
+      "article_path": "articles/086cfe512e141f12.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/09/56998.html"
+    },
+    {
+      "entry_id": "e2cfdd2aff4b3810",
+      "title": "メディカルノートに不正アクセス、すべてのサービスを一時停止",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-08T23:05:03+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要記事見出しによれば、メディカルノートへの不正アクセスを受け、同社はすべてのサービスを一時停止したと報じられている。入力情報には記事本文が含まれないため、発生時刻、侵入経路、攻撃者の権限、停止対象の具体的な機能や復旧状況は確認できず、見出し以上の事実は確定できない。全サービスの停止は、単一機能の障害にとどまらず利用者側の業務継続にも影響し得る一方、停止措…",
+      "article_path": "articles/e2cfdd2aff4b3810.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/09/56997.html"
+    },
+    {
+      "entry_id": "c2b124b00e5ed14c",
+      "title": "複数のセイコーエプソン製インクジェットプリンタに NULL ポインタ参照の脆弱性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-08T23:00:11+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要ScanNetSecurityは、複数のセイコーエプソン製インクジェットプリンタにNULLポインタ参照の脆弱性があると報じているが、提供情報は記事題名のみで、該当機種、ファームウェア版、脆弱性識別番号、修正状況は確認できない。NULLポインタ参照は、想定外の入力などで処理が異常終了する原因になり得る一方、題名だけから任意コード実行や情報窃取まで可能とは…",
+      "article_path": "articles/c2b124b00e5ed14c.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/09/56996.html"
+    },
+    {
+      "entry_id": "0e03c123efb64778",
+      "title": "TP-Link 製 Deco BE68 に OSコマンドインジェクションの脆弱性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-08T23:00:07+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要記事タイトルから、TP-LinkのメッシュWi-Fi製品「Deco BE68」にOSコマンドインジェクションの脆弱性が報告されたと読み取れるが、本文や参照先が提示されていないため、脆弱性の識別子、対象ファームウェア、修正版の有無は確認できない。この種の欠陥は、入力値がOSコマンドとして解釈される経路があり、攻撃者がその処理へ到達できる場合に、機器上で意…",
+      "article_path": "articles/0e03c123efb64778.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/09/56995.html"
+    },
+    {
+      "entry_id": "fcb84de025ba31e2",
+      "title": "SHIRASAGI にサーバサイドリクエストフォージェリの脆弱性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-08T23:00:03+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要SHIRASAGIにサーバサイドリクエストフォージェリ（SSRF）の脆弱性があるとの記事が公開された。SSRFは、攻撃者がアプリケーションに外部への通信を行わせ、通常は外部から到達できない内部サービスなどへ接続させる攻撃につながるが、今回の脆弱性で使われる入力箇所や成立条件は記事情報から確認できない。影響はSHIRASAGI単体にとどまらず、サーバから…",
+      "article_path": "articles/fcb84de025ba31e2.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/09/56994.html"
+    }
+  ]
+}
