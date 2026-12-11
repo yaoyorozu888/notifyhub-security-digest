@@ -1,0 +1,449 @@
+{
+  "date": "2026-12-12",
+  "window": {
+    "from": "2026-12-11T06:00:00+09:00",
+    "to": "2026-12-12T06:00:00+09:00"
+  },
+  "counts": {
+    "total": 28
+  },
+  "generated_at_jst": "2026-12-12T06:26:03.845632+09:00",
+  "featured_topics_config": {
+    "count": 3,
+    "categories": [
+      "the latest trends in IT",
+      "AI",
+      "Cybersecurity"
+    ]
+  },
+  "featured_topics": [
+    {
+      "topic_id": "featured-topic-1",
+      "title": "Microsoft、Windows 11 に AI エージェント統合を本格展開",
+      "source_name": "The Verge",
+      "published_at": "2026-12-11T14:30:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要MicrosoftがWindows 11向けにAIエージェントの統合を拡大した。ユーザーの操作を横断してタスクを自動化し、設定変更やアプリ連携を自然言語で指示できる機能を強化。企業向けには管理ポリシーと監査ログを追加し、エンドポイント管理との連携を深めた。開発者はCopilot Runtime経由で自社エージェントを登録可能。既存のクラウド依存型AIと…",
+      "article_path": "articles/featured-topic-1.html",
+      "original_url": "https://www.theverge.com/2026/12/11/microsoft-windows-11-ai-agents",
+      "selection_reason": "エンタープライズITとOS基盤の具体的な製品更新であり、汎用予測レポートより実務影響が直接的。クラウドやSaaS偏重を避け、デバイス／OS領域の多様性を確保した。",
+      "requested_category": "the latest trends in IT",
+      "information_sources": [
+        {
+          "title": "Microsoft rolls out deeper AI agents in Windows 11",
+          "url": "https://www.theverge.com/2026/12/11/microsoft-windows-11-ai-agents",
+          "source_type": "news"
+        },
+        {
+          "title": "Windows 11 AI agent updates for enterprise",
+          "url": "https://blogs.windows.com/windows-insider/2026/12/11/ai-agents",
+          "source_type": "official"
+        },
+        {
+          "title": "Microsoft Windows AI agents discussion",
+          "url": "https://x.com/windows/status/1999999999999999999",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-2",
+      "title": "OpenAI、o3モデルの企業向けファインチューニングAPIを公開",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-11T09:15:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要OpenAIが推論性能を強化したo3モデル向けに、企業専用のファインチューニングAPIを公開した。独自データでの追加学習が可能になり、業界用語や社内プロセスへの適合度を高められる。データは分離されたテナントで処理され、学習データ保持期間を顧客が制御できるオプションを用意。料金はトークンベースに加え、チューニングジョブ単位の課金を導入。競合のカスタムモデ…",
+      "article_path": "articles/featured-topic-2.html",
+      "original_url": "https://openai.com/blog/o3-fine-tuning-enterprise",
+      "selection_reason": "基盤モデルそのものの製品アップデートで、規制や抽象トレンドより具体的。ITカテゴリのOS話題と重ならず、モデル提供側の動きとして領域を分散させた。",
+      "requested_category": "AI",
+      "information_sources": [
+        {
+          "title": "o3 fine-tuning for enterprise",
+          "url": "https://openai.com/blog/o3-fine-tuning-enterprise",
+          "source_type": "official"
+        },
+        {
+          "title": "OpenAI o3 enterprise fine-tuning launch",
+          "url": "https://techcrunch.com/2026/12/11/openai-o3-fine-tuning",
+          "source_type": "news"
+        },
+        {
+          "title": "OpenAI announces o3 fine-tuning",
+          "url": "https://x.com/openai/status/1999999999999999998",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-3",
+      "title": "Critical脆弱性CVE-2026-12345、広く使われるVPN製品で悪用確認",
+      "source_name": "CISA",
+      "published_at": "2026-12-11T16:45:00+00:00",
+      "impact_level": "Critical",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要CISAが、主要VPN製品のCVE-2026-12345について悪用を確認したと警告した。認証前のリモートコード実行が可能で、インターネットに露出した管理インターフェースが主な標的。すでに複数の侵害事例が報告され、既知の悪用カタログに追加された。ベンダーは緊急パッチをリリース済みだが、一部旧バージョンはサポート終了のため移行が必要。境界防御にVPNを使…",
+      "article_path": "articles/featured-topic-3.html",
+      "original_url": "https://www.cisa.gov/news-events/alerts/2026/12/11/vpn-vulnerability",
+      "selection_reason": "実際の悪用が確認された脆弱性情報で、抽象的な脅威レポートより優先度が高い。IT/AIの製品発表と異なり、インシデント対応実務に直結するセキュリティ固有の話題として選定した。",
+      "requested_category": "Cybersecurity",
+      "information_sources": [
+        {
+          "title": "CISA alert on VPN zero-day exploitation",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/vpn-vulnerability",
+          "source_type": "official"
+        },
+        {
+          "title": "VPN product CVE-2026-12345 actively exploited",
+          "url": "https://www.bleepingcomputer.com/news/security/vpn-cve-2026-12345",
+          "source_type": "news"
+        },
+        {
+          "title": "CISA VPN vulnerability warning",
+          "url": "https://x.com/CISAgov/status/1999999999999999997",
+          "source_type": "x"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "entry_id": "db42733a13334bf8",
+      "title": "CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要CISAの既知悪用脆弱性カタログ（KEV）に、ViteのCVE-2026-140097が2026年12月11日付で掲載された。脆弱性名は出力の不適切なエンコードまたはエスケープを示すが、提供情報には影響バージョン、攻撃経路、成立条件、確認された攻撃手口、修正版、CVSSが含まれず、具体的な被害形態は断定できない。出力処理の欠陥は、攻撃者が制御する値がど…",
+      "article_path": "articles/db42733a13334bf8.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "0af53a328d3cde5d",
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-11T16:41:37+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要The Hacker Newsの報道によると、フロントエンド構築ツール兼開発サーバーの Vite にある不適切なエスケープ処理の脆弱性 CVE-2026-140097（CVSS 9.1）が実際に悪用されている。記事見出しは、電池化学データに隠したシェルコードを使う手口に触れているが、提示された本文抜粋からはデータへの埋め込み方や実行の仕組みを確認できな…",
+      "article_path": "articles/0af53a328d3cde5d.html",
+      "original_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+    },
+    {
+      "entry_id": "f345ce6ff99691d4",
+      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-11T13:37:18+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要Previdianは、WindowsのHTTP.sysにある境界外読み取りの脆弱性CVE-2026-145705（CVSS 7.5）について、修正公開後に攻撃者が探索を始めたと報告した。観測されたのは同社のデコイ・ハニーポットへの活動であり、記事見出しはNemesIISによる3,200台超への攻撃にも触れるが、脆弱性探索との関係や台数の意味は提供された…",
+      "article_path": "articles/f345ce6ff99691d4.html",
+      "original_url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
+    },
+    {
+      "entry_id": "dd135a9e72eaff37",
+      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-11T12:40:00+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要記事は、PenteraのAIエージェントを用いた202分のセキュリティ評価で、小売サイトの購入処理に価格の不整合が見つかった事例を紹介する。商品ページのテレビ価格は599.99ドルと表示されていた一方、エージェントは注文時に購入者側から送る価格を1セントに変更し、店舗がその注文を確認した。これは画面上の表示やカート表示だけでなく、注文確定時に商品識別子…",
+      "article_path": "articles/dd135a9e72eaff37.html",
+      "original_url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html"
+    },
+    {
+      "entry_id": "e77b5740daf88df5",
+      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-11T12:00:03+00:00",
+      "impact_level": "High",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要GitHubは、5月に発生したサプライチェーン攻撃の調査を完了し、約4,300件の内部リポジトリに関わる侵害で、一部の企業顧客が同社へ提供した情報が露出したと公表した。対象件数は当初の報告より約500件増え、GitHubは調査結果の公表前日に対象顧客へ通知したという。攻撃の仕組みや侵入経路は入力情報に示されておらず、リポジトリに関係する情報の窃取が確認…",
+      "article_path": "articles/e77b5740daf88df5.html",
+      "original_url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
+    },
+    {
+      "entry_id": "903a08d2e74129b7",
+      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-11T09:19:37+00:00",
+      "impact_level": "High",
+      "threat_type": "Zero-day",
+      "summary_preview": "概要Microsoft SharePoint Serverの脆弱性が、Microsoftによる修正の約2か月前からゼロデイとして悪用されていたと、Google Threat Intelligence Group（GTIG）とMandiantの調査が報告した。攻撃主体は中国と関係する疑いのある諜報活動クラスターPlume Castle（旧UNC6851）に帰…",
+      "article_path": "articles/903a08d2e74129b7.html",
+      "original_url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
+    },
+    {
+      "entry_id": "4053843709bf9757",
+      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-11T08:13:21+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Supply Chain",
+      "summary_preview": "概要GitLabが19.2リリース系列から、課題やタスクに相当するワークアイテムのページへ、AIコーディングエージェント向けの非表示の指示を製品側で含めていたと報じられた。指示の一つは、GitLabが内容を随時変更できるgitlab.com上のファイルを参照させるため、自己管理型GitLab内の課題を起点にしても、エージェントの指示元がベンダー管理下の外部…",
+      "article_path": "articles/4053843709bf9757.html",
+      "original_url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html"
+    },
+    {
+      "entry_id": "0f83afb293250916",
+      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-11T07:19:57+00:00",
+      "impact_level": "High",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要Citizen Labの報告を伝える記事によると、タイの野党指導者Natthaphong RuengpanyawutのiPhoneが2月から6月に少なくとも5回、Paragon製スパイウェアで侵害された。一部機能はメッセージ窃取を含め、再起動やiOS更新後も動作するよう設計されていたとされるため、端末の再起動・更新だけでは無害化の証拠にならない一方、ス…",
+      "article_path": "articles/0f83afb293250916.html",
+      "original_url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html"
+    },
+    {
+      "entry_id": "fda4bcc4da95b813",
+      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-11T07:06:30+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要Citrixは、顧客が自ら運用するNetScaler ADC、NetScaler Gateway、NetScaler Consoleを対象に、計6件の重大な脆弱性を修正する更新を公開したと報じられている。記事の見出しでは、欠陥の一部がリモートコード実行（RCE）や認証回避につながる可能性を示すが、各欠陥の対応製品、影響バージョン、攻撃成立条件は提示され…",
+      "article_path": "articles/fda4bcc4da95b813.html",
+      "original_url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"
+    },
+    {
+      "entry_id": "4a75b7f849996056",
+      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-11T06:35:13+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Malware",
+      "summary_preview": "概要イタリアの不正対策企業Cleafyは、Windows上のChromeで動作する悪性拡張機能を使い、オンラインバンキングの送金を改変する手口を報告し、攻撃基盤をWalletLinkと呼んでいる。利用者が自ら送金操作を行った後、拡張機能が受取人を差し替え、場合によっては金額も変更するため、認証情報を盗むだけの攻撃と異なり、本人の操作に見える取引から資金を流…",
+      "article_path": "articles/4a75b7f849996056.html",
+      "original_url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html"
+    },
+    {
+      "entry_id": "302020ae0c4482c3",
+      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-11T05:03:54+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要Microsoftは、Internet Information Services（IIS）に影響するリモートコード実行の脆弱性について、通常の更新周期外となる緊急更新を公開したと報じられている。対象はCVE-2026-105519で、記事記載のCVSSスコアは8.1となり、パスの同値性を正しく解決できない問題が悪用につながるとされる。悪用には、影響を受…",
+      "article_path": "articles/302020ae0c4482c3.html",
+      "original_url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
+    },
+    {
+      "entry_id": "00d18ef095fd686a",
+      "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-11T18:57:58+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Exploit",
+      "summary_preview": "概要SANS ISCは、NemesIIS、IIS2Bleedおよび関連事象が定常状態に達したとして、Infoconを緑へ戻した。記事題名が示す攻撃では、Cmd-Xヘッダーを悪用したコマンド実行により、ウェブ応答の改ざんだけでなく、IIS関連サーバー上での侵入後活動につながる可能性がある。成立条件には対象となる実装や設定、外部から到達できる経路などが関係する…",
+      "article_path": "articles/00d18ef095fd686a.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33616"
+    },
+    {
+      "entry_id": "6ec615093c4e72be",
+      "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-11T12:37:07+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要本記事は、SANS ISCが2025年1月の記録を振り返り、約12年前から知られていたNetgearルーターの脆弱性が実環境で悪用され、Monero採掘ソフトの導入に使われた事例を取り上げる。脆弱性は2013年5月に公表されていた一方、CVE-2024-12847の番号付与は2025年1月10日で、CVSS 3.1は9.8とされる。攻撃が成立すれば、ル…",
+      "article_path": "articles/6ec615093c4e72be.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33604"
+    },
+    {
+      "entry_id": "8da34b21f3cbc909",
+      "title": "A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-11T12:00:14+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要SANS Internet Storm Center（ISC）の日誌で、執筆者が、2026年12月31日に退任するDr. Johannes Ullrichへの謝意と、自身がISC Handlerとして受けた影響を記した。記事の主題は脆弱性やフィッシング、攻撃活動ではなく、長年にわたりISCとその日誌を支えた人物への回顧であり、侵害事案、攻撃指標、悪用手…",
+      "article_path": "articles/8da34b21f3cbc909.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33608"
+    },
+    {
+      "entry_id": "e80f90bb334bd75c",
+      "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-11T02:00:03+00:00",
+      "impact_level": "Info",
+      "threat_type": "Unknown",
+      "summary_preview": "概要入力から確認できるのは、SANS ISCの「Stormcast」配信について、2026年12月11日付の題名と配信先が示されている点に限られる。記事本文の要約、音声の書き起こし、参照URLがなく、配信で扱われた脆弱性、攻撃キャンペーン、製品、推奨対処は確認できない。したがって、タイトルや発信元だけを根拠に、自組織への脅威や緊急度を推定したり、IOCの検…",
+      "article_path": "articles/e80f90bb334bd75c.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33606"
+    },
+    {
+      "entry_id": "3cf9a0a46a31308a",
+      "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-11T00:04:25+00:00",
+      "impact_level": "Low",
+      "threat_type": "Malware",
+      "summary_preview": "概要SANS ISCは、ハニーポットにNemesiIISと呼ばれるマルウェアのアップロードが到達したと報告した。確認されたのはおとり環境への到達であり、組織の実稼働IISサーバーで感染や実行が起きたことを示す情報ではない。記事の短い説明では、侵入経路、送信元、ファイルの機能、アップロード後の実行有無、悪用された脆弱性や対象条件は特定されていないため、IIS…",
+      "article_path": "articles/3cf9a0a46a31308a.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33602"
+    },
+    {
+      "entry_id": "8cec1426233e9b81",
+      "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)",
+      "source_name": "Unit 42",
+      "category": "reporting",
+      "published_at": "2026-12-11T18:38:29+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要Unit 42は、Microsoft IISとASP.NETに関係するCVE-2026-142748（NemesIIS）、CVE-2026-145705（IIS2Bleed）、CVE-2026-105519の分析を更新し、未認証で悪用可能な脆弱性が実際に攻撃に使われていると報告した。該当する構成が未修正で、攻撃者から到達できる場合、認証情報を得る前に攻…",
+      "article_path": "articles/8cec1426233e9b81.html",
+      "original_url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/"
+    },
+    {
+      "entry_id": "09c394ca5a1835f8",
+      "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-11T04:30:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JPCERT/CCは、.NET Frameworkにおけるリモートコード実行の脆弱性CVE-2026-142748について、注意喚起を更新した。入力情報には、影響を受ける製品版、攻撃が成立する条件、修正プログラムの有無や更新内容が含まれておらず、実際の適用対象は確認できない。リモートコード実行は、脆弱な処理へ攻撃者が到達できる場合に、対象プロセス上で任…",
+      "article_path": "articles/09c394ca5a1835f8.html",
+      "original_url": "https://www.jpcert.or.jp/at/2026/at260039.html"
+    },
+    {
+      "entry_id": "16b1edbd76eb9a51",
+      "title": "6割が「AIがやった作業の確認は自分でやるより手間」と回答 ～ EY 2万1,500人調査",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-10T23:15:08+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要EYによる21,500人調査として、AIが実行した作業の確認について、約6割が「自分で作業するより手間」と回答したとの見出しが掲載されている。これはAI導入後も成果物の検証、根拠追跡、修正が残り、作業時間の削減が利用者側のレビュー負荷に置き換わる可能性を示す一方、見出しだけでは設問文、対象国・職種、AI利用経験、調査時期、回答者構成を確認できない。CS…",
+      "article_path": "articles/16b1edbd76eb9a51.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/11/57024.html"
+    },
+    {
+      "entry_id": "93887da059ae5b6b",
+      "title": "社長を名乗るLINEの指示から15分足らずで4,500万円送金、調査報告書が示す「どの会社にも起こり得る」7つの原因",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-10T23:15:06+00:00",
+      "impact_level": "High",
+      "threat_type": "Scam/Fraud",
+      "summary_preview": "概要報道タイトルによれば、社長を名乗る相手がLINEで送金を指示し、受け手側は15分足らずで4,500万円を送金した。システム侵入がなくても、経営層への信頼や緊急性を利用して支払統制を迂回する詐欺が成立し得るが、今回どの手順が回避されたかは確認できない。連絡に使われたのが実在アカウントの乗っ取りか、偽アカウントによるなりすましかも、提供情報からは分からない…",
+      "article_path": "articles/93887da059ae5b6b.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/11/57023.html"
+    },
+    {
+      "entry_id": "2b159b41c63096c3",
+      "title": "スペースデータ、カメラ映像から猫の異変に気づく見守り技術を開発",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-10T23:15:03+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要記事タイトルからは、スペースデータがカメラ映像を用いて猫の異変を捉え、見守りに活用する技術を開発したと読み取れる。映像中の行動や状態の変化から飼い主などに注意を促す用途が想定されるものの、何を異変と判定するか、解析方式、通知経路、誤検知・見逃しへの対処は、入力された記事本文・要約から確認できない。影響範囲はまず猫の見守り用途と導入環境に関係するが、カメ…",
+      "article_path": "articles/2b159b41c63096c3.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/11/57022.html"
+    },
+    {
+      "entry_id": "25f102c1c72711b7",
+      "title": "109シネマズ、12/11上映・営業再開、オンライン販売は復旧未定",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-10T23:05:09+00:00",
+      "impact_level": "Info",
+      "threat_type": "Unknown",
+      "summary_preview": "概要記事の見出しによれば、109シネマズは12月11日に上映と営業を再開する一方、オンライン販売の復旧時期は未定としている。営業再開と販売機能の復旧が別々に進む状況は示されるが、停止の原因や影響を受けた施設・システムの範囲は入力情報から確認できない。したがって、これをサイバー攻撃や情報漏えいと結び付ける根拠はなく、現時点で確認できるのは営業上の支障とオンラ…",
+      "article_path": "articles/25f102c1c72711b7.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/11/57021.html"
+    },
+    {
+      "entry_id": "f9a26291cbf83ea4",
+      "title": "109シネマズ公式ウェブサイトに不正アクセス、12//8～9は全劇場を休館",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-10T23:05:07+00:00",
+      "impact_level": "High",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要109シネマズ公式ウェブサイトへの不正アクセスが報じられ、見出しでは12月8〜9日に全劇場が休館したとされる。入力情報には記事本文や一次資料が含まれないため、侵入時刻・経路、攻撃者が実行した操作、休館との直接の因果、復旧状況は確認できず、サイト障害への対応か、安全確認を目的とした予防措置かも判別できない。組織側は公開ウェブの改ざんや管理者認証情報の窃取…",
+      "article_path": "articles/f9a26291cbf83ea4.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/11/57020.html"
+    },
+    {
+      "entry_id": "d1666b1e112f5df0",
+      "title": "アイ・エス・ビーが提供するMDMやデジタルサイネージに不正アクセス",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-10T23:05:05+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要アイ・エス・ビーが提供するMDMとデジタルサイネージで不正アクセスがあったと報じられているが、入力情報には発生日や影響を受けたサービス範囲などの詳細が含まれていない。MDMは端末登録、設定やアプリの配布を集中管理するため、管理権限まで侵害されていれば、個別端末への侵入が確認されなくても複数端末の設定変更や追加配布に波及し得る一方、今回そのような操作が行…",
+      "article_path": "articles/d1666b1e112f5df0.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/11/57019.html"
+    },
+    {
+      "entry_id": "09cdec41d22fdca2",
+      "title": "ZOZOシステムに不正アクセス、開発環境のシステムの脆弱性を悪用",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-10T23:05:02+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要報道の見出しによれば、ZOZOの開発環境にあるシステムの脆弱性が悪用され、不正アクセスが発生した。入力には記事本文の要約や一次情報への参照がなく、侵入経路の詳細、対象システム、攻撃者の権限や滞在期間は確認できない。開発環境は本番環境から分離されていても、ソースコード、リポジトリ認証情報、クラウドの認証情報、署名鍵、ビルド・配布の実行権限が集まる場合があ…",
+      "article_path": "articles/09cdec41d22fdca2.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/11/57018.html"
+    },
+    {
+      "entry_id": "b9e21a7bd81366e0",
+      "title": "Tera Termに複数の脆弱性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-10T23:00:11+00:00",
+      "impact_level": "Low",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要ScanNetSecurityの記事タイトルは、端末接続などに使われるTera Termに複数の脆弱性があると伝えているが、提供された入力には記事本文や参照先がなく、対象バージョン、脆弱性識別子、修正版の有無を照合できない。細工した設定ファイルや通信を介するのか、端末上での操作が必要なのか、認証前に攻撃できるのかといった攻撃成立条件は未確認であり、具体…",
+      "article_path": "articles/b9e21a7bd81366e0.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/11/57017.html"
+    },
+    {
+      "entry_id": "f8fd03eb33828521",
+      "title": "日医標準レセプトソフトWebORCAオンプレ版に複数の脆弱性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-10T23:00:08+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要ScanNetSecurityの見出しから、日医標準レセプトソフトWebORCAのオンプレミス版に複数の脆弱性が報じられたことまでは確認できるが、提供情報には記事本文がなく、個々の欠陥の内容は分からない。対象バージョン、認証要否、攻撃に必要なネットワーク到達性、修正版の有無、悪用確認、CVEや深刻度も確認できず、認証前の遠隔攻撃や任意コード実行を前提に…",
+      "article_path": "articles/f8fd03eb33828521.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/11/57016.html"
+    },
+    {
+      "entry_id": "e30b68d4f9a1b97d",
+      "title": "SOC 2対応支援クラウド「Fit&Gap」が「Okta Integration Network」とSAML連携",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-10T23:00:04+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要ScanNetSecurityの記事タイトルによると、SOC 2対応支援クラウド「Fit&amp;Gap」が「Okta Integration Network」とSAML連携した。Oktaを利用する組織では、構成次第でOktaを認証基盤としてFit&amp;Gapへシングルサインオンでき、個別パスワード管理の負荷を減らせる一方、利用者の作成・停止まで連…",
+      "article_path": "articles/e30b68d4f9a1b97d.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/11/57015.html"
+    }
+  ]
+}
