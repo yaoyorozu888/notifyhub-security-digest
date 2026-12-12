@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-13",
+  "window": {
+    "from": "2026-12-12T06:00:00+09:00",
+    "to": "2026-12-13T06:00:00+09:00"
+  },
+  "counts": {
+    "total": 4
+  },
+  "generated_at_jst": "2026-12-13T06:15:40.329199+09:00",
+  "featured_topics_config": {
+    "count": 3,
+    "categories": [
+      "the latest trends in IT",
+      "AI",
+      "Cybersecurity"
+    ]
+  },
+  "featured_topics": [
+    {
+      "topic_id": "featured-topic-1",
+      "title": "CadenceがChipStack AI Super Agentを投入、半導体設計のエージェント化が進む",
+      "source_name": "EMSNow / Cadence",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要Cadenceは半導体フロントエンド設計・検証向けのエージェント型AI「ChipStack AI Super Agent」を発表し、早期アクセス提供を開始した。仕様から設計・検証計画・回帰・デバッグまでを複数の仮想エンジニアが連携して進め、最大10倍程度の生産性向上をうたう。NVIDIA、Qualcomm、Altera、Tenstorrentなどが評価…",
+      "article_path": "articles/featured-topic-1.html",
+      "original_url": "https://www.emsnow.com/cadence-releases-chipstack-ai-super-agent/",
+      "selection_reason": "半導体EDA領域の具体的な製品投入で、汎用トレンド予測ではなく設計生産性の実務変化を示す。AIカテゴリのモデル発表やサイバー脆弱性とは発信元・技術領域が異なり、日次の多様性を確保できる。",
+      "requested_category": "the latest trends in IT",
+      "information_sources": [
+        {
+          "title": "Cadence Releases ChipStack AI Super Agent",
+          "url": "https://www.emsnow.com/cadence-releases-chipstack-ai-super-agent/",
+          "source_type": "news"
+        },
+        {
+          "title": "Meet Cadence’s ChipStack AI Super Agent",
+          "url": "https://community.cadence.com/cadence_blogs_8/b/artificial-intelligence/posts/meet-cadence-s-chipstack-ai-super-agent",
+          "source_type": "official"
+        },
+        {
+          "title": "Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design Demand",
+          "url": "https://www.tickerreport.com/banking-finance/13692928/cadence-design-systems-enters-2027-with-record-backlog-as-ai-fuels-chip-design-demand.html",
+          "source_type": "news"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-2",
+      "title": "OpenAIがGPT-6.3 Astraを公開、持続モードとネイティブ音声・動画理解を追加",
+      "source_name": "OpenAI / Reuters",
+      "published_at": "2026-12-11T19:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要OpenAIは2026年12月11日、フラッグシップモデルGPT-6.3 AstraをChatGPT・Codex・API向けに公開した。コーディングや専門業務で先行モデルを上回るスコアを示しつつ、API価格は入力100万トークン8ドル・出力40ドル据え置き、Plus/Pro/Businessの利用枠は3倍に拡大した。新たに1日超の持続モードと、文字起こ…",
+      "article_path": "articles/featured-topic-2.html",
+      "original_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "selection_reason": "対象期間内の公式フラッグシップモデル発表で、ベンチマーク・価格据え置き・利用枠拡大という意思決定材料が明確。抽象的なAI予測ではなく製品・実務影響が具体的で、IT半導体や脆弱性トピックと領域が分かれる。",
+      "requested_category": "AI",
+      "information_sources": [
+        {
+          "title": "Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "source_type": "official"
+        },
+        {
+          "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+          "url": "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/",
+          "source_type": "news"
+        },
+        {
+          "title": "GPT-6.3 Astra is actually out.",
+          "url": "https://x.com/RavTheMann/status/2131467972455633394",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-3",
+      "title": "Microsoft IISの経路等価性脆弱性CVE-2026-105519が悪用、CISA KEV入りで緊急対応",
+      "source_name": "Microsoft MSRC / SecurityWeek",
+      "published_at": "2026-12-11T08:56:00+00:00",
+      "impact_level": "Critical",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要MicrosoftはIISの経路等価性の不適切な解決に関する脆弱性CVE-2026-105519向けに帯域外更新を出し、悪用を確認したと発表した。認証なしでアクセス制限を回避し、設定次第で情報漏えい・機能不正利用・DoS・遠隔コード実行に至る可能性がある。CISAはKEVに追加し連邦機関の期限を12月13日前後に設定。別件のNemesIIS（CVE-2…",
+      "article_path": "articles/featured-topic-3.html",
+      "original_url": "https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519",
+      "selection_reason": "インターネット公開IISに対する実害のある悪用と緊急パッチ・KEV期限が期間内に集中し、パッチ優先度の実務判断に直結。AIモデル発表やEDA製品とは完全に別領域で、セキュリティカテゴリの要件を満たす。",
+      "requested_category": "Cybersecurity",
+      "information_sources": [
+        {
+          "title": "Customer guidance for the out-of-band IIS security update CVE-2026-105519",
+          "url": "https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519",
+          "source_type": "official"
+        },
+        {
+          "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
+          "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+          "source_type": "news"
+        },
+        {
+          "title": "Beyond the exploit: Hunting NemesIIS post-exploitation",
+          "url": "https://x.com/rst_cloud/status/2131857671884001292",
+          "source_type": "x"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "entry_id": "2be4eff91e0e226e",
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-12T11:48:35+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要Ledgerのハードウェアウォレット上で使う署名アプリに欠陥があり、Ledgerの説明として、一定回数の取引に署名した秘密鍵を攻撃者が導出できる可能性が報じられた。対象には、Bitcoinアプリのバージョン2.6.0未満で送金したTaprootアカウントと、端末上で動作するほか7つのアプリが含まれるが、対象アプリの名称や条件の全容は入力情報から確認でき…",
+      "article_path": "articles/2be4eff91e0e226e.html",
+      "original_url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
+    },
+    {
+      "entry_id": "3f5956f4e4282fbe",
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-12T10:53:27+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要HashiCorpは、ホスト型のTerraformサービスであるHCP Terraformへの不正アクセスを認め、一部顧客に影響したと発表したと報じられている。影響範囲は「少数」と説明され、該当顧客には個別に連絡した一方、サービスは水曜日から全面停止が続き、記事時点で復旧時期も示されていない。HCP Terraformはクラウド基盤の構成変更を自動化す…",
+      "article_path": "articles/3f5956f4e4282fbe.html",
+      "original_url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+    },
+    {
+      "entry_id": "f00208f1fdce9380",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-12T10:10:06+00:00",
+      "impact_level": "High",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要Microsoftの説明を報じた記事によると、攻撃者はclassic ASP.NETのNemesIISの欠陥を通じて侵入したサーバー上で、ARTEX AIという枠組みを使い、マシンキーやデータベース認証情報などの秘密情報を探索した。一台のサーバーでは、攻撃者のコードをコンパイルした約一秒後に最初のコマンドが実行され、その後21分間にわたり探索が続いたと…",
+      "article_path": "articles/f00208f1fdce9380.html",
+      "original_url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+    },
+    {
+      "entry_id": "76a9ec32416f95f8",
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-12T09:44:28+00:00",
+      "impact_level": "High",
+      "threat_type": "Malware",
+      "summary_preview": "概要Microsoftが、ロシアの諜報集団Turlaに属すると疑われる攻撃者によるWindowsバックドア「ShadowWraith」を報告したと、The Hacker Newsが伝えた。感染後、操作者が送るC#ソースコードを端末上でコンパイルし、メモリ内で実行するため、感染時点のファイルだけでは後続の機能を把握しにくい。操作者は同じ常駐機構を使いながら実…",
+      "article_path": "articles/76a9ec32416f95f8.html",
+      "original_url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
+    }
+  ]
+}
