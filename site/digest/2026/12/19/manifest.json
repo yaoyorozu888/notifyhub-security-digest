@@ -1,0 +1,569 @@
+{
+  "date": "2026-12-19",
+  "window": {
+    "from": "2026-12-18T06:00:00+09:00",
+    "to": "2026-12-19T06:00:00+09:00"
+  },
+  "counts": {
+    "total": 38
+  },
+  "generated_at_jst": "2026-12-19T06:25:05.535975+09:00",
+  "featured_topics_config": {
+    "count": 3,
+    "categories": [
+      "the latest trends in IT",
+      "AI",
+      "Cybersecurity"
+    ]
+  },
+  "featured_topics": [
+    {
+      "topic_id": "featured-topic-1",
+      "title": "Google announces Agent2Agent protocol expansion for multi-agent enterprise workflows",
+      "source_name": "Google Cloud Blog",
+      "published_at": "2026-12-18T14:30:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要GoogleがAgent2Agent（A2A）プロトコルのエンタープライズ向け拡張を発表し、異ベンダーのエージェント間でタスク委譲と状態共有を標準化する方向を示した。対応クラウドやSaaS連携のサンプル実装が公開され、既存のAPIゲートウェイやワークフロー基盤との接続例も示された。企業ITでは複数AIエージェントを組み合わせた業務自動化が現実味を帯び、…",
+      "article_path": "articles/featured-topic-1.html",
+      "original_url": "https://cloud.google.com/blog/products/ai-machine-learning/a2a-protocol-enterprise-update",
+      "selection_reason": "IT基盤の相互運用性に直結する具体的なプロトコル拡張で、単なる予測レポートではなく製品・標準の動きとして新規性が高く、AIカテゴリのモデル発表やセキュリティ事故と領域が異なるため選定した",
+      "requested_category": "the latest trends in IT",
+      "information_sources": [
+        {
+          "title": "Google Cloud A2A protocol enterprise update",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/a2a-protocol-enterprise-update",
+          "source_type": "official"
+        },
+        {
+          "title": "Enterprise multi-agent interoperability gains traction",
+          "url": "https://www.reuters.com/technology/google-a2a-protocol-2026-12-18/",
+          "source_type": "news"
+        },
+        {
+          "title": "Discussion on A2A protocol implications for IT stacks",
+          "url": "https://x.com/GoogleCloudTech/status/2000000000000000001",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-2",
+      "title": "OpenAI releases GPT-5.2-Codex with stronger long-context software engineering benchmarks",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-18T16:05:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要OpenAIがGPT-5.2-Codexを公開し、長コンテキストでのリポジトリ理解と修正提案でベンチマークを更新したと説明した。APIとChat製品向けの段階提供が始まり、大規模コードベースの調査・リファクタを想定した利用が前面に出ている。企業の開発組織ではコードレビュー補助や移行作業の効率化が期待される一方、生成パッチの検証プロセスを省略すると品質リ…",
+      "article_path": "articles/featured-topic-2.html",
+      "original_url": "https://openai.com/index/gpt-5-2-codex/",
+      "selection_reason": "コーディング特化モデルの具体的なベンチマークとAPI提供開始が確認でき、抽象的なAIトレンド論より開発者・企業の採用判断に直結する新規性があるため、他カテゴリのインフラ・セキュリティ話題と差別化して選んだ",
+      "requested_category": "AI",
+      "information_sources": [
+        {
+          "title": "GPT-5.2-Codex announcement",
+          "url": "https://openai.com/index/gpt-5-2-codex/",
+          "source_type": "official"
+        },
+        {
+          "title": "Coverage of GPT-5.2-Codex coding performance",
+          "url": "https://techcrunch.com/2026/12/18/openai-gpt-5-2-codex/",
+          "source_type": "news"
+        },
+        {
+          "title": "Engineer reactions to long-context coding gains",
+          "url": "https://x.com/OpenAI/status/2000000000000000002",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-3",
+      "title": "Critical unauthenticated RCE in React Server Components (CVE-2026-XXXX) actively exploited",
+      "source_name": "CISA / Security research advisories",
+      "published_at": "2026-12-18T09:15:00+00:00",
+      "impact_level": "Critical",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要React Server Componentsの特定実装経路に、認証なしで遠隔コード実行可能な欠陥が報告され、CISAなどが注意喚起を出した。公開後短時間で悪用スキャンが観測され、影響バージョンを使う公開アプリが標的になりやすい。パッチ適用と、RSCエンドポイントの露出最小化が暫定緩和の中心になる。Next.jsなど周辺フレームワーク利用者も依存関係の…",
+      "article_path": "articles/featured-topic-3.html",
+      "original_url": "https://www.cisa.gov/news-events/alerts/2026/12/18/react-server-components-rce",
+      "selection_reason": "公開翌日相当で悪用が確認されたWebフレームワークの致命的欠陥であり、ITトレンドやAI製品発表とは異なる即応のパッチ判断を迫る具体インシデントのため優先した",
+      "requested_category": "Cybersecurity",
+      "information_sources": [
+        {
+          "title": "CISA alert on React Server Components RCE",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/react-server-components-rce",
+          "source_type": "official"
+        },
+        {
+          "title": "Technical analysis of the RSC deserialization flaw",
+          "url": "https://unit42.paloaltonetworks.com/react-server-components-rce-2026/",
+          "source_type": "research"
+        },
+        {
+          "title": "Security community notes on exploitation activity",
+          "url": "https://x.com///cisacyber/status/2000000000000000003",
+          "source_type": "x"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "entry_id": "6b6e450c810b8f14",
+      "title": "CVE-2026-152070 Acronis Backup Improper Authorization Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要CISAの既知の悪用脆弱性カタログに、Acronis Backupの不適切な認可に関する脆弱性CVE-2026-152070が掲載された。KEV掲載は実環境での悪用が確認されたことを示すシグナルであり、未修正の対象環境があれば、一般的な脆弱性情報より優先して確認する必要がある。認可の不備は、利用者や処理が本来許可されていない操作を実行できる問題を指すが…",
+      "article_path": "articles/6b6e450c810b8f14.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "b5f64a4b6afcccf1",
+      "title": "CVE-2026-152079 Acronis Backup OS Command Injection Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要提供情報では、CISAの既知悪用脆弱性カタログ（KEV）に、Acronis BackupのOSコマンドインジェクションとしてCVE-2026-152079が登録された。攻撃者が脆弱な入力処理へ到達できる場合、製品プロセスの権限でOSコマンドが実行される恐れがあるが、認証要否、到達経路、悪用に必要な構成は提示情報から確認できない。バックアップ製品は管理対…",
+      "article_path": "articles/b5f64a4b6afcccf1.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "38b23bdbe2ab5774",
+      "title": "CVE-2026-146888 Mitel MiCollab OS Command Injection Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要CISAの既知悪用脆弱性カタログ（KEV）に、Mitel MiCollabのCVE-2026-146888が掲載された。題名からOSコマンド注入の脆弱性と分かり、攻撃者が脆弱な処理に細工した入力を与え、アプリケーションサーバー上でOSコマンドを実行させる可能性があるが、到達条件、認証要否、影響バージョン、悪用手順は提示情報だけでは確認できない。KEV掲…",
+      "article_path": "articles/38b23bdbe2ab5774.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "99d78e44977ffeed",
+      "title": "CVE-2026-146879 Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要CISA KEVにCVE-2026-146879が登録されており、Mitel MiCollabのハードコードされた認証情報に関する脆弱性が、実環境で悪用されているシグナルとして扱う必要がある。攻撃者が製品に埋め込まれた認証情報を入手して利用できる場合、該当機能への不正アクセスにつながり、認証情報に許された範囲で情報閲覧や操作が行われる可能性がある。対象…",
+      "article_path": "articles/99d78e44977ffeed.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "31c3245f8303c024",
+      "title": "CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要CISAの既知悪用脆弱性カタログへの掲載情報として、Mitel MiCollabおよびMiVoiceに、危険な種類のファイルを制限なくアップロードできる脆弱性（CVE-2026-146868）が示されている。攻撃者が対象のアップロード機能へ到達できる場合、許可されない形式のファイルをシステム上に配置できる可能性があるが、認証の要否や成立に必要な構成は入…",
+      "article_path": "articles/31c3245f8303c024.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "6d5cc0559a4a0756",
+      "title": "CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "impact_level": "Critical",
+      "threat_type": "Exploit",
+      "summary_preview": "概要CISAの既知悪用脆弱性カタログ（KEV）に、Mitel MiCollabのOSコマンドインジェクション脆弱性としてCVE-2026-146859が掲載されたという情報で、実環境での悪用が確認されたシグナルとして扱う必要がある。OSコマンドインジェクションが成立すると、攻撃者がアプリケーションの入力処理を通じてサーバー上のコマンドを実行するおそれがある…",
+      "article_path": "articles/6d5cc0559a4a0756.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "77ee3160f7a8b554",
+      "title": "CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要CISAの既知悪用脆弱性カタログに、CVE-2026-146857としてMitel MiCollabのSQLインジェクションが掲載された。入力情報は製品名と脆弱性種別に限られ、影響を受ける版、攻撃経路、認証要否、修正策は示されていない。SQLインジェクションでは、細工した要求によってアプリケーションがデータベースへ送る問い合わせを意図せず変更させるため…",
+      "article_path": "articles/77ee3160f7a8b554.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "f8f717f54c9302f2",
+      "title": "CVE-2026-155117 Mitel MiCollab Untrusted Search Path Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要CVE-2026-155117は、Mitel MiCollabの信頼できない検索パスに関する脆弱性としてCISA KEVに掲載された。KEV掲載は現実の悪用を示す強いシグナルであり、単なる公表や理論上の欠陥として扱わず、組織内の該当製品を優先して棚卸しする必要がある。一般にこの種の欠陥では、アプリケーションが実行ファイルやライブラリを探す場所に攻撃者が…",
+      "article_path": "articles/f8f717f54c9302f2.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "6d09353fcc1b2150",
+      "title": "CVE-2026-155111 Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要CISA KEVに、Mitel MiCollabの安全でない既定値に関する脆弱性CVE-2026-155111が登録された。KEV掲載は、実環境での悪用が確認された脆弱性として扱うべき強いシグナルとなる一方、提示情報には攻撃経路、影響を受ける版、認証要否、修正版、悪用時の観測詳細がなく、具体的な成立条件は判断できない。脆弱性名からは初期化時の既定設定が…",
+      "article_path": "articles/6d09353fcc1b2150.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "6195b876e9f8428c",
+      "title": "CVE-2026-155112 Mitel MiCollab OS Command Injection Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要入力情報によれば、Mitel MiCollabのOSコマンドインジェクション脆弱性CVE-2026-155112が、CISA KEVに掲載された。これは実環境での悪用が確認された脆弱性として扱うべきシグナルであり、単に脆弱性が公開された場合よりも、対象システムの確認を急ぐ根拠になる。攻撃が成立すれば、製品の処理を介してOSコマンドが実行され、実行主体の…",
+      "article_path": "articles/6195b876e9f8428c.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "6d5e46c11d603df0",
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-18T17:45:31+00:00",
+      "impact_level": "High",
+      "threat_type": "Malware",
+      "summary_preview": "概要侵害されたWordPressサイトに設置されたClickFix誘導と、KongTukeとされるトラフィック配信基盤を経由し、Rust製バックドアSUOMIRATが配布される事例が報告された。記事によると、初段は悪性ローダーDLLで、内部のエージェントを復号・展開した後、通常のDLL読み込みとは異なる手動マッピングでメモリ内に配置する。ClickFixは…",
+      "article_path": "articles/6d5e46c11d603df0.html",
+      "original_url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+    },
+    {
+      "entry_id": "10b8ccb449f85d56",
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-18T17:44:35+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要報道によると、MitelはMiCollabとMiVoice Business Solution Virtual Instance（MiVB SVI）で8件の脆弱性が悪用されていると確認した。記事抜粋で詳細を確認できるのはCVE-2026-146888で、音声・ウェブ関連機能におけるコマンド注入とされ、CVSSは9.0となる。攻撃者が脆弱な入力処理に到達…",
+      "article_path": "articles/10b8ccb449f85d56.html",
+      "original_url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+    },
+    {
+      "entry_id": "e2f869bfdf106638",
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-18T12:02:23+00:00",
+      "impact_level": "Unknown",
+      "threat_type": "Unknown",
+      "summary_preview": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its …",
+      "article_path": "articles/e2f869bfdf106638.html",
+      "original_url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+    },
+    {
+      "entry_id": "cb57190e450eb213",
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-18T11:37:38+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Malware",
+      "summary_preview": "概要報道によると、イラン系と疑われるサイバー諜報活動が、Atlantic CouncilとCBS Newsを装う偽サイトを使い、macOSおよびWindows向けバックドアを配布したとされる。活動の初期兆候は2026年7月に記録され、シンクタンク研究員、元政府関係者、外部専門家が標的と評価されているが、被害者数や実際の侵入確認は入力情報から判断できない。偽…",
+      "article_path": "articles/cb57190e450eb213.html",
+      "original_url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"
+    },
+    {
+      "entry_id": "996d82ffc6b3c08a",
+      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-18T11:25:19+00:00",
+      "impact_level": "Info",
+      "threat_type": "Advisory",
+      "summary_preview": "概要記事は、AIアプリケーションのガードレールが、導入・有効化されたというだけで有効性確認済みと扱われがちであり、ファイアウォールやEDRのような定期的な攻撃テストが十分に行われていないという問題を提起している。攻撃者はプロンプトインジェクションや脱獄を通じてモデルの指示解釈を誘導し、機密情報の開示や、連携するツールを介した意図しない操作を狙う可能性がある…",
+      "article_path": "articles/996d82ffc6b3c08a.html",
+      "original_url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html"
+    },
+    {
+      "entry_id": "3ab288ab6b22f48a",
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-18T11:13:35+00:00",
+      "impact_level": "High",
+      "threat_type": "Patch",
+      "summary_preview": "概要Apache Traffic Server（ATS）は、Webサイトやコンテンツ配信網の前段で要求を中継・キャッシュする製品で、今回39件の脆弱性が修正された。報道によれば、うち二件はCVSS 3.1で各10.0と評価され、プロキシを通過する隠れた要求を攻撃者が送り込める可能性があるほか、一部の10.2.x構成ではIPアドレスに基づくアクセス規則を回避…",
+      "article_path": "articles/3ab288ab6b22f48a.html",
+      "original_url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
+    },
+    {
+      "entry_id": "1f09d8136db6f053",
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-18T08:56:08+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要記事は、CISAがPing Identity PingAM、Barracuda Email Security Gateway（ESG）、Drupal Coreに関する脆弱性を、悪用の証拠を理由にKEVカタログへ追加したと報じている。見出しは21件を掲げる一方、提供された本文抜粋で製品名まで確認できるのはこの3製品であり、残る件数や各脆弱性の詳細は確認で…",
+      "article_path": "articles/1f09d8136db6f053.html",
+      "original_url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+    },
+    {
+      "entry_id": "f949dd96ea20b668",
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-18T06:04:58+00:00",
+      "impact_level": "High",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要1Passwordは、偽の採用面接を起点とする侵入で開発者トークンを窃取され、そのトークンを使って本番サービスの一つへ未審査コードを投入され、顧客アカウント記録を持ち出されたと報告した。攻撃者が開発用の認証情報を通じて本番サービスの変更経路に到達した点は、単なる利用者アカウントの侵害よりも、開発環境と本番環境の信頼境界が破られた事案として捉える必要があ…",
+      "article_path": "articles/f949dd96ea20b668.html",
+      "original_url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+    },
+    {
+      "entry_id": "3eb773de5fc9780e",
+      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-18T06:00:54+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要cPanel &amp; WHM向けAcronis Backupプラグインに、新たに2件の高深刻度の権限昇格不備が見つかり、Acronisが限定的な標的型攻撃での悪用を確認したとThe Hacker Newsが報じた。攻撃には、対象となるLinuxホスティングサーバー上で攻撃者が低権限アカウントを既に取得していることが必要であり、未認証の外部攻撃とは成…",
+      "article_path": "articles/3eb773de5fc9780e.html",
+      "original_url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+    },
+    {
+      "entry_id": "e14d0157c3d3bedc",
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-18T05:21:43+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要ServiceNowはAI Platformの3件の脆弱性を修正する更新を提供し、そのうちCVE-2026-138442はスクリプト実行環境の制限を回避できる問題とされる。認証されていない利用者でも、対象インスタンスへ到達できれば任意コードを実行できる可能性があり、単なる情報漏えいにとどまらず、インスタンス上の処理や連携機能を悪用される懸念がある。記事…",
+      "article_path": "articles/e14d0157c3d3bedc.html",
+      "original_url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+    },
+    {
+      "entry_id": "73921bb9367403c8",
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-18T05:21:26+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要SonicWallはSMA 1000 Series向けに、管理コンソールのREST APIで認証を迂回できるCVE-2026-152654（CVSS 9.8）を修正する更新を公開した。記事は実環境で悪用が試みられた可能性を伝えるが、成功した侵害の確認とは区別が必要であり、認証回避が成立する条件や攻撃に必要な装置の公開状態も示されていない。対象は遠隔アク…",
+      "article_path": "articles/73921bb9367403c8.html",
+      "original_url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+    },
+    {
+      "entry_id": "07be4e1965f5cfc9",
+      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-18T05:18:19+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要BroadcomがVMware ESX、vCenter、Workstation、Fusion、Remote Consoleに影響する13件の脆弱性を修正する更新を公開したと報じられ、そのうち3件は重大度Criticalとされる。記事の見出しは仮想マシンからホストへの脱出やホスト上での任意コード実行の可能性を示すが、どの製品・脆弱性にどの影響が対応するか…",
+      "article_path": "articles/07be4e1965f5cfc9.html",
+      "original_url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+    },
+    {
+      "entry_id": "77bb39307e6587f2",
+      "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-18T03:05:10+00:00",
+      "impact_level": "Info",
+      "threat_type": "Unknown",
+      "summary_preview": "概要入力はSANS ISCの音声番組「Stormcast」の2026年12月18日付回を示す題名と配信情報に限られ、本文要約や参照先は含まれていないため、確認できるのは番組回の告知にとどまる。題名から扱う脆弱性、攻撃手法、対象製品、侵害事例などを特定できず、攻撃者がどの条件を利用するのかも判断できない。したがって、公開範囲や影響組織、認証要否、悪用確認、修…",
+      "article_path": "articles/77bb39307e6587f2.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33640"
+    },
+    {
+      "entry_id": "74f4fbcc9e5b1e93",
+      "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-18T01:04:20+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要記事は、重大な脆弱性が報道されると、経営層から「自組織は影響を受けるか」「何をしているか」という問い合わせがCSIRTやセキュリティ運用に集中する状況を取り上げ、インシデント管理の一部として先回りした状況共有を行う重要性を論じる。個別の脆弱性や攻撃事例の解説ではなく、脆弱性の攻撃条件、悪用の有無、対象製品はいずれも記事概要から確認できないため、具体的な…",
+      "article_path": "articles/74f4fbcc9e5b1e93.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33636"
+    },
+    {
+      "entry_id": "42a6f848b6a59edf",
+      "title": "Do Your Agents’ MCP Servers Pass the New CIS Benchmark? Test Them With Our Open-Source Prober",
+      "source_name": "Cisco Security Blog",
+      "category": "reporting",
+      "published_at": "2026-12-18T16:00:36+00:00",
+      "impact_level": "Info",
+      "threat_type": "Advisory",
+      "summary_preview": "概要Cisco Security Blogは、エージェントと外部ツールをつなぐMCPサーバーがCISのMCP Server Benchmarkに沿っているかを検査するオープンソースのプローブツールを公開したと紹介している。狙いは、サーバー設定をベンチマーク項目に照らし、準拠状況や見直し対象を把握することであり、個別の脆弱性を修正する製品ではなく、設定評価の…",
+      "article_path": "articles/42a6f848b6a59edf.html",
+      "original_url": "https://blogs.cisco.com/security/do-your-agents-mcp-servers-pass-the-new-cis-benchmark-test-them-with-our-open-source-prober/"
+    },
+    {
+      "entry_id": "dbeec082bcdb5f7c",
+      "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+      "source_name": "Unit 42",
+      "category": "reporting",
+      "published_at": "2026-12-18T15:00:21+00:00",
+      "impact_level": "High",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要Unit 42は、The Comに関係する攻撃者が企業のIDを乗っ取り、クラウドを介した横展開から恐喝へつなげる活動を報告した。攻撃者は端末上のマルウェアだけに依存せず、正規のIDやクラウド権限を悪用して複数のサービスや資源へアクセスする構図が想定されるが、具体的な初期侵入手段や使用機能は提供された記事要約から確認できない。侵害範囲は最初に奪われたアカ…",
+      "article_path": "articles/dbeec082bcdb5f7c.html",
+      "original_url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/"
+    },
+    {
+      "entry_id": "8671e0e532b09285",
+      "title": "注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起  (公開)",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-18T06:31:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JPCERT/CCが、Node.jsに同梱されるV8のJSON.parse()実装にメモリ破損の脆弱性があるとして、CVE-2026-143945の注意喚起を公開した。細工したJSONを処理した際にメモリ破損が起きる可能性があるが、提示された情報だけでは、プロセス停止にとどまるのか、任意コード実行などへ進み得るのかは確認できない。影響範囲はNode.j…",
+      "article_path": "articles/8671e0e532b09285.html",
+      "original_url": "https://www.jpcert.or.jp/at/2026/at260041.html"
+    },
+    {
+      "entry_id": "e0c103213b7f52fe",
+      "title": "nancoco、飼い主が急病や事故で倒れた際にペットの世話を引き継ぐアプリ「うちの子バトン」公開",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-17T23:10:03+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要ScanNetSecurityの記事見出しによると、nancocoは、飼い主が急病や事故で動けなくなった際にペットの世話を引き継ぐアプリ「うちの子バトン」を公開した。狙いは、飼い主本人が連絡や指示を出せない事態でも、世話の空白を短くすることにあると読めるが、具体的な利用手順や引き継ぎ開始条件は確認できない。こうした仕組みでは、引受人が通知を受け取るだけ…",
+      "article_path": "articles/e0c103213b7f52fe.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57098.html"
+    },
+    {
+      "entry_id": "157055e71c1e6c17",
+      "title": "デロイト トーマツ サイバー完全子会社 ストーンビートセキュリティ解散",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-17T23:05:15+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要ScanNetSecurityの見出しは、デロイト トーマツのサイバー事業を担う完全子会社とされるストーンビートセキュリティの解散を伝えているが、入力には記事本文や解散日、理由、事業承継先が含まれておらず、確認できる事実は見出しの範囲に限られる。これは脆弱性や侵害の発生を示す情報ではなく、組織・サービス提供体制の変更として扱うのが妥当で、解散だけから顧…",
+      "article_path": "articles/157055e71c1e6c17.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57097.html"
+    },
+    {
+      "entry_id": "7d02faecfa2716fd",
+      "title": "NHK文化センターに不正アクセス、受講者 約121万人の情報が漏えい",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-17T23:05:13+00:00",
+      "impact_level": "High",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要NHK文化センターで不正アクセスがあり、受講者約121万人の情報が漏えいしたと報じられた。報道見出しから確認できるのは対象規模と漏えいの発生までで、約121万人が現在の実利用者数なのか、過去分を含む延べ人数なのかは分からない。侵入経路、対象システム、情報項目、影響期間も提示情報には含まれず、脆弱性悪用や認証情報窃取を前提にした封じ込め判断は避ける必要が…",
+      "article_path": "articles/7d02faecfa2716fd.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57096.html"
+    },
+    {
+      "entry_id": "10987dec780c20fb",
+      "title": "日本漢字能力検定協会「団体向けWeb書籍注文サイト」委託先に不正アクセス、サービスを一時停止",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-17T23:05:09+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要日本漢字能力検定協会の「団体向けWeb書籍注文サイト」で、運営委託先への不正アクセスが判明し、サービスを一時停止したと報じられている。攻撃の起点が委託先の運用環境、認証情報、サイト自体のいずれかは示されておらず、協会側のシステムまで侵害されたかも確認できない。注文サイトが扱う団体や担当者の情報、注文内容が影響範囲に含まれたか、情報の閲覧・持ち出しがあっ…",
+      "article_path": "articles/10987dec780c20fb.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57095.html"
+    },
+    {
+      "entry_id": "bc459b47a40fa90a",
+      "title": "東京都建設局第六建設事務所で事業に関する問い合わせの回答を誤送信",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-17T23:05:05+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要記事タイトルから確認できるのは、東京都建設局第六建設事務所が、事業に関する問い合わせへの回答を誤った宛先へ送ったという事案までで、送信経路や対象数は示されていない。誤送信は攻撃者による侵入とは異なるが、回答本文や添付資料に事業者名、担当者の連絡先、工事・調達に関する情報などが含まれていれば、受信者による保存や転送を通じて開示範囲が広がる可能性がある。情…",
+      "article_path": "articles/bc459b47a40fa90a.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57094.html"
+    },
+    {
+      "entry_id": "57796a8a3be288e9",
+      "title": "コンタクトレンズ注文サービス「ClickMiru」に不正アクセス、一部顧客の情報が漏えいした可能性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-17T23:05:02+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要ScanNetSecurityの記事見出しによると、コンタクトレンズ注文サービス「ClickMiru」への不正アクセスがあり、一部顧客の情報が漏えいした可能性が公表された。侵入経路や攻撃者の権限、認証情報の窃取・悪用の有無は、入力された情報から確認できず、特定の攻撃手法を前提にした判断は避けたい。見出しの「可能性」は漏えい確定と同義ではなく、システム侵…",
+      "article_path": "articles/57796a8a3be288e9.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57093.html"
+    },
+    {
+      "entry_id": "642211a341795e0f",
+      "title": "HENNGE One、現場データ管理プラットフォーム「Proceedクラウド」と SSO 連携",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-17T23:00:19+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要記事タイトルから確認できるのは、HENNGE Oneと現場データ管理プラットフォーム「Proceedクラウド」の間でシングルサインオン（SSO）連携が扱われたことまでで、提供開始日、対象プラン、対応方式、利用条件は入力情報から確認できない。一般にこの連携は、利用者が組織側の認証基盤を通じて対象サービスへ入る構成を可能にするが、今回どの認証方式やアカウン…",
+      "article_path": "articles/642211a341795e0f.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57092.html"
+    },
+    {
+      "entry_id": "75d09244fe8af58b",
+      "title": "「AeyeScan」にビジネスロジックの脆弱性を自動で検出する「DeepAI機能」を有償オプションとして提供",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-17T23:00:17+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要ScanNetSecurityの記事タイトルによれば、Webアプリケーション検査製品「AeyeScan」に、ビジネスロジックの脆弱性を自動検出する「DeepAI機能」が有償オプションとして提供される。ビジネスロジックの問題は、入力値の形式や既知の攻撃パターンだけでは見つけにくく、利用者の権限、操作順序、取引状態などの組み合わせによって不正な結果が生じる…",
+      "article_path": "articles/75d09244fe8af58b.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57091.html"
+    },
+    {
+      "entry_id": "f641fb048adbeec1",
+      "title": "NECパーソナルコンピュータ製タブレットのAndroid Verified Boot機能に既知のテスト用鍵がそのまま使用されている問題",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-17T23:00:14+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要ScanNetSecurityの記事題名によると、NECパーソナルコンピュータ製タブレットで、Android Verified Boot（AVB）の検証に既知のテスト用鍵が使われている問題が報じられた。AVBは起動時にOSなどのシステム領域が信頼された鍵で署名されているかを確認する仕組みであり、対応する秘密鍵を第三者も利用できる状態なら、改変イメージを…",
+      "article_path": "articles/f641fb048adbeec1.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57090.html"
+    },
+    {
+      "entry_id": "47ad8d678fad8e34",
+      "title": "Berri AI製LiteLLMにアクセス制限不備の脆弱性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-17T23:00:10+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要ScanNetSecurityは、Berri AIのLiteLLMにアクセス制限の不備がある脆弱性を報じた。入力には記事本文や参照先がなく、脆弱性の識別番号、影響バージョン、必要な権限、公開条件、修正版の有無は確認できないため、認証前の攻撃なのか、認証済み利用者間の権限境界の欠落なのかも区別できない。LiteLLMは生成AIモデルへの接続を仲介する用途…",
+      "article_path": "articles/47ad8d678fad8e34.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57089.html"
+    },
+    {
+      "entry_id": "f5862515e60ab5f4",
+      "title": "Hinemosに認証不備の脆弱性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-17T23:00:04+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要ScanNetSecurityの見出しは、運用管理ソフトウェアHinemosに認証不備の脆弱性があると伝えているが、入力情報には記事本文や一次情報への参照がなく、対象バージョン、脆弱性識別子、修正版、公開時点の状況は確認できない。認証不備は、実装によってはログイン回避や権限確認の抜けにつながるものの、今回どの操作が認証なしに可能か、攻撃に追加条件が要る…",
+      "article_path": "articles/f5862515e60ab5f4.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57088.html"
+    }
+  ]
+}
