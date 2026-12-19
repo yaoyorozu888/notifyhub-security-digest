@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-20",
+  "window": {
+    "from": "2026-12-19T06:00:00+09:00",
+    "to": "2026-12-20T06:00:00+09:00"
+  },
+  "counts": {
+    "total": 3
+  },
+  "generated_at_jst": "2026-12-20T06:12:51.535335+09:00",
+  "featured_topics_config": {
+    "count": 3,
+    "categories": [
+      "the latest trends in IT",
+      "AI",
+      "Cybersecurity"
+    ]
+  },
+  "featured_topics": [
+    {
+      "topic_id": "featured-topic-1",
+      "title": "Bun 1.5がAOTコンパイルを追加、JS/TSをネイティブ実行ファイルに",
+      "source_name": "Bun Blog",
+      "published_at": "2026-12-18T21:50:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要JavaScript/TypeScript向けツールキットBunが1.5を公開し、bun compileによるAOTコンパイルを導入した。ソースとnpmパッケージを含むアプリをネイティブ実行ファイルに変換でき、ExpressサーバではJIT比で起動が約3.5倍速く、メモリ使用が約39%減ると報告されている。Claude Codeの本番移行ではメモリとC…",
+      "article_path": "articles/featured-topic-1.html",
+      "original_url": "https://bun.com/blog/bun-v1.5",
+      "selection_reason": "開発者ツールとオープンソースランタイムの具体的な製品更新で、抽象的な年次予測や同種レポートより新規性・実務影響が高く、ITカテゴリの技術トレンドに直接対応する。AIモデル発表や脆弱性話題と領域が異なるため多様性も確保できる。",
+      "requested_category": "the latest trends in IT",
+      "information_sources": [
+        {
+          "title": "Bun 1.5",
+          "url": "https://bun.com/blog/bun-v1.5",
+          "source_type": "official"
+        },
+        {
+          "title": "Bun v1.5 post",
+          "url": "https://x.com/bunjavascript/status/2134049880582865239",
+          "source_type": "x"
+        },
+        {
+          "title": "Bun 1.5 compiles JavaScript & TypeScript to machine code",
+          "url": "https://www.bitdoze.com/news/2026-12-19/",
+          "source_type": "news"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-2",
+      "title": "GoogleがGemini Heliumを公開、高ボリューム作業向けに速度とコストを改善",
+      "source_name": "Google Blog",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要Google DeepMindがGemini Heliumを一般提供開始した。Gemini Hydrogen後継で、デフォルト思考設定で同等の知能スコアを保ちつつ出力トークンを40%超削減し、内部コーディング試験では推定コストを20〜30%下げ、xhighでターン完了を最大2倍速くしたと説明している。価格は入力100万トークン1.50ドル、出力7.50…",
+      "article_path": "articles/featured-topic-2.html",
+      "original_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "selection_reason": "AIモデルそのものの新リリースで、速度・コスト・エージェント用途の具体数値が示されており、抽象トレンド解説より実務導入判断に寄与する。ITのランタイム更新やサイバー脆弱性と発信元・領域が異なり、日次の多様性を確保できる。",
+      "requested_category": "AI",
+      "information_sources": [
+        {
+          "title": "Introducing Gemini Helium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "source_type": "official"
+        },
+        {
+          "title": "Google launches Gemini Helium",
+          "url": "https://www.androidheadlines.com/2026/12/google-launches-gemini-helium-replaces-hydrogen.html",
+          "source_type": "news"
+        },
+        {
+          "title": "Gemini Helium announcement discussion",
+          "url": "https://x.com/Androidheadline/status/2134395848972816504",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-3",
+      "title": "Cisco ASA/FTDのCVSS 10.0 VPN脆弱性が悪用中、CISA期限が到来",
+      "source_name": "CSA Singapore / SecurityWeek",
+      "published_at": "2026-12-18T09:16:00+00:00",
+      "impact_level": "Critical",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要Cisco Secure Firewall ASAおよびFTDのVPNウェブサーバに、CVE-2026-131524（CVSS 10.0）のヒープバッファオーバーフローが確認され、未認証の遠隔攻撃者が細工HTTPでルート権限のコード実行やDoSを引き起こせる。SSL VPNまたはIKEv2リモートアクセス（クライアントサービス有効）時に露出する。Cis…",
+      "article_path": "articles/featured-topic-3.html",
+      "original_url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-184/",
+      "selection_reason": "境界ファイアウォールの未認証ルート実行が実害ベースで確認され、連邦期限当日の緊急対応を要する具体的インシデントで、AIモデルや開発ツール話題と技術領域が明確に異なる。",
+      "requested_category": "Cybersecurity",
+      "information_sources": [
+        {
+          "title": "Active Exploitation of Vulnerability in Cisco ASA and FTD",
+          "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-184/",
+          "source_type": "official"
+        },
+        {
+          "title": "Code Execution Flaw in Cisco Firewalls Exploited",
+          "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+          "source_type": "news"
+        },
+        {
+          "title": "CISA KEV deadline for Cisco ASA/FTD",
+          "url": "https://x.com/CloudCraftAi/status/2134389203731644771",
+          "source_type": "x"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "entry_id": "a63800bf6e2b66c8",
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-19T07:23:54+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要Google Project Zeroの研究者が、LinuxカーネルのTCP処理にある重大な欠陥について、Multipath TCP（MPTCP）を使わず、通常のTCP接続を1本使う実験で誘発できたと公表した。従来の理解や設定確認が「MPTCPを無効にしたから対象外」という判断に寄っていた場合、その前提が崩れ、通常のTCPを受け付けるサーバーも再評価が…",
+      "article_path": "articles/a63800bf6e2b66c8.html",
+      "original_url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+    },
+    {
+      "entry_id": "d7b427b2e3cf30ea",
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-19T06:57:04+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Credential Theft",
+      "summary_preview": "概要記事タイトルは、AppleのApp Storeで配布されたとされる5つの偽Meta Museアプリが、二要素認証を有効にした利用者のFacebookアカウントを乗っ取ると主張しているが、入力された要約本文はMetaのAI機能「Interests」の紹介にとどまり、アプリや攻撃の説明と一致していない。本文の不一致があるため、偽アプリの配布やアカウント侵害…",
+      "article_path": "articles/d7b427b2e3cf30ea.html",
+      "original_url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+    },
+    {
+      "entry_id": "a674c62b00592d9b",
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-19T06:49:06+00:00",
+      "impact_level": "Unknown",
+      "threat_type": "Unknown",
+      "summary_preview": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel …",
+      "article_path": "articles/a674c62b00592d9b.html",
+      "original_url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+    }
+  ]
+}
