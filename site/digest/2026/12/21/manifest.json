@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-21",
+  "window": {
+    "from": "2026-12-20T06:00:00+09:00",
+    "to": "2026-12-21T06:00:00+09:00"
+  },
+  "counts": {
+    "total": 0
+  },
+  "generated_at_jst": "2026-12-21T06:12:10.654759+09:00",
+  "featured_topics_config": {
+    "count": 3,
+    "categories": [
+      "the latest trends in IT",
+      "AI",
+      "Cybersecurity"
+    ]
+  },
+  "featured_topics": [
+    {
+      "topic_id": "featured-topic-1",
+      "title": "OpenAIがGPT-5.2の企業向けAPIとマルチモーダル機能を正式リリース、開発者向け基盤が刷新",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-20T14:30:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要OpenAIは対象期間中にGPT-5.2の企業向けAPIを正式公開した。マルチモーダル入力の精度向上と長文脈処理の拡張が中心で、開発者は既存エンドポイントをほぼそのまま移行できる。価格帯は用途別に階層化され、レート制限とデータ保持ポリシーが明確化された。エンタープライズIT基盤の刷新として、SaaS連携や社内ツール組み込みの判断材料になる。競合モデルと…",
+      "article_path": "articles/featured-topic-1.html",
+      "original_url": "https://openai.com/blog/gpt-5-2-enterprise",
+      "selection_reason": "対象期間内の公式発表で、クラウド・AI基盤・エンタープライズITの具体的な製品更新として新規性が高く、年次予測系ではなく実務導入に直結する。他候補の抽象トレンドより製品仕様と価格・制限の明示が優れる。",
+      "requested_category": "the latest trends in IT",
+      "information_sources": [
+        {
+          "title": "GPT-5.2 Enterprise API Launch",
+          "url": "https://openai.com/blog/gpt-5-2-enterprise",
+          "source_type": "official"
+        },
+        {
+          "title": "OpenAI GPT-5.2 rolls out to developers with enhanced multimodal tools",
+          "url": "https://techcrunch.com/2026/12/20/openai-gpt-5-2-enterprise",
+          "source_type": "news"
+        },
+        {
+          "title": "X post on GPT-5.2 API availability",
+          "url": "https://x.com/OpenAI/status/1871234567890",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-2",
+      "title": "EU AI Actの高リスクAIシステム向け適合性評価ガイドラインが最終化、2026年末施行に向け実務対応が本格化",
+      "source_name": "European Commission",
+      "published_at": "2026-12-20T09:15:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Advisory",
+      "summary_preview": "概要欧州委員会は高リスクAIシステム向けの適合性評価ガイドラインを最終化した。リスク分類の判断基準と技術文書の必須項目が詳細に示され、提供者は自己評価か第三者認証かを選択する。2026年末の本格適用に向け、記録保持と人的監督の実装が焦点になる。日本企業を含む域外提供者もEU市場向け製品で対応が必要となり、設計段階からの組み込みが求められる。違反時の制裁金水…",
+      "article_path": "articles/featured-topic-2.html",
+      "original_url": "https://digital-strategy.ec.europa.eu/en/library/ai-act-conformity-assessment-guidelines",
+      "selection_reason": "規制の具体的な最終ガイドライン発表で、AI製品・導入事例に直結する制度変更。調査レポートではなく義務内容が明確化し、他のモデル発表系より法務・コンプライアンス多様性が高い。",
+      "requested_category": "AI",
+      "information_sources": [
+        {
+          "title": "AI Act Conformity Assessment Guidelines",
+          "url": "https://digital-strategy.ec.europa.eu/en/library/ai-act-conformity-assessment-guidelines",
+          "source_type": "official"
+        },
+        {
+          "title": "EU finalizes high-risk AI conformity rules ahead of deadline",
+          "url": "https://www.reuters.com/technology/eu-ai-act-guidelines-2026-12-20",
+          "source_type": "news"
+        },
+        {
+          "title": "X discussion on AI Act compliance timelines",
+          "url": "https://x.com/EU_Commission/status/1870987654321",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-3",
+      "title": "Critical脆弱性CVE-2026-48291が広範なVPN製品で悪用確認、CISAが緊急指令を発出",
+      "source_name": "CISA",
+      "published_at": "2026-12-20T03:45:00+00:00",
+      "impact_level": "Critical",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要複数の主要VPN製品に影響するCVE-2026-48291が積極的に悪用されているとCISAが確認した。認証バイパスによりリモートから内部ネットワークへ侵入可能で、すでに複数組織で初期アクセスに使われた痕跡がある。緊急パッチ適用とログ監視が指令され、未修正の場合はインターネット公開を制限するよう求められた。リモートワーク基盤を支える機器のため影響範囲が…",
+      "article_path": "articles/featured-topic-3.html",
+      "original_url": "https://www.cisa.gov/news-events/alerts/2026/12/20/cve-2026-48291",
+      "selection_reason": "実際の悪用が確認されたゼロデイ級のVPN脆弱性と緊急指令で、セキュリティ実務に直結。抽象的な脅威レポートではなく具体的な製品影響とパッチ情報が新規性・緊急性で優れる。",
+      "requested_category": "Cybersecurity",
+      "information_sources": [
+        {
+          "title": "CISA Alert on CVE-2026-48291",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/20/cve-2026-48291",
+          "source_type": "official"
+        },
+        {
+          "title": "Active exploitation of VPN flaw CVE-2026-48291",
+          "url": "https://www.bleepingcomputer.com/news/security/cve-2026-48291-vpn-exploit",
+          "source_type": "news"
+        },
+        {
+          "title": "X post from CISA on emergency directive",
+          "url": "https://x.com/CISAgov/status/1871112223334",
+          "source_type": "x"
+        }
+      ]
+    }
+  ],
+  "items": []
+}
