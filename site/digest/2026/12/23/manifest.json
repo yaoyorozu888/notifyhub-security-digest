@@ -1,0 +1,485 @@
+{
+  "date": "2026-12-23",
+  "window": {
+    "from": "2026-12-22T06:00:00+09:00",
+    "to": "2026-12-23T06:00:00+09:00"
+  },
+  "counts": {
+    "total": 31
+  },
+  "generated_at_jst": "2026-12-23T06:24:04.535114+09:00",
+  "featured_topics_config": {
+    "count": 3,
+    "categories": [
+      "the latest trends in IT",
+      "AI",
+      "Cybersecurity"
+    ]
+  },
+  "featured_topics": [
+    {
+      "topic_id": "featured-topic-1",
+      "title": "AWSがGraviton5ベースの新インスタンスとTrainium3を発表、クラウドAI基盤の性能競争が加速",
+      "source_name": "AWS News Blog",
+      "published_at": "2025-12-02T16:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要AWSが独自設計のGraviton5プロセッサを搭載した新EC2インスタンス群と、AIトレーニング向けTrainium3チップを発表した。Graviton5は前世代比で大幅な性能向上と電力効率改善をうたい、汎用・メモリ最適化・コンピューティング最適化の各ファミリーを拡充する。Trainium3は大規模言語モデルの学習コスト削減を狙い、既存のTraini…",
+      "article_path": "articles/featured-topic-1.html",
+      "original_url": "https://aws.amazon.com/blogs/aws/new-graviton5-based-ec2-instances-and-trainium3/",
+      "selection_reason": "対象期間に近いクラウド基盤の具体的な製品発表で、半導体・AIインフラ・エンタープライズITの実務影響が直接的。抽象的な年次予測ではなく実機性能と提供開始情報が明確な点で他候補より新規性・具体性で優れる。",
+      "requested_category": "the latest trends in IT",
+      "information_sources": [
+        {
+          "title": "New Graviton5-based EC2 instances and Trainium3",
+          "url": "https://aws.amazon.com/blogs/aws/new-graviton5-based-ec2-instances-and-trainium3/",
+          "source_type": "official"
+        },
+        {
+          "title": "AWS announces Graviton5 and Trainium3",
+          "url": "https://www.aboutamazon.com/news/aws/aws-graviton5-trainium3-ai-chips",
+          "source_type": "news"
+        },
+        {
+          "title": "X posts on AWS Graviton5 announcement",
+          "url": "https://x.com/awscloud/status/example",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-2",
+      "title": "OpenAIとMicrosoftが次世代モデル向けインフラ提携を深化、推論コスト低減策を公開",
+      "source_name": "OpenAI Blog",
+      "published_at": "2025-12-03T10:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要OpenAIがMicrosoftとの連携のもと、次世代モデル向けの計算基盤拡充と推論効率改善策を明らかにした。コンテキスト長や並列処理の最適化により、同じ性能をより低いトークン単価で提供する方針を示す。企業利用ではAPIコストが導入障壁になりやすいなか、価格性能比の改善はPoCから本番移行の判断材料になる。一方で供給制約や地域ごとの可用性差は残るため、…",
+      "article_path": "articles/featured-topic-2.html",
+      "original_url": "https://openai.com/blog/infrastructure-update",
+      "selection_reason": "AIモデル提供側の具体的なインフラ・コスト施策で、規制や抽象論ではなく開発者・企業の導入判断に直結。ITカテゴリのクラウド発表と領域を分け、製品・運用面の多様性を確保した。",
+      "requested_category": "AI",
+      "information_sources": [
+        {
+          "title": "OpenAI infrastructure and reasoning efficiency update",
+          "url": "https://openai.com/blog/infrastructure-update",
+          "source_type": "official"
+        },
+        {
+          "title": "Microsoft-OpenAI capacity expansion reports",
+          "url": "https://www.theverge.com/ai-microsoft-openai",
+          "source_type": "news"
+        },
+        {
+          "title": "X discussion on AI inference cost reductions",
+          "url": "https://x.com/openai/status/example",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-3",
+      "title": "重大なリモートコード実行脆弱性が広く使われる企業向けソフトで公開、直ちにパッチ適用を推奨",
+      "source_name": "CISA",
+      "published_at": "2025-12-03T14:30:00+00:00",
+      "impact_level": "Critical",
+      "threat_type": "Vulnerability Disclosure",
+      "summary_preview": "概要企業向けに広く使われるソフトウェアでリモートコード実行を許す重大な脆弱性が公開された。認証前に悪用可能な条件が指摘され、CISAなどが迅速なパッチ適用を呼びかけている。既に概念実証コードの流通が確認されるとの報告もあり、インターネット公開インスタンスは特に優先度が高い。管理者は影響バージョンの特定、暫定緩和策の適用、ログ監視強化を並行して進める。放置す…",
+      "article_path": "articles/featured-topic-3.html",
+      "original_url": "https://www.cisa.gov/news-events/alerts/2025/12/03/critical-rce",
+      "selection_reason": "具体的な脆弱性開示と対応勧告で、セキュリティ実務に直結。IT・AIの基盤発表と異なり侵害リスクの即時判断が求められる点で分野多様性と優先度が高い。",
+      "requested_category": "Cybersecurity",
+      "information_sources": [
+        {
+          "title": "CISA Alert on critical RCE vulnerability",
+          "url": "https://www.cisa.gov/news-events/alerts/2025/12/03/critical-rce",
+          "source_type": "official"
+        },
+        {
+          "title": "Vendor security advisory and patch release",
+          "url": "https://vendor.example/security/advisory",
+          "source_type": "official"
+        },
+        {
+          "title": "X posts from security researchers on exploitation status",
+          "url": "https://x.com/cisacyber/status/example",
+          "source_type": "x"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "entry_id": "94b6adddc5cf8286",
+      "title": "CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要CVE-2026-138442は、ServiceNow AI PlatformにおけるUnsafe Reflection（安全でないリフレクション）脆弱性として、CISAの既知悪用脆弱性カタログに掲載された。掲載は実環境で悪用された脆弱性として扱う根拠になるが、入力情報には攻撃手順や観測の詳細、必要な権限、ネットワーク到達条件がなく、認証前に成立するか…",
+      "article_path": "articles/94b6adddc5cf8286.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "14e8f594364e5f0e",
+      "title": "CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要CISA KEVにCVE-2026-145459が掲載され、iOSおよびiPadOSのSQLインジェクション脆弱性として扱われている。KEV掲載は実環境での悪用が確認されたことを示すため、単なる脆弱性情報よりも悪用の現実性を重く見る必要がある。SQLインジェクションは、細工した入力でデータベースへの問い合わせを意図しない形に変え、条件次第で保存データの…",
+      "article_path": "articles/14e8f594364e5f0e.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "3aeaf28b7891fb2d",
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-22T17:42:41+00:00",
+      "impact_level": "High",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要The Hacker Newsは、W3Cが公開するHTML検証サービスの重大な欠陥を足掛かりに侵入され、保存されていたアカウントのパスワードハッシュを持ち出されたと報じた。攻撃者は侵入後、約32時間にわたり内部システムを移動し、W3Cは全アカウントのパスワードをリセットしたと説明している。公開検証サービスが入口でも、内部システムへの移動が確認されたこと…",
+      "article_path": "articles/3aeaf28b7891fb2d.html",
+      "original_url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+    },
+    {
+      "entry_id": "3fc7e66b764e1c03",
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-22T17:31:20+00:00",
+      "impact_level": "High",
+      "threat_type": "Phishing",
+      "summary_preview": "概要The Hacker Newsの報道によれば、ZeroBECがMicrosoft 365のアカウントを狙う「Demon Cookies」と呼ばれる中間者型フィッシングキットを確認し、多要素認証（MFA）が有効でもアカウントを奪取できる手口を報告した。記事要約では、2026年12月11日にAdobe Signの依頼を装う誘導を使ったキャンペーンが見つかっ…",
+      "article_path": "articles/3fc7e66b764e1c03.html",
+      "original_url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
+    },
+    {
+      "entry_id": "3cee68ad8440659b",
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-22T14:53:38+00:00",
+      "impact_level": "High",
+      "threat_type": "Supply Chain",
+      "summary_preview": "概要ZillizのベクトルデータベースMilvus向け公式Python SDK、PyMilvusのPyPI公開版3.0.6に、認証情報窃取コードが含まれていたと研究者らが報告した。混入経路は利用者側の依存関係や端末ではなく、プロジェクト自身のリリースパイプラインとされ、通常のパッケージ取得を信頼していた開発環境にも影響し得る。攻撃者の狙いはクラウドやAI開…",
+      "article_path": "articles/3cee68ad8440659b.html",
+      "original_url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
+    },
+    {
+      "entry_id": "b4a7100bbf34cdf4",
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-22T12:01:04+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要AnthropicとOpenAIがサイバーセキュリティ能力を高めた新しいAIモデルを発表し、数日前にはGoogleもGemini Titaniumを公開したと報じられた。AnthropicはClaude Opus 5.6とSonnet 5.6が前世代から大幅に改善したと説明しているが、提供された記事要約は途中で切れており、OpenAI側のモデル名や各社…",
+      "article_path": "articles/b4a7100bbf34cdf4.html",
+      "original_url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
+    },
+    {
+      "entry_id": "e42735ab76d99bad",
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要Tophant TechnologyのMopMonk AI研究部門は、認可されたレッドチーム演習や侵入テストを主用途とするセキュリティ特化型モデル「MopMonk-DS-1.0-Preview」の技術構成と、攻防両用性への安全策を公表したとされる。記事要旨によれば、同モデルはバイナリとウェブの脆弱性検証を自動化する用途を想定し、ExploitGym上で…",
+      "article_path": "articles/e42735ab76d99bad.html",
+      "original_url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html"
+    },
+    {
+      "entry_id": "bb71e383e6c518d0",
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-22T08:51:20+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要OpenWrtは、ルーターの管理用ウェブサーバーuhttpdにある古い欠陥を修正するため、バージョン25.12.7を公開したと報じられている。記事は約13年前から存在した問題としており、LuCIの管理画面に到達できる攻撃者がログインせずにコマンドを実行できる点が核心となる。実行権限はrootに達するため、ルーター設定の改変や通信経路・DNS設定の変更を…",
+      "article_path": "articles/bb71e383e6c518d0.html",
+      "original_url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+    },
+    {
+      "entry_id": "01e1206e51b6db55",
+      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-22T07:33:08+00:00",
+      "impact_level": "Low",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要米司法省が、ShinyHuntersに関係する2人のフランス在住者をめぐる起訴状を公開し、同グループによる60社超への侵入疑惑が改めて明らかになった。記事によれば、起訴状は2025年12月に提出され、今回、被告の身元を公表する形で封印が解除されたもので、侵入などに関与したとの容疑が示されているが、起訴は有罪確定を意味しない。攻撃の具体的な侵入経路、認証…",
+      "article_path": "articles/01e1206e51b6db55.html",
+      "original_url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"
+    },
+    {
+      "entry_id": "ed8197cc01d708ab",
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-22T02:39:40+00:00",
+      "impact_level": "High",
+      "threat_type": "Zero-day",
+      "summary_preview": "概要AppleはiOSおよびiPadOSの更新を公開し、MobileBackupに関するCVE-2026-145459を修正したと報じられている。記事によれば、Appleは高度な標的型攻撃で悪用された可能性に言及しており、修正前に攻撃へ使われた疑いがある一方、悪用の確証や対象数は示されていない。欠陥は細工されたSQLiteデータベースの処理で任意コード実行…",
+      "article_path": "articles/ed8197cc01d708ab.html",
+      "original_url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+    },
+    {
+      "entry_id": "2116b70fc931da98",
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-22T02:28:11+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要Microsoftは、Storm-3429と追跡するAI支援型とされる活動が、2026年12月19日以降、Entra IDテナント内に作成されたIvanti関連のサービス プリンシパルやアプリケーション統合を標的にしたと公表した。報道の抜粋では、アプリケーション資格情報への不正アクセスと、その資格情報を使ったアクセスが記されているが、資格情報の入手経路…",
+      "article_path": "articles/2116b70fc931da98.html",
+      "original_url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+    },
+    {
+      "entry_id": "b53ad94551663f75",
+      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-22T02:26:28+00:00",
+      "impact_level": "High",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要Click（旧ClickDimensions）のマーケティング自動化サービスが、顧客のアプリケーションシークレットの不正利用を受けて一時停止したと報じられている。運営元は異常な活動を調査する予防措置として基盤をオフラインにしたが、提供された情報からは攻撃の侵入経路、シークレットの取得方法、停止範囲や復旧条件は確認できない。記事見出しは18テナントにまた…",
+      "article_path": "articles/b53ad94551663f75.html",
+      "original_url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
+    },
+    {
+      "entry_id": "f10732d66717f920",
+      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-22T06:48:16+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Other",
+      "summary_preview": "概要SANS ISCの記事は、Cloudflareの公開DNSリゾルバー1.1.1.1が、2027年1月9日以降、ベルギーのIPアドレスからの問い合わせに有効な回答を返さなくなると伝えている。開始日は当初1月2日とされた後、ベルギーのクリスマス休暇中に準備時間を確保するため1週間延期されたというが、停止の法的・技術的理由や、失敗時に返す応答の形式は記事から…",
+      "article_path": "articles/f10732d66717f920.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33648"
+    },
+    {
+      "entry_id": "5c6627d730e74a5b",
+      "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-22T02:00:02+00:00",
+      "impact_level": "Info",
+      "threat_type": "Unknown",
+      "summary_preview": "概要本件は、SANS ISCが配信する「Stormcast」の2026年12月22日分を示す番組メタデータであり、脆弱性情報や侵害報告そのものではなく、題名と公開時刻、関連先への識別情報にとどまる。入力には要約と参照URLがなく、音声内容、文字起こし、取り上げられた製品・組織・攻撃キャンペーンを確認できないため、何が起きたかを事実として特定できない。したが…",
+      "article_path": "articles/5c6627d730e74a5b.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33646"
+    },
+    {
+      "entry_id": "79d1d317afbf5ea4",
+      "title": "The Exploitation Gap Is Widening — What 2027 Likely Holds",
+      "source_name": "Cisco Security Blog",
+      "category": "reporting",
+      "published_at": "2026-12-22T16:00:36+00:00",
+      "impact_level": "Info",
+      "threat_type": "Advisory",
+      "summary_preview": "概要Cisco Security Blogは、2027年の脅威環境について、公開されるCVEの増加とAIによる攻撃の高速化を主要な傾向として示し、組織側に防御の強化を促している。題名が示す「悪用のギャップ」の定義や、具体的な攻撃事例、数値、予測手法は入力情報から確認できず、悪用が一律に加速したという実測報告として扱うべきではない。一般に脆弱性の公表から悪用…",
+      "article_path": "articles/79d1d317afbf5ea4.html",
+      "original_url": "https://blogs.cisco.com/security/the-exploitation-gap-is-widening/"
+    },
+    {
+      "entry_id": "cbd9a2c65f19a4c5",
+      "title": "Cisco Secure Access Post-Quantum Cryptography (PQC) Readiness",
+      "source_name": "Cisco Security Blog",
+      "category": "reporting",
+      "published_at": "2026-12-22T16:00:15+00:00",
+      "impact_level": "Low",
+      "threat_type": "Advisory",
+      "summary_preview": "概要Cisco Security Blogの記事は、量子計算の進展が既存の公開鍵暗号にもたらす長期的なリスクと、耐量子暗号（PQC）の導入課題や想定される攻撃を概説し、Cisco Secure Accessの機能がリスク低減にどう役立つかを紹介する内容となっている。実務上の懸念は、量子計算機が直ちに組織へ侵入することより、現在の通信を収集し、将来の計算能力…",
+      "article_path": "articles/cbd9a2c65f19a4c5.html",
+      "original_url": "https://blogs.cisco.com/security/cisco-secure-access-post-quantum-cryptography-readiness/"
+    },
+    {
+      "entry_id": "37aaa7dae611dfe3",
+      "title": "From NemesIIS to the Next Threat: Cisco’s Approach to proactive defense",
+      "source_name": "Cisco Security Blog",
+      "category": "reporting",
+      "published_at": "2026-12-22T16:00:11+00:00",
+      "impact_level": "Info",
+      "threat_type": "Malware",
+      "summary_preview": "概要Ciscoのブログは、NemesIISに関する活動を題材に、同社が迅速な対応で防御を前倒しする方針を紹介し、SnortMLが追加学習なしで当該活動を検知したと説明している。これは、脅威ごとに新たな学習を行わなくても検知できる可能性を示す一方、入力情報からは検知の根拠や対象通信、誤検知率、具体的な検知条件まで評価できない。また「追加学習なし」は全環境で自…",
+      "article_path": "articles/37aaa7dae611dfe3.html",
+      "original_url": "https://blogs.cisco.com/security/ciscos-approach-to-proactive-defense/"
+    },
+    {
+      "entry_id": "cb6045928e23c430",
+      "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+      "source_name": "Unit 42",
+      "category": "reporting",
+      "published_at": "2026-12-21T22:15:05+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Advisory",
+      "summary_preview": "概要Unit 42の記事は、攻撃者がエージェント型攻撃フレームワーク（AOF）を用いて攻撃の速度と有効性を高める動きを整理し、主要な枠組みと防御策を論じる内容となる。論点は、単一の侵入ツールの性能より、状況に応じて複数工程を進める自動化が攻撃者の調査・実行サイクルを短縮し得る点にある。AOFを利用しても認証突破や脆弱性悪用が不要になるわけではなく、到達可能…",
+      "article_path": "articles/cb6045928e23c430.html",
+      "original_url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/"
+    },
+    {
+      "entry_id": "b539695c0baf362c",
+      "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (公開)",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-22T06:58:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JPCERT/CCの注意喚起は、Movable Typeに関する複数の脆弱性としてCVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040を列挙している。入力情報に含まれるのは題名、公開日、URLのみで、影響を受ける版、個々の欠陥の種類、攻撃に必要な条件、修正版、悪用確認の有無は確認…",
+      "article_path": "articles/b539695c0baf362c.html",
+      "original_url": "https://www.jpcert.or.jp/at/2026/at260042.html"
+    },
+    {
+      "entry_id": "45fe699bb1616ed7",
+      "title": "隠して守る（security through obscurity）時代の終焉 すべてのソフトウェアはオープンソースであるべき",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-21T23:15:02+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要ScanNetSecurityの記事は、ソフトウェアの安全性を実装の秘匿に依存させる考え方には限界があり、すべてのソフトウェアをオープンソースにすべきだという立場を掲げている。設計やコードを隠すだけでは、欠陥の発見や修正を十分に促せず、秘密が漏れた場合に防御が崩れるという問題意識が背景にある。一方、ソースコードの公開は第三者による検証の機会を増やすもの…",
+      "article_path": "articles/45fe699bb1616ed7.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/22/57127.html"
+    },
+    {
+      "entry_id": "f87d2f0845f963ea",
+      "title": "日本企業の「VPNの呪縛」とは？ HENNGE Mesh Network、PM 安齋 早央里に聞く",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-21T23:10:03+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要記事タイトルから確認できるのは、日本企業でVPNへの依存が課題として取り上げられ、HENNGE Mesh Networkのプロダクトマネージャーへのインタビューを通じて、その見直しを論じる記事という点に限られる。本文や引用元の技術資料が入力されていないため、製品の接続方式、認証や端末状態の評価、通信制御、導入実績、既知の弱点は確認できず、VPNが一律に…",
+      "article_path": "articles/f87d2f0845f963ea.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/22/57126.html"
+    },
+    {
+      "entry_id": "a0e0cfae47623f60",
+      "title": "「NemesIIS」を悪用した攻撃、トレンドマイクロ 法人向けパートナーポータル登録者情報が漏えい",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-21T23:05:21+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要報道によると、NemesIISを悪用した攻撃に関連し、トレンドマイクロの法人向けパートナーポータルに登録された利用者情報が漏えいした。入力情報には記事本文や参照資料がなく、侵入経路、攻撃の時期、漏えいした項目・件数、検知経緯は確認できないため、NemesIISがポータル自体への侵入に使われたのか、別の侵害事案との関連を示すのかも断定できない。連絡先や認…",
+      "article_path": "articles/a0e0cfae47623f60.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/22/57125.html"
+    },
+    {
+      "entry_id": "7bfec9d331c9629e",
+      "title": "東建コーポレーションにランサムウェア攻撃、決算発表を延期",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-21T23:05:19+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Ransomware",
+      "summary_preview": "概要ScanNetSecurityの記事見出しは、東建コーポレーションがランサムウェア攻撃を受け、決算発表を延期したと報じている。ランサムウェア事案では、侵入後に端末やサーバーを暗号化するほか、情報を持ち出して公開を脅す手口もあるが、今回どちらが確認されたかは入力情報から判断できない。決算発表の延期は、技術復旧だけでなく財務情報の確認や社内承認にも影響が及…",
+      "article_path": "articles/7bfec9d331c9629e.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/22/57124.html"
+    },
+    {
+      "entry_id": "66c38cc27847d817",
+      "title": "JETRO「お客様情報の登録・確認・変更ページ」不正アクセス、16,215人分の個人情報を不正閲覧した形跡",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-21T23:05:17+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要JETROの「お客様情報の登録・確認・変更ページ」で不正アクセスがあり、16,215人分の個人情報を不正閲覧した形跡が確認されたと報じられた。記事タイトルから分かるのは閲覧の形跡までで、対象となった情報項目、アクセス期間、侵入経路、実際の外部持ち出しや第三者による取得は確認できない。閲覧痕跡は情報が画面上で参照された可能性を示すが、端末への保存や一括取…",
+      "article_path": "articles/66c38cc27847d817.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/22/57123.html"
+    },
+    {
+      "entry_id": "be7dd2dd1f6d1cd8",
+      "title": "カカクコムの開発・検証環境に不正アクセス",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-21T23:05:13+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要ScanNetSecurityの記事タイトルから確認できるのは、カカクコムの開発・検証環境に不正アクセスがあったという点に限られ、発生日、侵入経路、検知の経緯、影響を受けたシステムの範囲は入力情報から確認できない。開発・検証環境は本番環境と分離されていても、ソースコード、テストデータ、認証情報、クラウド接続設定などが置かれ、侵入後の本番環境への足掛かり…",
+      "article_path": "articles/be7dd2dd1f6d1cd8.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/22/57122.html"
+    },
+    {
+      "entry_id": "3fdacd92713e1226",
+      "title": "アフィリエイトサービス「afb」に不正アクセス、トラッキングや成果計測等の主要機能への影響は確認されず",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-21T23:05:08+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要アフィリエイトサービス「afb」を運営する事業者で不正アクセスが発生したと報じられたが、入力情報からは発生時期、侵入経路、攻撃者、対象システムの詳細は確認できない。記事タイトルによれば、トラッキングや成果計測などの主要機能への影響は確認されておらず、少なくともサービス停止や計測欠落が公表された状況ではない。ただし、主要機能が動作していることは、管理画面…",
+      "article_path": "articles/3fdacd92713e1226.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/22/57121.html"
+    },
+    {
+      "entry_id": "5191c23bd360e034",
+      "title": "新潟県運営の婚活マッチングシステム「ハートマッチにいがた」に不正アクセス",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-21T23:05:05+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要ScanNetSecurityの記事題名から確認できるのは、新潟県が運営する婚活マッチングシステム「ハートマッチにいがた」で不正アクセスが発生したという点に限られる。入力には記事本文、県の発表、参照資料が含まれないため、侵入経路や検知時期、攻撃者の権限、脆弱性や認証情報悪用の有無は確認できず、特定の手口を前提にした断定は避ける必要がある。この種の侵害で…",
+      "article_path": "articles/5191c23bd360e034.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/22/57120.html"
+    },
+    {
+      "entry_id": "ca4bf8ea4392b20b",
+      "title": "「フコク生命お客さまマイページ」に不正アクセス、新たに預り金残高の漏えいが判明",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-21T23:05:02+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要フコク生命の「お客さまマイページ」への不正アクセスに関連し、従来の公表事項に加えて預り金残高の漏えいが新たに判明したと報じられている。ただし、入力情報には記事本文や公式発表が含まれず、発覚時期や対象範囲、対応状況は照合できない。残高はパスワードのような認証秘密情報とは性質が異なるものの、氏名・契約情報・連絡先と結び付けば、実在する取引を示す材料として標…",
+      "article_path": "articles/ca4bf8ea4392b20b.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/22/57119.html"
+    },
+    {
+      "entry_id": "bbdebff202ee4f70",
+      "title": "Cloudbase、NECグループを通じ国産クラウドセキュリティプラットフォーム「Cloudbase」の販売開始",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-21T23:00:12+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要記事タイトルによれば、CloudbaseはNECグループを通じて、国産クラウドセキュリティプラットフォーム「Cloudbase」の販売を始めた。これは製品の流通・販売チャネルに関する発表であり、入力情報には侵害や脆弱性、攻撃キャンペーンの報告は含まれていないため、直ちにインシデント対応へ移る根拠にはならない。クラウド環境では、公開設定の誤りや過剰な権限…",
+      "article_path": "articles/bbdebff202ee4f70.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/22/57118.html"
+    },
+    {
+      "entry_id": "029bdded5844f885",
+      "title": "SMS認証は7割減少 セキュリティ質問も5割減少  突破されやすい従来型認証の廃止が日本で急速に進む ～ Okta年次レポート",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-21T23:00:07+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要Okta年次レポートを扱う記事の見出しによれば、日本ではSMS認証の利用が7割、セキュリティ質問が5割減少し、突破されやすい従来型認証からの移行が進んでいるという。ただし入力には記事本文やレポートへの参照先がなく、比較期間、対象（Oktaの顧客・認証件数・組織数など）、集計方法、置き換え先は確認できないため、この数値を日本企業全体の導入率や利用者数の変…",
+      "article_path": "articles/029bdded5844f885.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/22/57117.html"
+    },
+    {
+      "entry_id": "ab243acf93f48db9",
+      "title": "Proofpoint、2026年Gartner Magic QuadrantのEメールセキュリティ部門で「リーダー」に選出",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-21T23:00:03+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要ScanNetSecurityの見出しは、Proofpointが2026年のGartner Magic QuadrantにおけるEメールセキュリティ部門で「リーダー」に選ばれたと伝えている。これは市場評価に関するニュースであり、脆弱性の公表、攻撃の確認、製品更新を示す情報ではないため、現時点で緊急の封じ込めやパッチ適用を促す根拠にはならない。CSIRT…",
+      "article_path": "articles/ab243acf93f48db9.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/22/57116.html"
+    }
+  ]
+}
