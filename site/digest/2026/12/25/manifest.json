@@ -1,0 +1,389 @@
+{
+  "date": "2026-12-25",
+  "window": {
+    "from": "2026-12-24T06:00:00+09:00",
+    "to": "2026-12-25T06:00:00+09:00"
+  },
+  "counts": {
+    "total": 23
+  },
+  "generated_at_jst": "2026-12-25T06:20:12.417412+09:00",
+  "featured_topics_config": {
+    "count": 3,
+    "categories": [
+      "the latest trends in IT",
+      "AI",
+      "Cybersecurity"
+    ]
+  },
+  "featured_topics": [
+    {
+      "topic_id": "featured-topic-1",
+      "title": "OpenAI、GPT-5.2-Codexを発表しエージェント型ソフトウェアエンジニアリングを強化",
+      "source_name": "OpenAI",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要OpenAIがGPT-5.2-Codexを公開した。長時間の文脈保持と大規模リファクタリング、フロントエンド生成、サイバー防御向けコード作業に最適化したエージェント型モデルになる。Windows環境のネイティブ対応を強化し、内部評価でサイバー能力が「High」から「Medium」へ調整された点も示された。開発者は複雑なプロジェクトを一貫して進めやすくな…",
+      "article_path": "articles/featured-topic-1.html",
+      "original_url": "https://openai.com/index/gpt-5-2-codex/",
+      "selection_reason": "IT基盤・開発者ツール領域の具体的なモデル発表で、単なる予測レポートと異なり実装可能なエージェント機能の進展が明確。AIカテゴリの他候補と重なりつつもコーディング・クラウド連携の実務影響が強く、半導体やSaaS一般論より新規性と多様性が高い。",
+      "requested_category": "the latest trends in IT",
+      "information_sources": [
+        {
+          "title": "GPT-5.2-Codex - OpenAI",
+          "url": "https://openai.com/index/gpt-5-2-codex/",
+          "source_type": "official"
+        },
+        {
+          "title": "OpenAI launches GPT-5.2-Codex for agentic software engineering",
+          "url": "https://www.testingcatalog.com/openai-launches-gpt-5-2-codex-for-agentic-software-engineering/",
+          "source_type": "news"
+        },
+        {
+          "title": "X posts on GPT-5.2-Codex announcement",
+          "url": "https://x.com/search?q=GPT-5.2-Codex&src=typed_query&f=live",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-2",
+      "title": "EU AI Act禁止規定が2026年2月2日に適用開始、企業は最終確認を急ぐ",
+      "source_name": "European Commission / 複数報道",
+      "published_at": "2026-12-23T12:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Advisory",
+      "summary_preview": "概要EU AI Actの禁止AI慣行が2026年2月2日から適用される。社会的スコアリング、リアルタイム遠隔生体認証の原則禁止、脆弱な属性を狙った操作などが対象になる。違反すれば巨額制裁金のリスクがある。企業は提供中のAIシステムを再点検し、禁止該当の有無を文書化する必要が生じる。汎用AIモデル提供者も透明性義務の準備を進めねばならず、日本企業のEU向けサ…",
+      "article_path": "articles/featured-topic-2.html",
+      "original_url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "selection_reason": "AI規制の具体的な適用日が近づく実務 Compulsory な動きで、モデル発表や研究論文と異なり法務・コンプライアンス判断に直結。ITトレンドやサイバーの脆弱性話題と発信元・領域が異なり、ダイジェストの多様性を確保できる。",
+      "requested_category": "AI",
+      "information_sources": [
+        {
+          "title": "AI Act timeline and prohibitions",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+          "source_type": "official"
+        },
+        {
+          "title": "EU AI Act prohibitions apply from 2 February 2026",
+          "url": "https://www.pinsentmasons.com/out-law/news/eu-ai-act-prohibitions-apply-february-2026",
+          "source_type": "news"
+        },
+        {
+          "title": "Discussions on AI Act compliance deadlines on X",
+          "url": "https://x.com/search?q=EU%20AI%20Act%20February%202026&src=typed_query&f=live",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-3",
+      "title": "CISA、Laravelの重大脆弱性CVE-2026-XXXXをKEVに追加し即時対応を要請",
+      "source_name": "CISA",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要CISAがLaravel関連の既知悪用脆弱性をKEVカタログに追加した。遠隔からコード実行や認証回避につながる可能性が指摘され、連邦機関には期限付きの緩和が義務付けられる。一般企業も同様のスタックを使う場合、即時パッチ適用と公開インスタンスの露出確認が優先される。PoCや悪用コードの流通が報じられており、放置すれば侵害リスクが高まる。資産管理でLara…",
+      "article_path": "articles/featured-topic-3.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "selection_reason": "実際に悪用が確認された脆弱性の公式追加で、抽象的な脅威レポートより具体的なパッチ優先度が明確。ITやAIの製品・規制話題と異なり防衛実務直結で、ダイジェスト内の分野バランスを保つ。",
+      "requested_category": "Cybersecurity",
+      "information_sources": [
+        {
+          "title": "CISA Known Exploited Vulnerabilities Catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "source_type": "official"
+        },
+        {
+          "title": "Laravel vulnerability added to KEV",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/24/cisa-adds-known-exploited-vulnerability-catalog",
+          "source_type": "official"
+        },
+        {
+          "title": "X posts from security researchers on Laravel KEV",
+          "url": "https://x.com/search?q=CISA%20Laravel%20KEV&src=typed_query&f=live",
+          "source_type": "x"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "entry_id": "49e8e47fa2615496",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-24T16:02:30+00:00",
+      "impact_level": "High",
+      "threat_type": "Zero-day",
+      "summary_preview": "概要PaperCutは、インターネットから到達可能なNG/MF印刷管理サーバーにある複数の未修正欠陥について、実際に悪用されているとして警告した。記事によれば、攻撃にはAI生成とされる多段階の手法が含まれるが、AI利用が攻撃のどの部分に寄与したか、個々の欠陥や侵入手順は提示情報から確認できない。印刷管理サーバーは利用者や端末、印刷基盤と接続するため、侵害時…",
+      "article_path": "articles/49e8e47fa2615496.html",
+      "original_url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    },
+    {
+      "entry_id": "58ecb7f44a160c9b",
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-24T14:09:37+00:00",
+      "impact_level": "High",
+      "threat_type": "Malware",
+      "summary_preview": "概要米国の新聞社の決済ページで先月見つかったカード情報窃取コードは、単独の侵害事例ではなく、8か国の300超の決済ページに及ぶ作戦の一部とGuardio Labsが説明した。対象には駐車違反金や公共料金の支払いに加え、税・社会保障関連のポータルも含まれると記事は伝える。ページに仕込まれたローダーを介してカード情報を盗む攻撃として報告されているが、記事抜粋だ…",
+      "article_path": "articles/58ecb7f44a160c9b.html",
+      "original_url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+    },
+    {
+      "entry_id": "1c13ada4ba0f5a62",
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-24T14:06:20+00:00",
+      "impact_level": "Low",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要この記事は複数のセキュリティ話題をまとめた記事で、見出しにはSignalの通報窓口乗っ取り、悪意あるAIモデルの配布場所、83か国に及ぶボットネットなどが並ぶ。ただし、提供された本文は冒頭の一部に限られ、各話題の技術的な仕組み、被害組織、発生時期、根拠となる調査資料は確認できない。抜粋では、豪州の一部政府ウェブサイトがクリスマス期間に停止しているように…",
+      "article_path": "articles/1c13ada4ba0f5a62.html",
+      "original_url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
+    },
+    {
+      "entry_id": "012b38f548e1ed9a",
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-24T09:24:19+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Supply Chain",
+      "summary_preview": "概要JFrogの研究者が、AIモデル基盤への攻撃手法を試す目的とされる40超のHugging Faceリポジトリを確認したと報じられた。リポジトリには、読み込み時の危険性が知られるpickle形式のペイロード、細工したモデルファイル、壊れたSafeTensorsオブジェクト、調査用のプローブが含まれていたというが、提示された記事情報は文の途中で切れており、…",
+      "article_path": "articles/012b38f548e1ed9a.html",
+      "original_url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+    },
+    {
+      "entry_id": "b4ac6bc22ced2838",
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-24T09:24:16+00:00",
+      "impact_level": "Unknown",
+      "threat_type": "Unknown",
+      "summary_preview": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.\n\nThe three critical-severity se…",
+      "article_path": "articles/b4ac6bc22ced2838.html",
+      "original_url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+    },
+    {
+      "entry_id": "829ed82aa88e9e69",
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-24T06:32:03+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要Microsoftが、Windows 11とWindows ServerのSMB署名に未修正の欠陥があるとして警告したと報じられている。SMB署名は通信の改ざん検知を担うが、記事の説明ではAES-GMACを使う署名済みセッションを経路上で捉えた攻撃者が通信を偽装し、署名の保護をすり抜ける可能性がある。サーバーのアカウントを持たなくても成立し得る一方、任…",
+      "article_path": "articles/829ed82aa88e9e69.html",
+      "original_url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+    },
+    {
+      "entry_id": "ed50522a0afb1418",
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-24T05:48:28+00:00",
+      "impact_level": "High",
+      "threat_type": "Zero-day",
+      "summary_preview": "概要報道によれば、Quantum CatDV Serverの2件のゼロデイが悪用され、管理者アカウントの作成やファイル書き込みに使われたほか、CISAは同製品とSix Apart Movable Typeに関係する計4件を既知悪用脆弱性カタログ（KEV）へ追加した。入力に示された個別情報の一つはCVE-2026-156441で、CVSS v3は9.1、重要…",
+      "article_path": "articles/ed50522a0afb1418.html",
+      "original_url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+    },
+    {
+      "entry_id": "50b6eb99c8d349f5",
+      "title": "2026 Wrapped: Unit 42 Insights Edition",
+      "source_name": "Unit 42",
+      "category": "reporting",
+      "published_at": "2026-12-23T23:00:36+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要Unit 42の記事は、2026年に読まれた同社のInsights記事上位5本を振り返り、2027年のセキュリティ計画に向けた戦略を示す年末総括として告知されている。提示された概要から確認できるのは、人気記事の振り返りと今後の計画策定支援という位置付けまでで、各記事が扱った攻撃手法、被害、推奨対策の具体的な内容は分からない。したがって、特定の脆弱性や攻…",
+      "article_path": "articles/50b6eb99c8d349f5.html",
+      "original_url": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/"
+    },
+    {
+      "entry_id": "b539695c0baf362c",
+      "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (更新)",
+      "source_name": "JPCERT/CC",
+      "category": "reporting",
+      "published_at": "2026-12-24T07:40:00+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要JPCERT/CCは、Movable Typeの複数の脆弱性としてCVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040に関する注意喚起を更新した。提供された入力には記事本文や参照URLが含まれず、影響を受けるバージョン、各脆弱性の内容、修正版の有無を確認できないため、CVSSスコ…",
+      "article_path": "articles/b539695c0baf362c.html",
+      "original_url": "https://www.jpcert.or.jp/at/2026/at260042.html"
+    },
+    {
+      "entry_id": "42a1e57b6670a160",
+      "title": "体験型科学教室“見えない『キケン』”を見つけ出せ！を開催します",
+      "source_name": "NICT NOTICE",
+      "category": "reporting",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要NICT NOTICEが、体験型科学教室「見えない『キケン』を見つけ出せ！」の開催を告知した記事であり、脆弱性の公表や攻撃発生を知らせる注意喚起ではない。題名からは、目に見えにくい危険を参加者が探す体験型企画と読めるものの、提示情報には対象年齢、実施日時・会場、申込方法、扱う技術領域や教材の説明がなく、サイバーセキュリティを扱うかどうかも確定できない。…",
+      "article_path": "articles/42a1e57b6670a160.html",
+      "original_url": "https://www.nict.go.jp/resil/topics/2026/ScienceCampus2027.html"
+    },
+    {
+      "entry_id": "14ae05bad7672ed1",
+      "title": "Cloudbase Blog 第16回 AWS re:Invent 2026 現地レポート「攻撃が届かないCriticalより 届くHighを先に直す」",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-23T23:15:03+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要ScanNetSecurityに掲載されたCloudbase Blog第16回は、AWS re:Invent 2026の現地レポートとして、「攻撃が届かないCriticalより、届くHighを先に直す」と掲げている。提供情報には本文や参照先が含まれないため、これは記事で確認された詳細ではなく、題名から読み取れる主張として扱う必要がある。実務上は、深刻度…",
+      "article_path": "articles/14ae05bad7672ed1.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57157.html"
+    },
+    {
+      "entry_id": "87cf8dbffd818e15",
+      "title": "エージェント型 AI がサイバー攻撃の経済原理を根本から変える ～ Arctic Wolf 2027年セキュリティ予測",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-23T23:10:03+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要ScanNetSecurityの記事タイトルは、Arctic Wolfが2027年予測として、エージェント型AIがサイバー攻撃の経済原理を大きく変えるとの見方を紹介している。エージェント型AIは目標達成に向けて複数段階の判断や外部ツール操作を行えるため、攻撃者が偵察、情報整理、試行の反復などを自動化できれば、個々の攻撃のコスト低下と並列化が進む可能性が…",
+      "article_path": "articles/87cf8dbffd818e15.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57156.html"
+    },
+    {
+      "entry_id": "6278f6dd27fa53f8",
+      "title": "総務省の「e-Micro」に不正アクセス、認証ソフトウェアの脆弱性を悪用",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-23T23:05:12+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要ScanNetSecurityの記事タイトルは、総務省の「e-Micro」で不正アクセスが確認され、認証ソフトウェアの脆弱性が悪用されたと伝えている。入力には記事本文や一次情報への参照URLがなく、脆弱性の製品名、CVE、修正状況、侵入時期は確認できない。認証処理の欠陥が外部から到達可能な構成に存在し、攻撃者が成立条件を満たせば、通常の認証を迂回してシ…",
+      "article_path": "articles/6278f6dd27fa53f8.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57155.html"
+    },
+    {
+      "entry_id": "a88e178b84064151",
+      "title": "昭和女子大学がランサムウェア被害、公式HPやメールは復旧し教育活動を継続",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-23T23:05:09+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Ransomware",
+      "summary_preview": "概要昭和女子大学でランサムウェア被害が発生し、記事見出しによれば公式ホームページとメールは復旧し、教育活動は継続している。これは対外窓口と授業運営の継続を示す一方、復旧したサービスの範囲だけでは、学内端末・認証基盤・ファイル共有などの侵害有無や復旧状況までは判断できない。ランサムウェア事案では、暗号化だけでなく窃取データを材料にした脅迫や、侵入後に取得した…",
+      "article_path": "articles/a88e178b84064151.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57154.html"
+    },
+    {
+      "entry_id": "c8dadf0ee5e69bcb",
+      "title": "Aoba-BBTに不正アクセスで顧客・従業員情報流出、グループ英会話サービスにも侵入",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-23T23:05:06+00:00",
+      "impact_level": "High",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要Aoba-BBTへの不正アクセスで顧客・従業員情報が流出し、グループの英会話サービスにも侵入があったと報じられている。入力には記事本文や一次発表への参照がなく、侵入時期・経路、流出項目と件数、攻撃者の到達範囲、封じ込め状況は確認できないため、見出しを超える詳細を確定事実として扱わない姿勢が必要になる。複数サービスへの侵入は、共通の認証基盤や管理端末、委…",
+      "article_path": "articles/c8dadf0ee5e69bcb.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57153.html"
+    },
+    {
+      "entry_id": "d8fdac0206aac99b",
+      "title": "カインズ、会員管理システムにも不正アクセス 38万件超が漏えいか",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-23T23:05:03+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要入力された見出し情報によれば、カインズの会員管理システムへの不正アクセスがあり、38万件を超える情報が漏えいした可能性が報じられた。侵入経路は確認できず、管理者アカウントの侵害、公開機能の弱点、システム連携経路の悪用など、どの経路が使われたかは不明だが、侵入後に閲覧・出力権限を使って情報をまとめて取得された可能性を調べる必要がある。影響件数は大きいもの…",
+      "article_path": "articles/d8fdac0206aac99b.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57152.html"
+    },
+    {
+      "entry_id": "a9820f6df2a90dc4",
+      "title": "「暗号は炭鉱のカナリア」OpenAIアルトマン氏、AI暗号研究の進め方は米政府が決めるべきと表明",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-23T23:00:21+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要見出しから確認できるのは、OpenAIのアルトマン氏が暗号を「炭鉱のカナリア」と位置づけ、AIをめぐる暗号研究の進め方を米政府が決めるべきだと述べた、という点に限られる。この比喩は、暗号領域での能力変化が、より広いAIの安全性や悪用可能性を早期に示す兆候になり得るという問題提起を示唆するが、記事本文や一次発言が提示されていないため、対象技術や政府に求め…",
+      "article_path": "articles/a9820f6df2a90dc4.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57151.html"
+    },
+    {
+      "entry_id": "cb4e6b9819ccfd4e",
+      "title": "Microsoft社長「AIは人間の制御から逃れつつある」 米議会に包括的AI安全法の早期成立を要請",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-23T23:00:18+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要入力で確認できるのはScanNetSecurityの記事見出しのみで、Microsoft社長が「AIは人間の制御から逃れつつある」と警告し、米議会に包括的なAI安全法の早期成立を求めたと報じる。ただし本文と参照先が提示されていないため、発言の前後関係、対象となるAIの種類、制御喪失を示す具体的な事例や技術的根拠は確認できず、見出しの表現だけから実際に制…",
+      "article_path": "articles/cb4e6b9819ccfd4e.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57150.html"
+    },
+    {
+      "entry_id": "44fc5ed91875017f",
+      "title": "WordPress用プラグインYoast SEO Freeに権限チェック欠如の脆弱性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-23T23:00:15+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要ScanNetSecurityの記事見出しは、WordPress用プラグイン「Yoast SEO Free」に権限チェック欠如の脆弱性があると伝えているが、入力には記事本文や一次情報への参照がなく、見出し以上の技術的事実は確認できない。権限確認が欠けた処理では、本来許可されない利用者が特定の要求を送って設定変更などを行える場合がある一方、本件で未認証攻…",
+      "article_path": "articles/44fc5ed91875017f.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57149.html"
+    },
+    {
+      "entry_id": "79cf521419d2e596",
+      "title": "Movable Typeに複数の脆弱性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-23T23:00:13+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要ScanNetSecurityの記事題名から、Movable Typeに複数の脆弱性がある旨が報じられたと分かる。一方、今回の入力には記事本文の要約や参照先がなく、対象バージョン、脆弱性の種類、修正状況は確認できない。そのため、認証なしで遠隔から攻撃できるのか、ログイン後の操作が必要なのか、成立に特定の設定や機能が関係するのかを特定できず、攻撃のしやす…",
+      "article_path": "articles/79cf521419d2e596.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57148.html"
+    },
+    {
+      "entry_id": "ece0e8ae2ed2fc59",
+      "title": "PHPにコマンドインジェクションにつながるおそれのある脆弱性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-23T23:00:10+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要ScanNetSecurityの記事タイトルから確認できるのは、PHPにコマンドインジェクションへつながるおそれのある脆弱性が報じられた点までで、入力情報には記事本文、対象製品・版、CVE、修正情報、参照先が含まれていない。したがって、PHP本体の問題か、PHP製アプリケーションや拡張機能の問題か、また脆弱性の存在や再現条件が一次情報で検証済みかは判断…",
+      "article_path": "articles/ece0e8ae2ed2fc59.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57147.html"
+    },
+    {
+      "entry_id": "307281de3b66c8fd",
+      "title": "Node.js同梱のV8が実装するJSON.parse()にメモリ破損の脆弱性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-23T23:00:07+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要記事題名は、Node.jsに同梱されるV8が実装するJSON.parse()にメモリ破損の脆弱性があると伝えているが、提示情報には本文、CVE、影響バージョン、修正版、悪用事例がなく、脆弱性の性質や範囲は確定できない。攻撃成立の判断では、攻撃者が細工したJSONを対象プロセスのJSON.parse()まで到達させられるかが焦点となるものの、認証の要否や…",
+      "article_path": "articles/307281de3b66c8fd.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57146.html"
+    },
+    {
+      "entry_id": "da1d5b2530c8b121",
+      "title": "Cisco Secure Firewall ASAおよびSecure FTDにヒープベースのバッファーオーバーフローの脆弱性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-23T23:00:03+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要ScanNetSecurityは、Cisco Secure Firewall ASAおよびSecure FTDにヒープベースのバッファーオーバーフロー脆弱性があると報じているが、提供された情報は見出しのみで、対象機能や影響範囲は確認できない。一般にこの種の欠陥は、攻撃者が対象機能に処理させる入力を細工してメモリー破壊を起こすもので、実際の攻撃経路や認証…",
+      "article_path": "articles/da1d5b2530c8b121.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57145.html"
+    }
+  ]
+}
