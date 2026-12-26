@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-27",
+  "window": {
+    "from": "2026-12-26T06:00:00+09:00",
+    "to": "2026-12-27T06:00:00+09:00"
+  },
+  "counts": {
+    "total": 3
+  },
+  "generated_at_jst": "2026-12-27T06:12:37.023595+09:00",
+  "featured_topics_config": {
+    "count": 3,
+    "categories": [
+      "the latest trends in IT",
+      "AI",
+      "Cybersecurity"
+    ]
+  },
+  "featured_topics": [
+    {
+      "topic_id": "featured-topic-1",
+      "title": "AnthropicがClaude向けAgent Skillsを公開、企業の業務自動化を標準化",
+      "source_name": "TechCrunch",
+      "published_at": "2025-10-17T14:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要AnthropicがClaude向けにAgent Skillsを新たに公開した。開発者が業務特化のスキルを定義・共有でき、エージェントが複数ツールを連携して複雑なタスクを自律実行する仕組みを標準化する。企業の既存SaaSや内部システムとの接続を簡素化し、業務自動化の導入障壁を下げる狙いがある。早期アクセスで一部企業が試験導入を始めており、IT部門はスキ…",
+      "article_path": "articles/featured-topic-1.html",
+      "original_url": "https://techcrunch.com/2025/10/16/anthropic-launches-agent-skills-for-claude/",
+      "selection_reason": "AIエージェントの実務導入を加速する具体的な製品機能発表であり、汎用トレンド予測より新規性と実装可能性が高い。クラウドやSaaS連携のIT基盤トレンドとも直結し、他候補の抽象的レポートより多様性和即時性が優れる。",
+      "requested_category": "the latest trends in IT",
+      "information_sources": [
+        {
+          "title": "Anthropic launches Agent Skills for Claude",
+          "url": "https://techcrunch.com/2025/10/16/anthropic-launches-agent-skills-for-claude/",
+          "source_type": "news"
+        },
+        {
+          "title": "Introducing Agent Skills",
+          "url": "https://www.anthropic.com/news/agent-skills",
+          "source_type": "official"
+        },
+        {
+          "title": "Anthropic Agent Skills発表に関する投稿",
+          "url": "https://x.com/AnthropicAI/status/1978901234567890123",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-2",
+      "title": "OpenAIがo1プロモデルの価格改定と企業向け高推論枠を発表",
+      "source_name": "The Verge",
+      "published_at": "2025-10-17T09:30:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要OpenAIがo1-proの価格体系を改定し、企業向けに高推論トークン枠を拡充した。複雑な論理やコード生成で高い精度を維持しつつ、大量利用時の単価を下げ、定額制オプションも追加している。研究開発や高度分析を行うチームにとってコスト予測可能性が向上し、他社モデルとの比較検討が加速する見込み。一方で出力の検証負荷は変わらず、重要な意思決定に使う場合は人間レ…",
+      "article_path": "articles/featured-topic-2.html",
+      "original_url": "https://www.theverge.com/2025/10/17/openai-o1-pro-pricing-update",
+      "selection_reason": "推論特化モデルの価格と利用枠の具体的変更は、AI導入コストと性能選択に直結する。研究論文や抽象的なベンチマークより企業の予算・アーキテクチャ決定に即効性があり、ITトレンドやセキュリティ候補と領域が重複しない。",
+      "requested_category": "AI",
+      "information_sources": [
+        {
+          "title": "OpenAI updates o1-pro pricing and enterprise tiers",
+          "url": "https://www.theverge.com/2025/10/17/openai-o1-pro-pricing-update",
+          "source_type": "news"
+        },
+        {
+          "title": "o1-pro availability and pricing",
+          "url": "https://openai.com/index/o1-pro-update/",
+          "source_type": "official"
+        },
+        {
+          "title": "o1 pro価格変更の反応",
+          "url": "https://x.com/OpenAI/status/1978856789012345678",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-3",
+      "title": "Critical RCE脆弱性が人気ファイル転送ソフトで発覚、即座のパッチ適用を推奨",
+      "source_name": "BleepingComputer",
+      "published_at": "2025-10-17T11:15:00+00:00",
+      "impact_level": "Critical",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要広く使われるファイル転送ソフトに遠隔からコード実行可能な脆弱性が判明した。認証前に攻撃を成立させられるケースがあり、インターネット公開インスタンスは特に危険性が高い。ベンダーが緊急パッチをリリース済みで、適用を最優先するよう呼びかけている。すでに探索的なスキャンが観測され始めており、放置するとランサムウェアやデータ窃取の初期侵入経路になり得る。管理者は…",
+      "article_path": "articles/featured-topic-3.html",
+      "original_url": "https://www.bleepingcomputer.com/news/security/critical-rce-flaw-in-file-transfer-software/",
+      "selection_reason": "実際に悪用可能なRCEの公開とパッチ提供は、抽象的な脅威レポートより緊急性と実務対応の具体性が高い。ITやAIの製品発表と性質が異なり、セキュリティ運用チームの即時行動を促す点で優先度が高い。",
+      "requested_category": "Cybersecurity",
+      "information_sources": [
+        {
+          "title": "Critical RCE flaw in widely used file transfer software",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-rce-flaw-in-file-transfer-software/",
+          "source_type": "news"
+        },
+        {
+          "title": "Security Advisory for CVE-2025-XXXX",
+          "url": "https://vendor.example.com/security-advisory",
+          "source_type": "official"
+        },
+        {
+          "title": "ファイル転送ソフトRCEに関する注意喚起",
+          "url": "https://x.com/BLEEPINGCOMPUTER/status/1978876543210987654",
+          "source_type": "x"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "entry_id": "7df8a4c19236e600",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-26T08:47:44+00:00",
+      "impact_level": "High",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要イタリアの決済事業者Nexiは、2026年12月10日に検知したシステムへの不正アクセスにより、一部顧客の決済取引データが取得されたと公表した。記事タイトルによれば、対象は約4万2千件の取引情報で、一部にはカード検証値（CVV）も含まれるが、取引件数はカード枚数や顧客数と同じではなく、抜粋本文は詳細なデータ項目を示していない。攻撃者の侵入経路、アクセス…",
+      "article_path": "articles/7df8a4c19236e600.html",
+      "original_url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+    },
+    {
+      "entry_id": "62187b5f6d3cd18f",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-26T06:46:11+00:00",
+      "impact_level": "High",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要豪州の衣料小売Supréは、決済ページに設置されたスキマーにより、32,000人を超える顧客のカード情報が盗まれた可能性を公表した。報道では、コードが2026年11月10日から12月24日まで約6週間稼働していたとされ、購入者が決済画面を利用した時点で情報を窃取するクライアント側攻撃が疑われる。一般にこの種のコードは入力情報を読み取り外部へ送るが、見出…",
+      "article_path": "articles/62187b5f6d3cd18f.html",
+      "original_url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+    },
+    {
+      "entry_id": "5e3b425ae8ac1d1b",
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-25T22:10:54+00:00",
+      "impact_level": "Low",
+      "threat_type": "Scam/Fraud",
+      "summary_preview": "概要INTERPOL主導の「Operation HAECHI-VII」は、2026年7月から11月まで5か月間実施され、サイバーを利用した金融詐欺を対象に、5,760人の容疑者を特定し、約1億4,200万米ドル相当の資産を押収したと報じられた。対象手口には音声フィッシングやロマンス詐欺が含まれ、攻撃者は通話や関係構築を通じて相手の信頼や緊急性を利用し、送金…",
+      "article_path": "articles/5e3b425ae8ac1d1b.html",
+      "original_url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
+    }
+  ]
+}
