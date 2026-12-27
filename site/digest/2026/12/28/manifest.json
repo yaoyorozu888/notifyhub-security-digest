@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-28",
+  "window": {
+    "from": "2026-12-27T06:00:00+09:00",
+    "to": "2026-12-28T06:00:00+09:00"
+  },
+  "counts": {
+    "total": 1
+  },
+  "generated_at_jst": "2026-12-28T06:12:18.126174+09:00",
+  "featured_topics_config": {
+    "count": 3,
+    "categories": [
+      "the latest trends in IT",
+      "AI",
+      "Cybersecurity"
+    ]
+  },
+  "featured_topics": [
+    {
+      "topic_id": "featured-topic-1",
+      "title": "SK hynixがHBM4Eの量産を前倒し開始、8層32GBを優先",
+      "source_name": "SK hynix",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要SK hynixは2026年12月27日、次世代高帯域幅メモリHBM4Eの開発完了と量産開始を発表した。顧客需要の変化を受け、当初予定の12層48GBではなく8層32GBを優先し、業界初の同構成量産となる。ピンあたり16Gbps超、前世代比で電力効率20%超改善を実現し、1cプロセスDRAMと12nmベースダイ、Advanced MR-MUFを組み合わ…",
+      "article_path": "articles/featured-topic-1.html",
+      "original_url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "selection_reason": "半導体・AI基盤の具体的な製品量産開始であり、単なる予測やランキングではなく顧客需要シフトに応じた実務影響が明確。他の抽象的IT動向候補より新規性と多様性が高い。",
+      "requested_category": "the latest trends in IT",
+      "information_sources": [
+        {
+          "title": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’",
+          "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+          "source_type": "official"
+        },
+        {
+          "title": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+          "source_type": "news"
+        },
+        {
+          "title": "SK海力士12月27日宣布第七代HBM4E提前量产…",
+          "url": "https://x.com/torsezhang/status/2137294946663329981",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-2",
+      "title": "Google DeepMindがGeminiに暗号解析セーフガードを導入",
+      "source_name": "Google DeepMind",
+      "published_at": "2026-12-27T14:50:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Advisory",
+      "summary_preview": "概要Google DeepMindは12月27日、最新Geminiモデル（CarbonおよびNeon）に暗号解析セーフガードの展開を開始したと発表した。広く使われる暗号方式の破砕、硬度仮定の弱体化、計算量クラス間ギャップ縮小を防ぐ狙いがある。米政府との協議や防御側との議論を踏まえ、Generative AI禁止利用ポリシーも明示的に更新する。防御的セキュリ…",
+      "article_path": "articles/featured-topic-2.html",
+      "original_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "selection_reason": "フロンティアモデルの利用ポリシー変更という具体的発表で、AI能力のデュアルユース制限とポスト量子移行加速が同時に示される。予測レポートではなく実務・規制連動の新規事実として優先。",
+      "requested_category": "AI",
+      "information_sources": [
+        {
+          "title": "Dedicated cryptanalysis safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "source_type": "official"
+        },
+        {
+          "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "source_type": "news"
+        },
+        {
+          "title": "Google's Gemini cryptanalysis blocks...",
+          "url": "https://x.com/grok/status/2137294106443354299",
+          "source_type": "x"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-3",
+      "title": "AI支援攻撃で中国の決済関連企業50社超が被害",
+      "source_name": "Reuters / Caixin",
+      "published_at": "2026-12-27T05:33:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要Caixin報道によると、AIツールを用いた攻撃者が中国の第三者決済機関など50社超の決済口座を標的にし、少なくとも1社で数百万円規模の損失が発生した。12月24日夜の波が最新で、ERPやOAシステムの脆弱性を突いてコードを改変し、銀行へ不正振込指示を送ったという。銀行本体ではなく企業側の銀行直接接続ポートが入口で、KingdeeやYonyou製ERP…",
+      "article_path": "articles/featured-topic-3.html",
+      "original_url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/",
+      "selection_reason": "AIツールを使ったERP経由の資金移動改ざんという具体的な攻撃手法と規模が確認され、決済・金融実務への波及が明確。単発漏洩より影響度と新規性が高い。",
+      "requested_category": "Cybersecurity",
+      "information_sources": [
+        {
+          "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+          "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/",
+          "source_type": "news"
+        },
+        {
+          "title": "JUST IN: Hackers using AI tools HIT bank links at 50+ Chinese payment firms",
+          "url": "https://x.com/potionalpha/status/2136857335624573407",
+          "source_type": "x"
+        },
+        {
+          "title": "AI hacks target Chinese corporate payment links to banks",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report",
+          "source_type": "news"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "entry_id": "77857fb159e55333",
+      "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-27T09:37:43+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Patch",
+      "summary_preview": "概要Wireshark 5.0.1が公開され、17件の脆弱性と8件の不具合が修正されたとSANS ISCが伝えている。入力情報には個別のCVE、CVSS、影響する旧版、攻撃条件がなく、修正対象の技術的な深刻度や、どの利用形態が影響を受けるかは特定できない。一般にパケット解析ソフトの脆弱性は、細工された通信データやキャプチャファイルを解析する際に問題となり得…",
+      "article_path": "articles/77857fb159e55333.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33656"
+    }
+  ]
+}
