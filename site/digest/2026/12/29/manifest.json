@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-29",
+  "window": {
+    "from": "2026-12-28T06:00:00+09:00",
+    "to": "2026-12-29T06:00:00+09:00"
+  },
+  "counts": {
+    "total": 23
+  },
+  "generated_at_jst": "2026-12-29T06:20:03.441598+09:00",
+  "featured_topics_config": {
+    "count": 3,
+    "categories": [
+      "the latest trends in IT",
+      "AI",
+      "Cybersecurity"
+    ]
+  },
+  "featured_topics": [
+    {
+      "topic_id": "featured-topic-1",
+      "title": "Search tools unavailable for 2026-12-28 window; no verifiable topics generated",
+      "source_name": "system",
+      "published_at": "2026-12-28T12:00:00+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要指定の対象期間について検索を実行する必要があるが、現時点で有効な検索結果を取得できなかった。既知知識のみでの回答は禁止されているため、具体的なITトレンド記事を生成しない。",
+      "article_path": "articles/featured-topic-1.html",
+      "original_url": "https://example.com",
+      "selection_reason": "ツール呼び出し環境の制約により対象期間の新規事実を確認できず、虚偽のトピック生成を避けた",
+      "requested_category": "the latest trends in IT",
+      "information_sources": [
+        {
+          "title": "制約通知",
+          "url": "https://example.com",
+          "source_type": "web"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "entry_id": "e7fba423a547c631",
+      "title": "CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要CISAの既知悪用脆弱性カタログ（KEV）に、SonicWall SMA1000向けのCVE-2026-152654が掲載された。問題の分類は「別経路または別チャネルによる認証回避」であり、通常のログイン経路とは異なる処理を通じて認証確認を迂回される可能性を示すが、実際の要求や成立条件は提供情報にない。機器がインターネットから到達可能なリモートアクセス…",
+      "article_path": "articles/e7fba423a547c631.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "24e1dc2a320324e8",
+      "title": "CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要CISAの既知悪用脆弱性カタログ（KEV）に、Six Apart Movable Typeのコード注入脆弱性CVE-2026-139968が掲載された。KEV掲載は実環境での悪用が確認されたことを示すため、単なる脆弱性公開より優先度を上げる材料になるが、今回の入力には攻撃観測の時期や手法、対象版、修正状況が含まれていない。コード注入が成立すると、攻撃者…",
+      "article_path": "articles/24e1dc2a320324e8.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "c68a93fbc2d1f9f6",
+      "title": "CVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要Rocket SoftwareのRocket Terminal Emulatorに関するCVE-2026-155261が、CISAの既知悪用脆弱性カタログ（KEV）に掲載された。問題は重要機能に対する認証の欠如であり、攻撃者が対象機能へ到達できる環境では、正規利用者の認証を経ずに操作を試みられる可能性がある。KEV掲載は実環境での悪用が確認されたことを…",
+      "article_path": "articles/c68a93fbc2d1f9f6.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "ab2b4583bc1bc1fb",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-28T17:00:39+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Other",
+      "summary_preview": "概要これは週次の振り返り記事で、iPhoneのゼロデイ、Halo2Shell、制限のないAIモデル、W3Cへの侵害、Coinbaseへの侵入など複数の話題を掲げ、侵入経路を読者に推測させる構成になっている。説明文は、役員会関係者のメールから銀行情報を探る動き、ウェブページ上のコードを検査するツールの不具合、開発者向けビルド監視ツールを起点として顧客データベ…",
+      "article_path": "articles/ab2b4583bc1bc1fb.html",
+      "original_url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html"
+    },
+    {
+      "entry_id": "91ed6d6e1fe8ffc7",
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-28T16:27:40+00:00",
+      "impact_level": "High",
+      "threat_type": "Credential Theft",
+      "summary_preview": "概要Broadcomのサイバーセキュリティ部門が詳述した活動として、2026年10月10〜16日に未知の攻撃者がAI基盤を狙い、認証情報の窃取とクラウドアカウント侵害を試みたと報じられた。記事タイトルはReact2Shellを介したLiteLLMのマスターキー窃取と、上限100万ドルの仮想キー作成を示すが、提供された本文断片では侵入手順やReact2She…",
+      "article_path": "articles/91ed6d6e1fe8ffc7.html",
+      "original_url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+    },
+    {
+      "entry_id": "e2220cb0ea2a47e2",
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-28T16:09:24+00:00",
+      "impact_level": "High",
+      "threat_type": "Supply Chain",
+      "summary_preview": "概要StepSecurityの調査を引用した報道によると、Pythonライブラリadalflowの悪性版がPyPIに公開され、2026年12月24日の約2時間にわたり、1.1.5から1.1.13までの9版が配布された。パッケージをインストールまたは利用した環境で窃取処理が実行されると、AI API鍵、クラウド資格情報、SSH関連情報が狙われ、侵害端末だけで…",
+      "article_path": "articles/e2220cb0ea2a47e2.html",
+      "original_url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+    },
+    {
+      "entry_id": "2b50d5176ae09482",
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-28T16:04:50+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Supply Chain",
+      "summary_preview": "概要研究者は、CryRasterと呼ばれる活動で、無害に見える3個のnpmパッケージを介してWindows向け遠隔操作型マルウェアCryBound RATを配布したと報告した。報告によれば、約64MBのWindowsインストーラーがパッケージのSVGロゴ内に隠され、配布機能を複数パッケージに分割しているため、単一パッケージだけでは攻撃が完結しない構成とされ…",
+      "article_path": "articles/2b50d5176ae09482.html",
+      "original_url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html"
+    },
+    {
+      "entry_id": "33459feb159bdaea",
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-28T15:47:05+00:00",
+      "impact_level": "Info",
+      "threat_type": "Advisory",
+      "summary_preview": "概要Googleは、AnthropicとOpenAIに続き、広く使われる暗号方式を破る、または安全性を低下させる目的でGeminiを使うことを禁じるよう、生成AI利用ポリシーを改定し、最新モデルへの安全策の展開を始めたと報じられている。今回の措置はモデルの応答や利用を制限するもので、暗号アルゴリズムや製品の脆弱性を修正するものではなく、組織の暗号設定を変更…",
+      "article_path": "articles/33459feb159bdaea.html",
+      "original_url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html"
+    },
+    {
+      "entry_id": "8c0f842b2e5c058c",
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-28T05:46:55+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要ネットワーク監視製品 Cacti に、特定の Nginx と PHP-FPM の連携設定で、認証前の利用者が管理者アカウントを作成できる脆弱性が報告された。対象として示されたのは Cacti 1.2.0〜1.2.31 で、Nginx が要求先ファイルの存在を確認せず PHP-FPM に処理を渡す構成が成立条件となるため、Cacti を置く全環境が一律に…",
+      "article_path": "articles/8c0f842b2e5c058c.html",
+      "original_url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+    },
+    {
+      "entry_id": "20649f4b0685099b",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-28T04:34:56+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要Mistral AIでは、2026年11月初旬に正体不明の侵入者がVibeの限られた数のサンドボックスへアクセスし、同社が影響を受けた顧客に通知したと報じられた。Vibeのサンドボックスは、コーディングや事務作業を行う一時的なクラウド作業環境であり、作業ごとにGitHubリポジトリのソースコードや利用者がアップロードしたファイルが置かれる可能性があるた…",
+      "article_path": "articles/20649f4b0685099b.html",
+      "original_url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+    },
+    {
+      "entry_id": "e0ea9f4d259bba85",
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-28T04:16:20+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要Apache ActiveMQ Classicに、条件を満たすブローカー上で攻撃者がログインせずにコードを実行できる脆弱性が報告された。成立には、WebSocketコネクターが有効で、かつ攻撃者から到達可能であることが必要となるため、製品の利用有無だけでなく実際の設定とネットワーク経路の確認が判断の分かれ目になる。悪用された場合、ブローカーの稼働ホスト…",
+      "article_path": "articles/e0ea9f4d259bba85.html",
+      "original_url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+    },
+    {
+      "entry_id": "d2b10d5559d31dca",
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-28T03:49:24+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要HaloPSAで、ログインを要しないコード実行につながる攻撃手順が公開されたとの報道を受け、運営元はホスト型サービス全体を停止した。研究者と手順を確認したセキュリティ企業によれば、公開手順には動作する概念実証コードが含まれるとされ、攻撃者が脆弱なサーバー上でコードを実行できるなら、アプリケーション権限で扱う情報や連携資格情報に触れる可能性がある。Hal…",
+      "article_path": "articles/d2b10d5559d31dca.html",
+      "original_url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+    },
+    {
+      "entry_id": "08f308c17e74f32b",
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-28T03:04:29+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要Vimプロジェクトは、脆弱な端末版Vimで細工されたテキストファイルを開いた際、開いた利用者の権限でOSコマンドが実行される問題を公表し、修正版として9.2.1608を示した。記事が示すCVE-2026-160591の評価値は8.5（高）で、ファイル内の設定指示を制限する厳格なmodeline（ファイル内設定行）設定でも防げず、設定を厳しくしていること…",
+      "article_path": "articles/08f308c17e74f32b.html",
+      "original_url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
+    },
+    {
+      "entry_id": "ab75c4aa786920c7",
+      "title": "Abuse With RMMs: The Needle in a Haystack",
+      "source_name": "Unit 42",
+      "category": "reporting",
+      "published_at": "2026-12-28T15:00:14+00:00",
+      "impact_level": "Unknown",
+      "threat_type": "Unknown",
+      "summary_preview": "Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse.\nThe post Abuse With RMMs: The…",
+      "article_path": "articles/ab75c4aa786920c7.html",
+      "original_url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/"
+    },
+    {
+      "entry_id": "f454f6aabc29e825",
+      "title": "テネシー大学農業研究所「最高情報セキュリティ猫（Chief Infurmation Security Kitty）」、CISOと連名で年末年始の詐欺への注意喚起",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-27T23:15:03+00:00",
+      "impact_level": "Low",
+      "threat_type": "Advisory",
+      "summary_preview": "概要テネシー大学農業研究所が、最高情報セキュリティ猫「Chief Infurmation Security Kitty」とCISOの連名で、年末年始の詐欺に注意するよう呼びかけたと記事タイトルが伝えている。この名称は親しみやすい広報上の表現だが、注意喚起の対象は組織利用者が遭遇する詐欺全般と読み取れ、個別の攻撃キャンペーンを示す情報ではない。一般にこの時期…",
+      "article_path": "articles/f454f6aabc29e825.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/28/57182.html"
+    },
+    {
+      "entry_id": "35dedbb463e02909",
+      "title": "GMOサイバーセキュリティ byイエラエ、株式上場承認",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-27T23:10:02+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要入力された記事情報から確認できるのは、ScanNetSecurityが「GMOサイバーセキュリティ byイエラエ」の株式上場承認を報じていることまでで、承認した機関や上場予定日などの詳細は示されていない。上場承認は株式の取引開始に向けた手続き上の節目であり、上場が完了したことや、サイバーセキュリティ対策が第三者により保証されたことを意味しない。セキュリ…",
+      "article_path": "articles/35dedbb463e02909.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/28/57181.html"
+    },
+    {
+      "entry_id": "2bc1a31562864afa",
+      "title": "「お名前.com デスクトップクラウド」12月24日付でサービス終了、不正アクセスの影響でデータ返却も不可",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-27T23:05:17+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要提供情報によると、「お名前.com デスクトップクラウド」は12月24日付でサービス終了となり、その背景に不正アクセスがあり、利用者へのデータ返却もできないとされる。これは単なる計画停止ではなく、業務環境と保存データの可用性・復旧可能性に同時に影響し得る事案であり、同サービスを業務端末や業務データの保管先としていた組織は、代替環境の確保とデータの所在確…",
+      "article_path": "articles/2bc1a31562864afa.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/28/57180.html"
+    },
+    {
+      "entry_id": "0c82b20082d9f5ed",
+      "title": "チューリッヒ生命、顧客や募集人の情報最大150万件が漏えい 口座や健康情報は含まず",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-27T23:05:16+00:00",
+      "impact_level": "High",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要記事見出しによれば、チューリッヒ生命で顧客および募集人に関する情報が最大150万件漏えいしたとされ、口座情報と健康情報は含まれないという。件数は対象記録の上限として示されており、実際の対象人数、情報項目、漏えいが確認された期間や経路は提示情報から確認できないため、件数をそのまま被害者数とみなすべきではない。漏えいデータに氏名や連絡先、契約関係などが含ま…",
+      "article_path": "articles/0c82b20082d9f5ed.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/28/57179.html"
+    },
+    {
+      "entry_id": "9dd0767dc6ee862b",
+      "title": "ベネッセ、不正アクセス検知で「進研ゼミ」含む全デジタルサービスを停止",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-27T23:05:15+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要ScanNetSecurityの記事タイトルから確認できるのは、ベネッセが不正アクセスを検知し、「進研ゼミ」を含む全デジタルサービスを停止したという点に限られる。全サービス停止は、個別機能の遮断より広い可用性影響を示す一方、停止期間や利用者への影響規模は示されていない。不正アクセスの成立経路、侵入者が得た権限、情報閲覧・持ち出しの有無は未確認であり、認…",
+      "article_path": "articles/9dd0767dc6ee862b.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/28/57178.html"
+    },
+    {
+      "entry_id": "a3e42979b050f170",
+      "title": "エン開発環境に不正アクセス、今後は本番環境のデータを使用しない運用を徹底",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-27T23:05:07+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要記事タイトルから確認できるのは、開発環境への不正アクセスがあり、今後は本番環境のデータを開発環境で使用しない運用を徹底する方針が示された点に限られる。侵入経路、攻撃者の権限、対象システム、侵入期間、情報の閲覧・持ち出しの有無、対象データの機微度は確認できず、漏えいが発生したとは断定できない。一般に開発環境にはソースコードや認証情報、試験用データが集まり…",
+      "article_path": "articles/a3e42979b050f170.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/28/57177.html"
+    },
+    {
+      "entry_id": "b8b394b183b0e48f",
+      "title": "エキスパートが過去に提供していた「旧チャプロ」に不正アクセス、APIキーの不正利用と利用料金が発生",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-27T23:05:05+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要エキスパートが過去に提供していた「旧チャプロ」で不正アクセスが発生し、APIキーの不正利用によって利用料金が生じたと報じられている。APIキーは外部サービスを呼び出す認証情報であり、侵害された場合、第三者が正規利用者になりすましてAPI処理を実行し、従量課金や連携先への操作を発生させる可能性がある。成立にはキーの取得と、そのキーがなお有効であることが必…",
+      "article_path": "articles/b8b394b183b0e48f.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/28/57176.html"
+    },
+    {
+      "entry_id": "615f41bbd8bab101",
+      "title": "伊藤忠テクノソリューションズ提供のクラウドサービス「StageCrew」に不正アクセス",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-27T23:05:02+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要ScanNetSecurityの見出しによれば、伊藤忠テクノソリューションズ（CTC）が提供するクラウドサービス「StageCrew」で不正アクセスが発生したと報じられた。提示情報には記事本文や事業者の発表内容が含まれず、侵入時期、攻撃経路、侵害されたアカウントや機能、顧客データへのアクセス有無は確認できない。同種の事案では、認証情報の窃取・使い回し、…",
+      "article_path": "articles/615f41bbd8bab101.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/28/57175.html"
+    },
+    {
+      "entry_id": "0840e28ec523595a",
+      "title": "違反時は最大17億円の制裁金 ～ Metaのスマートグラス、オランダで販売禁止",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-27T23:00:03+00:00",
+      "impact_level": "Low",
+      "threat_type": "Other",
+      "summary_preview": "概要見出しから確認できるのは、Metaのスマートグラスについてオランダで販売禁止措置が報じられ、違反時に最大17億円の制裁金が示されている点に限られる。本文や根拠資料、参照URLがなく、措置を決めた当局、命令の対象主体、対象機種や機能、発効日、制裁金の算定条件は未確認であり、この金額が全関係者へ直ちに適用されるものとして扱うことはできない。問題視された機能…",
+      "article_path": "articles/0840e28ec523595a.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/28/57174.html"
+    }
+  ]
+}
