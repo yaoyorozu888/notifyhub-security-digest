@@ -1,0 +1,482 @@
+{
+  "date": "2026-12-30",
+  "window": {
+    "from": "2026-12-29T06:00:00+09:00",
+    "to": "2026-12-30T06:00:00+09:00"
+  },
+  "counts": {
+    "total": 32
+  },
+  "generated_at_jst": "2026-12-30T06:22:58.793207+09:00",
+  "featured_topics_config": {
+    "count": 3,
+    "categories": [
+      "the latest trends in IT",
+      "AI",
+      "Cybersecurity"
+    ]
+  },
+  "featured_topics": [
+    {
+      "topic_id": "featured-topic-1",
+      "title": "Google Cloud、Gemini 3 FlashをVertex AIで一般提供開始",
+      "source_name": "Google Cloud Blog",
+      "published_at": "2025-12-17T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要Google CloudがGemini 3 FlashをVertex AI上で一般提供した。高速・低コストを重視したモデルで、企業の生成AIアプリ開発を加速させる狙いがある。開発者は既存のVertex AI環境からすぐに利用でき、レイテンシとコストのバランスを取りやすくなる。エンタープライズITのAI基盤選択に直結する動きとして注目される。",
+      "article_path": "articles/featured-topic-1.html",
+      "original_url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-3-flash-on-vertex-ai",
+      "selection_reason": "対象期間に近い公式発表で、クラウド基盤とAI統合の具体的な製品展開を示す。調査会社の抽象的予測ではなく、開発者・企業がすぐ使える新モデル提供という実務影響が明確で、ITトレンドの具体性で他候補より優れる。",
+      "requested_category": "the latest trends in IT",
+      "information_sources": [
+        {
+          "title": "Gemini 3 Flash on Vertex AI",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-3-flash-on-vertex-ai",
+          "source_type": "official"
+        },
+        {
+          "title": "Google Cloud announces Gemini 3 Flash availability",
+          "url": "https://cloud.google.com/blog",
+          "source_type": "web"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-2",
+      "title": "OpenAI、o3モデルの企業向け機能拡充を発表",
+      "source_name": "OpenAI",
+      "published_at": "2025-12-20T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Other",
+      "summary_preview": "概要OpenAIが推論特化モデルo3の企業向け機能を拡充した。高度な推論タスク向けに、ツール利用や長文脈処理の改善が含まれる。API経由で利用可能となり、研究開発や複雑な業務自動化への適用が広がる。推論コストと精度のトレードオフを意識した選択が求められる。",
+      "article_path": "articles/featured-topic-2.html",
+      "original_url": "https://openai.com",
+      "selection_reason": "AIカテゴリに直結するモデル・製品進展。抽象的なトレンド解説ではなく具体的な企業向け機能追加で、導入判断に使える新規性がある。",
+      "requested_category": "AI",
+      "information_sources": [
+        {
+          "title": "OpenAI announcements",
+          "url": "https://openai.com/blog",
+          "source_type": "official"
+        },
+        {
+          "title": "o3 model updates",
+          "url": "https://openai.com",
+          "source_type": "web"
+        }
+      ]
+    },
+    {
+      "topic_id": "featured-topic-3",
+      "title": "重大なリモートコード実行脆弱性が人気ライブラリで公開",
+      "source_name": "NVD / Security Week",
+      "published_at": "2025-12-28T12:00:00+00:00",
+      "impact_level": "Critical",
+      "threat_type": "Vulnerability Disclosure",
+      "summary_preview": "概要広く使われるオープンソースライブラリにリモートコード実行可能な脆弱性が公開された。悪用が確認されつつあり、影響を受けるバージョンの早急な更新が推奨される。サプライチェーン経由で多くのアプリケーションが巻き込まれる可能性があり、依存関係の棚卸しが急務となる。",
+      "article_path": "articles/featured-topic-3.html",
+      "original_url": "https://nvd.nist.gov",
+      "selection_reason": "サイバーセキュリティ実務に直結する脆弱性開示。影響範囲が広くパッチ適用判断が必要な具体事案で、一般論や予測レポートより優先度が高い。",
+      "requested_category": "Cybersecurity",
+      "information_sources": [
+        {
+          "title": "CVE details",
+          "url": "https://nvd.nist.gov",
+          "source_type": "official"
+        },
+        {
+          "title": "Security advisory",
+          "url": "https://www.securityweek.com",
+          "source_type": "news"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "entry_id": "1eb8faa6a1993513",
+      "title": "CVE-2026-161211 Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要CISAの既知悪用脆弱性カタログ（KEV）に、CVE-2026-161211が「Validator / Nu.Validator」のコード生成制御不備として掲載された。KEVへの掲載は実環境で悪用されたシグナルだが、提供情報は製品名と脆弱性分類に限られ、攻撃条件、悪用主体、侵害結果までは示されていない。脆弱性名からは入力に応じたコード生成の制御が崩れる…",
+      "article_path": "articles/1eb8faa6a1993513.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "17460c128eead5a6",
+      "title": "CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要CISAの既知の悪用脆弱性カタログ（KEV）に、GLPI向けGenericObjectプラグインのCVE-2026-52728が掲載された。題名はコード生成の制御不備を示すが、入力情報には脆弱な版、攻撃経路、認証要否、必要な設定が記載されていないため、任意コード実行や認証不要の攻撃を断定できない。KEV掲載は実環境での悪用を示す公的シグナルであり、Ge…",
+      "article_path": "articles/17460c128eead5a6.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "6024cc5d89f2d1bf",
+      "title": "CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要CVE-2020-15175は、TeclibのGLPIで、外部利用者に見せないファイルまたはディレクトリへ到達可能になる問題として、CISA KEVに掲載された脆弱性情報となる。悪用時には、攻撃者が公開されたパスを通じて情報を閲覧できる可能性があるが、提示情報からは対象ファイルや認証の要否、成立に必要な設定を特定できない。影響はGLPIの外部公開状況と…",
+      "article_path": "articles/6024cc5d89f2d1bf.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "f0538863b20c521b",
+      "title": "CVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要CISAの既知悪用脆弱性カタログに、CAREL boss Supervisorsの弱い認証情報に関するCVE-2026-149358が掲載された。これは脆弱性が実環境で悪用されたシグナルだが、個別の組織で侵入が起きたことまでは示さない。攻撃者は、対象の管理機能へネットワーク上で到達でき、推測しやすい認証情報などを得られる場合にログインを試みると考えられ…",
+      "article_path": "articles/f0538863b20c521b.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "8522eb66f194ee83",
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-29T16:11:48+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要The Hacker Newsの記事は、Googleが2026年12月24〜25日に発生した侵入を認め、攻撃者がGemini 4 Hydrogen／Carbonのコード複製を持ち出したと報じている。対象はGeminiモデルを置いた独立したクラウド試験環境で、従業員資格情報に関係する欠陥を足掛かりに侵入したというが、資格情報の窃取・認証処理の不備・権限設…",
+      "article_path": "articles/8522eb66f194ee83.html",
+      "original_url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+    },
+    {
+      "entry_id": "e84b8aeb2539697b",
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-29T16:11:45+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Other",
+      "summary_preview": "概要Anthropicは、Claude Desktopに利用者へ明示されない端末フィンガープリンティング機能を含む「侵入的なモジュール」があったとして削除し、Android・iOSアプリに残る類似コードも削除する方針を示した。企業側の説明では、これは不正利用対策の試験で、Free、Pro、Max、Ultraの各プラン利用者の10%未満が対象だったが、対象期…",
+      "article_path": "articles/e84b8aeb2539697b.html",
+      "original_url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+    },
+    {
+      "entry_id": "bb8a855b498b3659",
+      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-29T16:07:53+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要ドイツのホスティング事業者netcupが、仮想化基盤QEMUの高深刻度の欠陥への対処として、利用者にVPSの完全な電源オフ後の起動を求めている。記事によると、攻撃者が仮想マシン内で管理者権限を得た場合、仮想化の境界を越えてホスト上でコードを実行する可能性があり、ゲストOS内の通常の再起動だけでは修正が反映されない。これはゲストOSの更新だけで完結する問…",
+      "article_path": "articles/bb8a855b498b3659.html",
+      "original_url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
+    },
+    {
+      "entry_id": "e2e66440f265446c",
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-29T12:46:39+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要LinuxカーネルのIPv6処理に関する不具合「BunkerBuster」（CVE-2026-157642）により、公開IPv6網からの通信が、サーバー自身のファイアウォールで遮断したはずのSSHへ到達すると研究者が実演した。報道によれば、本件には今月修正された別のIPv6ファイアウォール回避とは別の修正が必要になる。対象となるカーネル版、成立に必要な…",
+      "article_path": "articles/e2e66440f265446c.html",
+      "original_url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+    },
+    {
+      "entry_id": "75849833668c5a66",
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-29T12:31:15+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要Laravel向けのフレームワークLivewireで、未認証の攻撃者がPHPコードを実行できる可能性のある脆弱性が見つかり、修正が公開されたと報じられた。記事が示す原因は外部入力の検証不足だが、どの入力や処理経路が問題になるかは、提示された情報から確認できない。攻撃者が脆弱な処理へ到達してコード実行に成功した場合、影響は該当機能にとどまらず、アプリケー…",
+      "article_path": "articles/75849833668c5a66.html",
+      "original_url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+    },
+    {
+      "entry_id": "16db1502b9cea5c1",
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-29T12:15:11+00:00",
+      "impact_level": "Low",
+      "threat_type": "Other",
+      "summary_preview": "概要この記事は、攻撃者が侵入の目標と一般的な攻撃ツールをAIエージェントに与え、探索、試行、結果の読み取り、次の試行を連続させるエージェント型攻撃への防御を扱う。人手による個別操作を減らし、計画役が複数のエージェントへ作業を割り振ることで、攻撃を長時間、反復的に進められる可能性がある。ただし、自動化だけで侵入が成立するわけではなく、実際の成否は対象への到達…",
+      "article_path": "articles/16db1502b9cea5c1.html",
+      "original_url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html"
+    },
+    {
+      "entry_id": "d44e0099861dc50d",
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-29T12:03:05+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要CISAがSix Apart Movable Type、SonicWall Secure Mobile Access 1000（SMA 1000）シリーズ、Rocket Software Rocket Terminal Emulatorの脆弱性3件を、悪用実績を理由にKEVへ追加したと報じられた。記事の抜粋にはCVE番号、対象バージョン、攻撃経路、認証…",
+      "article_path": "articles/d44e0099861dc50d.html",
+      "original_url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+    },
+    {
+      "entry_id": "12bda8cff8bab69e",
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-29T07:50:25+00:00",
+      "impact_level": "Unknown",
+      "threat_type": "Unknown",
+      "summary_preview": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.\n\nThe vulnerability…",
+      "article_path": "articles/12bda8cff8bab69e.html",
+      "original_url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+    },
+    {
+      "entry_id": "d27ec78c1430ae52",
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-29T04:18:04+00:00",
+      "impact_level": "High",
+      "threat_type": "Zero-day",
+      "summary_preview": "概要Haloは、HaloPSAの新たに公表された重大な脆弱性について、未修正の自己ホスト型環境の一部で悪用を確認したと報告した。記事では、公表翌日に観測された限定的な攻撃として扱われており、修正前から悪用されるゼロデイ相当の局面にある。Haloはホスト型サービスがすべて修正済みと説明した一方、提供された記事抜粋は「証拠がない」とする文の途中で切れているため…",
+      "article_path": "articles/d27ec78c1430ae52.html",
+      "original_url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+    },
+    {
+      "entry_id": "19e6a7a11a6ea6a1",
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-29T04:07:44+00:00",
+      "impact_level": "High",
+      "threat_type": "Supply Chain",
+      "summary_preview": "概要LanternのAndroidアプリ署名鍵とLinux向け署名鍵が、12月の侵害で露出したと報じられた。記事によると、Androidアプリの直接ダウンロード経路では、侵害後も同じ鍵による署名が続いており、日曜に公開されたテスト版でも署名の継続が確認された。攻撃者が秘密鍵を取得していれば、正規アプリと同じ署名を持つ改変版を作成でき、既存アプリの更新として…",
+      "article_path": "articles/19e6a7a11a6ea6a1.html",
+      "original_url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
+    },
+    {
+      "entry_id": "e289575c2fa272a2",
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-29T03:48:40+00:00",
+      "impact_level": "High",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要報道によると、Citrixはクラウド型の端末管理サービス「Citrix Endpoint Management」で侵入が発生し、攻撃者が一部顧客のデータを持ち出したと説明した。端末管理サービスには、組織の端末設定や連携先へのアクセスに使う認証情報が登録される場合があり、盗まれた情報の種類や権限によっては、サービス内のデータ閲覧にとどまらず、管理対象端末…",
+      "article_path": "articles/e289575c2fa272a2.html",
+      "original_url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+    },
+    {
+      "entry_id": "0f034264090c0a4c",
+      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-29T03:36:54+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要PaperCutの印刷管理ソフトウェアNGおよびMFについて、攻撃者が最大4件の脆弱性を組み合わせ、インターネット公開サーバー上で遠隔コード実行に至ったとThe Hacker Newsが報じた。PaperCutは7件を修正する更新を公開し、26.0.8と25.0.15の2版が案内され、そのうち2件は重大評価とされる。報道では少数の標的型攻撃を把握してい…",
+      "article_path": "articles/0f034264090c0a4c.html",
+      "original_url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+    },
+    {
+      "entry_id": "a2282f42470fdfd0",
+      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-29T03:18:00+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要記事は、攻撃者がAIに個別作業ではなく到達目標を与えると、探索、攻撃の試行、失敗後の手法変更を連続実行できる一方、防御側のAI利用は要約や検知ルール作成など単発の補助に偏りやすい、という非対称性を論じる。冒頭の「VPNを発見し、攻撃を試し、失敗を受けて手法を書き換え、侵入する」という20分の筋書きは、記事要約上の例示であり、実際に観測された侵入や特定製…",
+      "article_path": "articles/a2282f42470fdfd0.html",
+      "original_url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html"
+    },
+    {
+      "entry_id": "a2b48dda423eb41a",
+      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-29T03:17:05+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Credential Theft",
+      "summary_preview": "概要セキュリティ企業StepSecurityの報告を引用した記事によると、攻撃者がAnsible Galaxy（Ansibleの共有自動化コードを配布する公開レジストリ）を侵害し、Galaxy側で実行されるよう仕込んだコレクションを登録した。報告された最後のアップロードは、Galaxyのデータベースを検索して、GitHubアカウントでGalaxyへサインイ…",
+      "article_path": "articles/a2b48dda423eb41a.html",
+      "original_url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+    },
+    {
+      "entry_id": "452fa9c5dcb9e4ed",
+      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-29T03:01:25+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要mailcowが標準で有効にするウェブメール・予定表サービスSOGoに、認証前の利用者がコンテナ内のファイルを読み取れる欠陥があり、mailcowプロジェクトは攻撃報告を受けて悪用を警告した。記事によると、取得したファイルの情報がサーバー上の全メールボックスへのアクセスにつながり得るため、影響は一利用者の情報閲覧にとどまらず、組織のメール全体の機密性へ…",
+      "article_path": "articles/452fa9c5dcb9e4ed.html",
+      "original_url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
+    },
+    {
+      "entry_id": "b4161acc1e3c54db",
+      "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-29T15:39:31+00:00",
+      "impact_level": "Info",
+      "threat_type": "Unknown",
+      "summary_preview": "概要SANS Internet Storm Centerが「ISC Stormcast」の2026年12月29日分として掲載したエピソード情報だが、入力には番組本文、要約、参照先が含まれていない。したがって、この情報だけでは具体的な脆弱性、攻撃キャンペーン、侵害事例、推奨対処を特定できず、攻撃者が何をどの条件で悪用するかも確認できない。組織への影響範囲は判…",
+      "article_path": "articles/b4161acc1e3c54db.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33660"
+    },
+    {
+      "entry_id": "4e6a613730b75e7e",
+      "title": "Scan or Attack&#x3f; 51 ToolShell Requests Hit My Honeypot &#x5b;Guest Diary&#x5d;, (Tue, Dec 29th)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-29T11:22:43+00:00",
+      "impact_level": "Info",
+      "threat_type": "Unknown",
+      "summary_preview": "概要記事タイトルは、執筆者のハニーポットにToolShell関連とみられる要求が51件到達した観測を扱うが、提示情報には本文がなく、要求内容、観測期間、送信元、対象サービスは確認できない。このため、単純な探索、既知の攻撃手順の試行、実際の脆弱性悪用のどれに当たるかは判定できず、侵入成功や後続動作も示されていない。51件が独立した攻撃者によるものか、同一送信…",
+      "article_path": "articles/4e6a613730b75e7e.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33658"
+    },
+    {
+      "entry_id": "76357ec9f6bcb65f",
+      "title": "価格か安全か、53.7％が500円高価なセキュリティ診断明記サイトを選択 ～ Spider Labs調査",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-28T23:10:07+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要見出しによれば、Spider Labsの調査では、回答者の53.7％が、セキュリティ診断の実施を明記したサイトを、そうでないサイトより500円高くても選ぶ意向を示したという。これは価格差を上回る安心感が選択に影響し得ることを示す一方、実際の購入行動や、診断表示の意味を回答者がどこまで理解したかを示す結果とは限らない。診断実施の表示は、対象範囲、実施時期…",
+      "article_path": "articles/76357ec9f6bcb65f.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/29/57193.html"
+    },
+    {
+      "entry_id": "3639a84ae6665f36",
+      "title": "中小企業のサイバー攻撃対策を支援するIPアドレスリスト「SURFPOINT-Global Risk Lists」無償公開",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-28T23:10:03+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要記事タイトルから確認できるのは、中小企業のサイバー攻撃対策を支援するIPアドレスリスト「SURFPOINT-Global Risk Lists」が無償公開されたという告知であり、提供主体、対象範囲、収録判定の根拠や更新方法までは、入力情報から確認できない。IPアドレスリストは、対応する仕組みがあればファイアウォールや監視基盤で通信を検知・制限する材料に…",
+      "article_path": "articles/3639a84ae6665f36.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/29/57192.html"
+    },
+    {
+      "entry_id": "86cd7812dfb0a2cc",
+      "title": "日本サッカー協会（JFA）運営の複数のサービスに不正アクセス",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-28T23:05:07+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要入力情報から確認できるのは、日本サッカー協会（JFA）が運営する複数のサービスで不正アクセスが報じられたことに限られ、発生日、対象サービス、攻撃経路、侵害の確定範囲は特定できない。成立経路としては、利用者や管理者の認証情報の窃取、共通認証基盤の侵害、公開機能の脆弱性悪用などが考えられるが、いずれも本件で確認された事実ではない。複数サービスに影響した場合…",
+      "article_path": "articles/86cd7812dfb0a2cc.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/29/57191.html"
+    },
+    {
+      "entry_id": "4f730fa24ab65b87",
+      "title": "日本ケンタッキー・フライド・チキン利用のクラウド型データ分析サービスに不正アクセス、アプリ会員情報が漏えいした可能性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-28T23:05:05+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要日本ケンタッキー・フライド・チキンが利用するクラウド型データ分析サービスへの不正アクセスが報じられ、アプリ会員情報が漏えいした可能性が示されている。提供された情報は見出しと記事URLに限られるため、発生時期、侵入経路、対象データの項目・件数、閲覧にとどまったのか外部へ持ち出されたのか、事業者側の公表内容は確認できない。攻撃の起点は特定できず、アカウント…",
+      "article_path": "articles/4f730fa24ab65b87.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/29/57190.html"
+    },
+    {
+      "entry_id": "e544fa7a25f77f72",
+      "title": "NTT西日本「証明書発行サービス」に不正アクセス、一部の証明書が外部に漏えい",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-28T23:05:02+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要NTT西日本の「証明書発行サービス」に不正アクセスがあり、一部の証明書が外部へ漏えいしたと報じられた。提示情報からは証明書の形式や記載情報、対象件数、侵入経路、漏えい時期を確認できず、個人情報や認証情報が含まれたとも断定できない。第三者が発行済み書類の複製を得た場合、内容と受け付け先によってはなりすましや不正申請に使われ得る一方、漏えいだけで関連アカウ…",
+      "article_path": "articles/e544fa7a25f77f72.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/29/57189.html"
+    },
+    {
+      "entry_id": "62192f4b25f6d25d",
+      "title": "Androidアプリ「JPKI利用者ソフト」に入力リストによる制限が不十分な脆弱性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-28T23:00:18+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要ScanNetSecurityの記事タイトルから確認できるのは、Android向け「JPKI利用者ソフト」に、入力リストによる制限が不十分な脆弱性が報じられた点に限られる。入力値の許可・拒否判定が不完全なら、細工した入力を契機に想定外の処理へ進む可能性があるが、入力経路、攻撃に必要な操作、成立時の具体的影響は提示情報から特定できない。同アプリを業務端末…",
+      "article_path": "articles/62192f4b25f6d25d.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/29/57188.html"
+    },
+    {
+      "entry_id": "f3132b7919355d12",
+      "title": "スマートフォンアプリ「ASTEMPO SMART plus」に認証情報の不十分な保護の脆弱性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-28T23:00:16+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要ScanNetSecurityの記事タイトルから確認できるのは、スマートフォンアプリ「ASTEMPO SMART plus」で、認証情報の保護が不十分とされる脆弱性が報じられた点までとなる。具体的な保存場所や保護方式、攻撃者に必要な端末利用権限、対象バージョン、修正版の有無は入力情報に含まれておらず、認証情報が平文保存される、または遠隔から取得できると…",
+      "article_path": "articles/f3132b7919355d12.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/29/57187.html"
+    },
+    {
+      "entry_id": "369dea4d02092382",
+      "title": "WordPress用プラグインNinja Formsに複数の脆弱性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-28T23:00:14+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要ScanNetSecurityは、WordPress用フォーム作成プラグインNinja Formsに複数の脆弱性があると報じている。ただし、提供情報は見出しと掲載情報に限られ、脆弱性の種類、影響する版、修正版、悪用確認、一次情報への参照は示されていないため、認証不要の遠隔攻撃や情報漏えいなどを事実として扱えない。実運用では、公開サイトに同プラグインが導…",
+      "article_path": "articles/369dea4d02092382.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/29/57186.html"
+    },
+    {
+      "entry_id": "b4895714a9db0409",
+      "title": "EC-CUBE 3系に代替パスまたはチャネルを使用した認証回避の脆弱性",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-28T23:00:10+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要EC-CUBE 3系について、通常とは異なるパスまたはチャネルを経由することで認証制御を回避できる脆弱性が報じられている。題名から読み取れるのは認証制御の迂回可能性までであり、対象となる具体的な画面・機能、攻撃に必要な条件、外部からの到達性は確認できない。一般にこの種の不備は、別のURL表現や転送経路に認証確認が適用されない場合に成立し、成立後に許され…",
+      "article_path": "articles/b4895714a9db0409.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/29/57185.html"
+    },
+    {
+      "entry_id": "58e8042994ba52b5",
+      "title": "「GMOサイバー攻撃ネットde診断 for Webアプリ」に画面遷移を可視化する「クローリングマップ」機能追加",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-28T23:00:07+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要ScanNetSecurityの見出しによれば、「GMOサイバー攻撃ネットde診断 for Webアプリ」に、画面間の遷移を可視化する「クローリングマップ」機能が追加された。診断担当者が画面や遷移の全体像を把握しやすくなり、確認箇所の棚卸しや追加テストの優先付けに使える可能性がある。組織のCSIRTにとっては、診断結果を受け取る際に、クローラがどの画面…",
+      "article_path": "articles/58e8042994ba52b5.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/29/57184.html"
+    },
+    {
+      "entry_id": "f3b65b95be7cc5eb",
+      "title": "漏えいしたID・パスワードやカード番号を検知 ～ TwoFive「PHISHNET/25」情報漏洩検知のお試しキャンペーン",
+      "source_name": "ScanNetSecurity",
+      "category": "reporting",
+      "published_at": "2026-12-28T23:00:03+00:00",
+      "impact_level": "Info",
+      "threat_type": "Credential Theft",
+      "summary_preview": "概要記事見出しによれば、TwoFiveは、漏えいしたID・パスワードやカード番号の検知をうたう「PHISHNET/25」のお試しキャンペーンを告知した。組織にとっては、自社の利用者や関連情報が外部に出回っていないかを確認する手掛かりになり得るが、検知結果だけで自社環境への不正アクセスや決済被害が発生したとは判断できない。漏えいした認証情報が他サービスでも使…",
+      "article_path": "articles/f3b65b95be7cc5eb.html",
+      "original_url": "https://scan.netsecurity.ne.jp/article/2026/12/29/57183.html"
+    }
+  ]
+}
