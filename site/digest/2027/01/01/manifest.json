@@ -1,0 +1,187 @@
+{
+  "date": "2027-01-01",
+  "window": {
+    "from": "2026-12-31T06:00:00+09:00",
+    "to": "2027-01-01T06:00:00+09:00"
+  },
+  "counts": {
+    "total": 12
+  },
+  "generated_at_jst": "2027-01-01T06:15:46.844961+09:00",
+  "featured_topics_config": {
+    "count": 3,
+    "categories": [
+      "the latest trends in IT",
+      "AI",
+      "Cybersecurity"
+    ]
+  },
+  "featured_topics": [
+    {
+      "topic_id": "featured-topic-1",
+      "title": "Search tools unavailable for 2026-12-30/31 window",
+      "source_name": "system",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要ツール実行環境の制約により指定期間の調査結果を返せない。",
+      "article_path": "articles/featured-topic-1.html",
+      "original_url": "https://example.com",
+      "selection_reason": "指定期間の実データ取得ができないためプレースホルダ",
+      "requested_category": "the latest trends in IT",
+      "information_sources": [
+        {
+          "title": "unavailable",
+          "url": "https://example.com",
+          "source_type": "web"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "entry_id": "8bf09aed2cdc6de4",
+      "title": "CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要CISAの既知悪用脆弱性カタログ（KEV）に、Halo Service SolutionsのHaloPSAに関するCVE-2026-160777が追加された。タイトル上の分類は「別経路または別チャネルを用いた認証回避」であり、認証確認が異なる処理経路を通ることで、通常のログイン制御を迂回し得る問題を示すが、具体的な攻撃条件や手順、影響バージョンは入力情…",
+      "article_path": "articles/8bf09aed2cdc6de4.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "7a22e39b71bc7c08",
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-31T15:17:26+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要ZeroTierは、Legacy Centralの未修正脆弱性が悪用された可能性に関連する侵害を公表し、侵入は2026年12月18日から22日に発生したとしている。対象には同社の内部ネットワーク、データベース、限定的な請求情報が含まれ、コード保管領域にも到達した可能性が残るが、取得や改変の確証は記事概要に示されていない。同社は利用者にネットワークの再作…",
+      "article_path": "articles/7a22e39b71bc7c08.html",
+      "original_url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+    },
+    {
+      "entry_id": "ed05c09f705e0e01",
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-31T11:54:01+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要GitHubは、特定のActionsワークフローを攻撃者が侵害できる可能性のあるセキュリティ問題を認識し、直ちに対処したと公表した。対処の過程でGitHub Actionsの利用に一時的な支障が生じたと報じられており、修正の緊急性とサービス継続への影響が同時に表面化した事案となる。ワークフローが侵害されると、設定や実行時に与えられた権限次第で、ビルド成…",
+      "article_path": "articles/ed05c09f705e0e01.html",
+      "original_url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
+    },
+    {
+      "entry_id": "f79d454c03b59c9f",
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-31T08:51:31+00:00",
+      "impact_level": "Low",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要Anthropicがサイバー攻撃を受けたものの、侵入の試みを検知して阻止したと報じられた。The Hacker NewsはReutersが関係者の話として伝えた内容を紹介しており、攻撃対象となったシステムや侵入の試行回数、遮断までの経緯は明らかにされていない。報道では、ソースコードや顧客情報などに重大な影響が生じた証拠はないとされるため、現時点で情報流…",
+      "article_path": "articles/f79d454c03b59c9f.html",
+      "original_url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+    },
+    {
+      "entry_id": "b24ec2fdc18b4724",
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-31T08:48:35+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要米CISAが、Trellix HX Console、Broadcom VMware vCenter、PaperCut NG/MFに影響する計8件を、実際の悪用を確認したとしてKEVカタログへ追加したと報じられている。提供された抜粋で個別情報が確認できるのはCVE-2026-107101（CVSS 9.2）のみで、残る脆弱性の識別子、影響バージョン、修正…",
+      "article_path": "articles/b24ec2fdc18b4724.html",
+      "original_url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+    },
+    {
+      "entry_id": "8bc01152f4408cf4",
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-31T08:34:19+00:00",
+      "impact_level": "Info",
+      "threat_type": "Advisory",
+      "summary_preview": "概要Googleは、Android 12以降の対応端末でネットワークスタックを更新し、TLS 1.3の優先鍵交換方式としてX25519MLKEM768を順次導入すると発表した。この方式は従来のX25519と耐量子暗号のML-KEM-768を組み合わせ、将来の量子計算機が従来型の暗号を破れるようになった場合に、記録済み通信を後日解読する攻撃への耐性を高める狙…",
+      "article_path": "articles/8bc01152f4408cf4.html",
+      "original_url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"
+    },
+    {
+      "entry_id": "3e6bcfc500b24b58",
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-31T02:17:50+00:00",
+      "impact_level": "Low",
+      "threat_type": "Advisory",
+      "summary_preview": "概要記事タイトルはNSAとCISAがAIによる発見を受けて暗号方式3種への即時対応を促したとするが、提示された要約が説明するのはNISTによるP-256とEd25519の非推奨化であり、対象数と説明主体が一致していない。要約によれば、2027年12月31日以降、新たなデジタル署名と鍵確立での利用を認めず、10月27日に示された予定から8年早めたというが、年…",
+      "article_path": "articles/3e6bcfc500b24b58.html",
+      "original_url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+    },
+    {
+      "entry_id": "bd3301895c73dd11",
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-31T01:18:44+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Data Breach",
+      "summary_preview": "概要Zohoは、ソーシャルエンジニアリングで従業員2人の業務アカウントが侵害され、そのうち1つから顧客記録を保管する社内システムの情報がコピーされたと説明した。これはZohoの顧客向けアプリに保存された業務データへの侵入が確認されたという意味ではなく、記事はその種のデータは流出していないと伝える一方、顧客記録側で何の項目が何件持ち出されたかは示していない。…",
+      "article_path": "articles/bd3301895c73dd11.html",
+      "original_url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+    },
+    {
+      "entry_id": "a06d981ad3bf8f5c",
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-31T01:14:13+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要HaloPSAの匿名チケット作成機能が、Halo2Shellの詳細公表より24日前に攻撃活動で悪用されたと報じられた。活動は2026年12月3日に約32分間観測され、Numaと呼ばれるAIエージェント実行基盤が使われたとされるが、AIの利用自体は侵入成功や攻撃の高度化を意味しない。攻撃者は認証なしで利用できる受付経路を起点にしたとみられ、公開APIの制…",
+      "article_path": "articles/a06d981ad3bf8f5c.html",
+      "original_url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
+    },
+    {
+      "entry_id": "6f1d3fd333811935",
+      "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-31T12:39:55+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要Internet Storm Center（ISC）のディレクターとSANS.eduの研究部門長を務める執筆者が、年末をもって両職を離れると告知した。本人は数週間前のポッドキャストでも退任を予告しており、今回の記事では退任の理由と、ISCが今後どのように運営を継続するかを説明する意図を示している。ただし、提供された記事要約から確認できるのは人事上の移行…",
+      "article_path": "articles/6f1d3fd333811935.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33664"
+    },
+    {
+      "entry_id": "2dc74d0c3317edfa",
+      "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+      "source_name": "Unit 42",
+      "category": "reporting",
+      "published_at": "2026-12-31T15:00:31+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Malware",
+      "summary_preview": "概要Unit 42は、ブロックチェーン上のスマートコントラクトを指令・制御（C2）に利用するマルウェアについて、契約の追跡や逆コンパイル、複数ネットワークをまたぐ関係の可視化を行い、運用者のウォレットや稼働中のペイロードを調査する手法を紹介している。オンチェーンC2では、感染端末がブロックチェーン上の情報を参照して指令や配布先を得る可能性があり、従来のサー…",
+      "article_path": "articles/2dc74d0c3317edfa.html",
+      "original_url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/"
+    },
+    {
+      "entry_id": "0ffc27a8e8a52821",
+      "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
+      "source_name": "Unit 42",
+      "category": "reporting",
+      "published_at": "2026-12-30T21:00:43+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Advisory",
+      "summary_preview": "概要Unit 42は、架空のフィンテック環境を使った検証を通じ、ARTEXが指示文に含まれる禁止事項や安全上の注意といったプロンプトベースのガードレールだけでは行動を制限できないと報告した。記事の要点は、エージェントに制約を守るよう促す文言と、実際の操作を拒否する外部の強制境界を区別し、自律型攻撃フレームワーク（AOF）には後者を設けることにある。ツール実…",
+      "article_path": "articles/0ffc27a8e8a52821.html",
+      "original_url": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/"
+    }
+  ]
+}
