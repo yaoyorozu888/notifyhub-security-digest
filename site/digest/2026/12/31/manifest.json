@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-31",
+  "window": {
+    "from": "2026-12-30T06:00:00+09:00",
+    "to": "2026-12-31T06:00:00+09:00"
+  },
+  "counts": {
+    "total": 15
+  },
+  "generated_at_jst": "2026-12-31T09:00:14.480009+09:00",
+  "featured_topics_config": {
+    "count": 3,
+    "categories": [
+      "the latest trends in IT",
+      "AI",
+      "Cybersecurity"
+    ]
+  },
+  "featured_topics": [],
+  "items": [
+    {
+      "entry_id": "abafccd058d0b981",
+      "title": "CVE-2026-107105 Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要CISA KEVにCVE-2026-107105が掲載され、Trellix HX Consoleの認証回避が実際に悪用されているシグナルが示された。脆弱性名からは、通常とは異なる経路または通信手段を使って認証を迂回する問題と読めるが、具体的な要求や攻撃手順は入力情報に含まれていない。攻撃者が対象コンソールへ到達でき、脆弱な構成が残っていれば、正規の認証…",
+      "article_path": "articles/abafccd058d0b981.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "0290e3449a13077b",
+      "title": "CVE-2026-149566 Broadcom VMware vCenter OS Command Injection Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要CISA KEVに、Broadcom VMware vCenterのCVE-2026-149566がOSコマンドインジェクションの脆弱性として掲載された。KEV掲載は理論上の欠陥にとどまらず、実環境での悪用が確認されたことを示すため、未修正のvCenterがある組織では優先度を上げて確認する必要がある。攻撃者は脆弱な機能に対して細工した入力を与え、成立…",
+      "article_path": "articles/0290e3449a13077b.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "c75b4207c527b4b5",
+      "title": "CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要今回の情報は、CISAの既知悪用脆弱性カタログに、Trellix HX Consoleのサーバーサイドリクエストフォージェリ（SSRF）としてCVE-2026-13403が掲載されたことを示す。KEV掲載は実環境での悪用を示す重要なシグナルだが、個々の組織が侵害されたことまでは意味しない。SSRFでは、攻撃者が細工した入力を契機に、製品サーバー自身が別…",
+      "article_path": "articles/c75b4207c527b4b5.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "8b6d4b236dd73618",
+      "title": "CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要入力情報では、CISA KEVを情報源とする項目として、Trellix HX Consoleの認証回避脆弱性CVE-2026-107101が示されている。題名にある「なりすましによる認証回避」は、正規利用者などに見せかけて認証境界を越える可能性を示すが、偽装対象や具体的な手順、成立に必要な条件は記載されていない。KEV掲載は悪用現実性を重く見る根拠とな…",
+      "article_path": "articles/8b6d4b236dd73618.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "03caae25b1acb693",
+      "title": "CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要CISAの既知悪用脆弱性カタログ（KEV）に、PaperCut NG/MFの弱い認証に関するCVE-2026-94182が掲載された。KEV掲載は実環境での悪用が確認されたことを示すため、単なる理論上の認証設計上の問題ではなく、該当製品を運用する組織では露出状況の確認を優先する必要がある。攻撃成立に必要な認証経路、対象版、ネットワーク到達条件、悪用後に…",
+      "article_path": "articles/03caae25b1acb693.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "1149abeb26c1b29e",
+      "title": "CVE-2026-160616 PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要CISAの既知悪用脆弱性カタログ（KEV）に、PaperCut NG/MFのCVE-2026-160616が追加された。題名はアクセス制御の粒度不足を示すが、入力情報には影響バージョン、必要な権限、攻撃経路、悪用結果の説明がなく、認証前に成立する欠陥や特定機能を越える操作と断定できない。一般にこの種の問題は、認証済み利用者や連携アカウントの許可範囲が粗…",
+      "article_path": "articles/1149abeb26c1b29e.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "0c09193758b24c77",
+      "title": "CVE-2026-160618 PaperCut MF External Control of File Name or Path Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要CISA KEVの掲載情報として、PaperCut NG/MFにおけるCVE-2026-160618「ファイル名またはパスの外部制御」脆弱性が取り上げられているが、入力にある説明は製品名と脆弱性名に限られ、影響バージョン、必要な認証・ネットワーク条件、修正状況、CVSS値は確認できない。ファイル名や保存先を外部入力から適切に制限できない場合、実装と実行…",
+      "article_path": "articles/0c09193758b24c77.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "eca121fbea220360",
+      "title": "CVE-2026-160619 PaperCut MF Deserialization of Untrusted Data Vulnerability",
+      "source_name": "CISA KEV",
+      "category": "reporting",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要CISA KEVには、PaperCut MFのCVE-2026-160619が、信頼できないデータのデシリアライズ脆弱性として掲載されている。KEV掲載は実環境での悪用が確認されたことを示す優先対応シグナルだが、掲載情報だけでは攻撃経路や悪用規模までは分からない。攻撃者が細工したデータを処理させることで、アプリケーション内部のオブジェクト復元処理を悪用…",
+      "article_path": "articles/eca121fbea220360.html",
+      "original_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "entry_id": "48997c1df324dd53",
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-30T15:18:58+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要SOCRadarの調査として、Citrix NetScalerを狙う大規模な悪用活動が報告された。2026年12月24日、攻撃者は69か国にある9,337台のNetScalerエンドポイントをスキャンし、認証回避の脆弱性CVE-2026-19490を悪用したとされる。記事タイトルによれば、攻撃者は8秒間に94件の不正なセッションを取得したとされるが、セ…",
+      "article_path": "articles/48997c1df324dd53.html",
+      "original_url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+    },
+    {
+      "entry_id": "8fa1990154c5a628",
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-30T15:07:26+00:00",
+      "impact_level": "High",
+      "threat_type": "Vulnerability",
+      "summary_preview": "概要UbiquitiはUniFi OSの10件の脆弱性に対するセキュリティ更新を公開し、報道では機微情報の露出や認証回避につながる重大・高深刻度の問題が含まれるとしている。CVE-2026-162355はCVSS 9.6で、ファイル名またはパスを外部から制御できる問題として記載されているが、提示された記事要約は悪用に必要なアクセス条件の途中で切れており、認…",
+      "article_path": "articles/8fa1990154c5a628.html",
+      "original_url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+    },
+    {
+      "entry_id": "d042e2fbabb95091",
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-30T11:42:48+00:00",
+      "impact_level": "High",
+      "threat_type": "Malware",
+      "summary_preview": "概要Jamf Threat Labsが、macOS上でGoogle Chromeの更新プログラムを装う情報窃取型マルウェア「RPG Stealer」を報告した。利用者に偽の更新を本物と誤認させ、導入・実行させる形が想定されるが、配布経路や実行に必要な操作は提示情報から確定できない。報告された窃取対象には、ブラウザーの保存パスワード、暗号資産ウォレット情報、…",
+      "article_path": "articles/d042e2fbabb95091.html",
+      "original_url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
+    },
+    {
+      "entry_id": "31054e50d4b0ab1b",
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-30T07:57:59+00:00",
+      "impact_level": "Medium",
+      "threat_type": "Malware",
+      "summary_preview": "概要記事は、ロゴ画像に隠された指令サーバー（C2）アドレスを読み取る情報窃取型マルウェア「P7」の活動が確認され、2026年12月下旬に90を超える国・地域で数千台のiPhoneが感染したと報じている。端末が画像から接続先を得て窃取データを送る仕組みとされ、パスワード、暗号資産ウォレット情報、WeChatメッセージが標的に含まれるため、単一端末の侵害でも認…",
+      "article_path": "articles/31054e50d4b0ab1b.html",
+      "original_url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+    },
+    {
+      "entry_id": "d0ef37b31844f7e6",
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-30T05:18:45+00:00",
+      "impact_level": "High",
+      "threat_type": "Exploit",
+      "summary_preview": "概要The Hacker Newsは、米CISAがTeclib GLPI、pluginsGLPI、CARELのboss supervisors、Nu.Validatorに関する4件の脆弱性を、実際の悪用を理由に既知悪用脆弱性カタログへ追加したと報じている。提示された抜粋で確認できる識別子はCVE-2020-15175のみで、CVSSは7.4となっているが、…",
+      "article_path": "articles/d0ef37b31844f7e6.html",
+      "original_url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+    },
+    {
+      "entry_id": "32979975169fe6a8",
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "source_name": "The Hacker News",
+      "category": "reporting",
+      "published_at": "2026-12-30T02:38:42+00:00",
+      "impact_level": "High",
+      "threat_type": "Intrusion",
+      "summary_preview": "概要Apache Software Foundation（ASF）は、内部システムの一部に侵入され、バックアップと、そこに保存されていた資格情報へアクセスされたと公表した。侵入は12月8日に確認されたと報じられているが、侵入開始時期や継続期間は提示情報だけでは確定できない。侵入経路として挙げられているのはApache Syncopeの公開デモであり、訪問者…",
+      "article_path": "articles/32979975169fe6a8.html",
+      "original_url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+    },
+    {
+      "entry_id": "3d77913740f7914e",
+      "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
+      "source_name": "SANS ISC",
+      "category": "reporting",
+      "published_at": "2026-12-30T15:45:03+00:00",
+      "impact_level": "Info",
+      "threat_type": "Other",
+      "summary_preview": "概要本件は、SANS ISCが2026年12月30日付で掲載した短い個人的なメッセージで、提示された要約では、本文は人が書き、スペルチェックのみを使ったと説明し、関係者への感謝を述べている。題名は、人が記憶に残すのは相手にどう感じさせられたかという趣旨で、技術的な警告や脅威情報を示すものではない。提示情報には脆弱性、攻撃手法、侵害、対象製品、侵害指標、修正…",
+      "article_path": "articles/3d77913740f7914e.html",
+      "original_url": "https://isc.sans.edu/diary/rss/33662"
+    }
+  ]
+}
